@@ -261,6 +261,12 @@
   "updates.release.0.2.0.change.stories": "Event, card and character pages link straight to their stories in the Story Reader.",
   "updates.release.0.2.0.summary": "Jump to the Story Reader, Live2D, Chibi and the tools from the sidebar, and see right away that a click is loading.",
   "updates.release.0.2.0.title": "More sites and story links",
+  "updates.release.0.2.1.change.downloads": "Downloading a song, an event's background music or a MySekai soundtrack no longer fails with an error.",
+  "updates.release.0.2.1.summary": "Song, event music and MySekai soundtrack downloads work again.",
+  "updates.release.0.2.1.title": "Audio downloads fixed",
+  "updates.release.0.2.2.change.downloads": "Downloading a song now works for songs whose version name is not in English.",
+  "updates.release.0.2.2.summary": "Song downloads work again for songs whose version name is not in English.",
+  "updates.release.0.2.2.title": "Song downloads fixed",
   "updates.title": "Update log",
   "updates.versionLabel": "Version"
 }
