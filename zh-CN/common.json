@@ -262,11 +262,11 @@
   "updates.release.0.2.0.change.stories": "活动、卡牌和角色页面可直接跳转到剧情阅读器中对应的剧情。",
   "updates.release.0.2.0.summary": "从侧边栏前往剧情阅读器、Live2D、Q版角色和各项工具，点击后也能立即看到页面正在加载。",
   "updates.release.0.2.0.title": "更多站点与剧情链接",
-  "updates.release.0.2.1.change.downloads": "下载歌曲、活动背景音乐或 MySekai 原声带时不再报错失败。",
-  "updates.release.0.2.1.summary": "歌曲、活动音乐和 MySekai 原声带恢复可以下载。",
+  "updates.release.0.2.1.change.downloads": "下载歌曲、活动 BGM 或 MySekai 原声带时不再报错失败。",
+  "updates.release.0.2.1.summary": "歌曲、活动 BGM 和 MySekai 原声带又可以正常下载了。",
   "updates.release.0.2.1.title": "修复音频下载",
   "updates.release.0.2.2.change.downloads": "版本名称不是英文的歌曲现在也可以下载。",
-  "updates.release.0.2.2.summary": "版本名称不是英文的歌曲恢复可以下载。",
+  "updates.release.0.2.2.summary": "版本名称不是英文的歌曲又可以正常下载了。",
   "updates.release.0.2.2.title": "修复歌曲下载",
   "updates.release.0.2.0.change.backLinks": "剧情阅读器和活动追踪器可跳转回本站对应的活动、卡牌和角色页面。"
 }
