@@ -262,5 +262,11 @@
   "updates.release.0.2.0.change.stories": "Event-, Karten- und Charakterseiten verlinken direkt auf ihre Storys im Story-Reader.",
   "updates.release.0.2.0.summary": "Wechsle über die Seitenleiste zu Story-Reader, Live2D, Chibi und den Tools und sieh sofort, dass nach einem Klick geladen wird.",
   "updates.release.0.2.0.title": "Weitere Seiten und Story-Links",
+  "updates.release.0.2.1.change.downloads": "Das Herunterladen eines Songs, der Hintergrundmusik eines Events oder eines MySekai-Soundtracks schlägt nicht mehr mit einem Fehler fehl.",
+  "updates.release.0.2.1.summary": "Downloads von Songs, Event-Musik und MySekai-Soundtracks funktionieren wieder.",
+  "updates.release.0.2.1.title": "Audio-Downloads behoben",
+  "updates.release.0.2.2.change.downloads": "Songs, deren Versionsname nicht auf Englisch ist, lassen sich jetzt herunterladen.",
+  "updates.release.0.2.2.summary": "Song-Downloads funktionieren wieder für Songs, deren Versionsname nicht auf Englisch ist.",
+  "updates.release.0.2.2.title": "Song-Downloads behoben",
   "updates.release.0.2.0.change.backLinks": "Story-Reader und Event-Tracker verlinken zurück auf die passenden Event-, Karten- und Charakterseiten hier."
 }

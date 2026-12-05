@@ -262,5 +262,11 @@
   "updates.release.0.2.0.change.stories": "Paginile de evenimente, cărți și personaje duc direct la poveștile lor din Cititorul de povești.",
   "updates.release.0.2.0.summary": "Accesați Cititorul de povești, Live2D, Chibi și instrumentele din bara laterală și vedeți imediat că un clic se încarcă.",
   "updates.release.0.2.0.title": "Mai multe site-uri și linkuri către povești",
+  "updates.release.0.2.1.change.downloads": "Descărcarea unei melodii, a muzicii de fundal a unui eveniment sau a unei coloane sonore din MySekai nu mai eșuează cu o eroare.",
+  "updates.release.0.2.1.summary": "Descărcările de melodii, de muzică de eveniment și de coloane sonore din MySekai funcționează din nou.",
+  "updates.release.0.2.1.title": "Descărcări audio reparate",
+  "updates.release.0.2.2.change.downloads": "Melodiile al căror nume de versiune nu este în engleză pot fi acum descărcate.",
+  "updates.release.0.2.2.summary": "Descărcările funcționează din nou pentru melodiile al căror nume de versiune nu este în engleză.",
+  "updates.release.0.2.2.title": "Descărcări de melodii reparate",
   "updates.release.0.2.0.change.backLinks": "Cititorul de povești și Urmărirea evenimentului trimit înapoi la paginile corespunzătoare de evenimente, cărți și personaje de aici."
 }

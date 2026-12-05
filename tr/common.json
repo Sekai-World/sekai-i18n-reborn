@@ -262,5 +262,11 @@
   "updates.release.0.2.0.change.stories": "Etkinlik, kart ve karakter sayfaları, Hikâye Okuyucu'daki hikâyelerine doğrudan bağlantı veriyor.",
   "updates.release.0.2.0.summary": "Kenar çubuğundan Hikâye Okuyucu, Live2D, Chibi ve araçlara geçin; tıkladıktan sonra yüklenmenin sürdüğünü hemen görün.",
   "updates.release.0.2.0.title": "Diğer siteler ve hikâye bağlantıları",
+  "updates.release.0.2.1.change.downloads": "Bir şarkıyı, bir etkinliğin arka plan müziğini veya bir MySekai film müziğini indirmek artık hatayla sonuçlanmıyor.",
+  "updates.release.0.2.1.summary": "Şarkı, etkinlik müziği ve MySekai film müziği indirmeleri yeniden çalışıyor.",
+  "updates.release.0.2.1.title": "Ses indirmeleri düzeltildi",
+  "updates.release.0.2.2.change.downloads": "Sürüm adı İngilizce olmayan şarkılar artık indirilebiliyor.",
+  "updates.release.0.2.2.summary": "Sürüm adı İngilizce olmayan şarkılar için indirmeler yeniden çalışıyor.",
+  "updates.release.0.2.2.title": "Şarkı indirmeleri düzeltildi",
   "updates.release.0.2.0.change.backLinks": "Hikâye Okuyucu ve Etkinlik Takipçisi, buradaki ilgili etkinlik, kart ve karakter sayfalarına geri bağlantı veriyor."
 }
