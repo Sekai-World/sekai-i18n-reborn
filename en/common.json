@@ -1,5 +1,7 @@
 {
   "aria.closeSidebar": "Close navigation",
+  "aria.collapseSidebar": "Collapse navigation",
+  "aria.expandSidebar": "Expand navigation",
   "aria.loadingPage": "Loading page",
   "aria.openSidebar": "Open navigation",
   "aria.skipToMainContent": "Skip to main content",
@@ -277,6 +279,11 @@
   "updates.release.0.3.0.change.mobile": "On phones, the settings menu shows your current language in one row; tap it to choose another language in a full-screen list.",
   "updates.release.0.3.0.summary": "Find your language faster: search the language menu, and see the site in your browser's language on your first visit.",
   "updates.release.0.3.0.title": "Easier language choice",
+  "updates.release.0.4.0.change.collapse": "On wide screens, the button at the top of the sidebar shrinks it to a narrow column of icons, so pages get more room. Press it again to bring the full sidebar back.",
+  "updates.release.0.4.0.change.labels": "In the narrow sidebar, point at an icon or move to it with the keyboard to see its name.",
+  "updates.release.0.4.0.change.remember": "The site remembers your choice the next time you visit.",
+  "updates.release.0.4.0.summary": "Shrink the sidebar to icons on wide screens to give pages more room.",
+  "updates.release.0.4.0.title": "Compact sidebar",
   "updates.title": "Update log",
   "updates.versionLabel": "Version"
 }
