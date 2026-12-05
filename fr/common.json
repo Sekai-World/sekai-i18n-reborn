@@ -262,5 +262,11 @@
   "updates.release.0.2.0.change.stories": "Les pages d’événement, de carte et de personnage renvoient directement vers leurs histoires dans le Lecteur d'histoires.",
   "updates.release.0.2.0.summary": "Accédez au Lecteur d'histoires, à Live2D, à Chibi et aux outils depuis la barre latérale, et voyez tout de suite qu’un clic lance un chargement.",
   "updates.release.0.2.0.title": "Autres sites et liens vers les histoires",
+  "updates.release.0.2.1.change.downloads": "Le téléchargement d’une chanson, de la musique de fond d’un événement ou d’une bande originale de MySekai n’échoue plus avec une erreur.",
+  "updates.release.0.2.1.summary": "Les téléchargements de chansons, de musiques d’événement et de bandes originales de MySekai fonctionnent de nouveau.",
+  "updates.release.0.2.1.title": "Téléchargements audio corrigés",
+  "updates.release.0.2.2.change.downloads": "Les chansons dont le nom de version n’est pas en anglais peuvent désormais être téléchargées.",
+  "updates.release.0.2.2.summary": "Les téléchargements fonctionnent de nouveau pour les chansons dont le nom de version n’est pas en anglais.",
+  "updates.release.0.2.2.title": "Téléchargements de chansons corrigés",
   "updates.release.0.2.0.change.backLinks": "Le Lecteur d'histoires et le Suivi des événements renvoient vers les pages d’événement, de carte et de personnage correspondantes ici."
 }

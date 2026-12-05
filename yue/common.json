@@ -262,5 +262,11 @@
   "updates.release.0.2.0.change.stories": "活動、卡片同角色頁面可以直接去劇情閱讀器入面對應嘅劇情。",
   "updates.release.0.2.0.summary": "喺側邊欄前往劇情閱讀器、Live2D、Q版角色同各項工具，點擊之後亦即刻見到頁面載入緊。",
   "updates.release.0.2.0.title": "更多網站同劇情連結",
+  "updates.release.0.2.1.change.downloads": "下載歌曲、活動背景音樂或者 MySekai 原聲帶嗰陣唔會再出錯失敗。",
+  "updates.release.0.2.1.summary": "歌曲、活動音樂同 MySekai 原聲帶可以重新下載。",
+  "updates.release.0.2.1.title": "修正音訊下載",
+  "updates.release.0.2.2.change.downloads": "版本名稱唔係英文嘅歌曲而家都可以下載。",
+  "updates.release.0.2.2.summary": "版本名稱唔係英文嘅歌曲可以重新下載。",
+  "updates.release.0.2.2.title": "修正歌曲下載",
   "updates.release.0.2.0.change.backLinks": "劇情閱讀器同活動追蹤器可以返嚟本站對應嘅活動、卡片同角色頁面。"
 }

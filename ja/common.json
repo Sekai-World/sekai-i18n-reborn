@@ -262,5 +262,11 @@
   "updates.release.0.2.0.change.stories": "イベント、カード、キャラクターの各ページから、ストーリーリーダーの該当ストーリーへ直接移動できます。",
   "updates.release.0.2.0.summary": "サイドバーからストーリーリーダー、Live2D、ちびキャラ、各ツールへ移動でき、クリック後の読み込み中もすぐにわかります。",
   "updates.release.0.2.0.title": "その他のサイトとストーリーリンク",
+  "updates.release.0.2.1.change.downloads": "楽曲、イベントのBGM、マイセカイのサウンドトラックのダウンロードがエラーで失敗しなくなりました。",
+  "updates.release.0.2.1.summary": "楽曲、イベントBGM、マイセカイのサウンドトラックを再びダウンロードできるようになりました。",
+  "updates.release.0.2.1.title": "音声ダウンロードの修正",
+  "updates.release.0.2.2.change.downloads": "バージョン名が英語以外の楽曲もダウンロードできるようになりました。",
+  "updates.release.0.2.2.summary": "バージョン名が英語以外の楽曲を再びダウンロードできるようになりました。",
+  "updates.release.0.2.2.title": "楽曲ダウンロードの修正",
   "updates.release.0.2.0.change.backLinks": "ストーリーリーダーとイベントトラッカーから、このサイトの該当するイベント、カード、キャラクターのページに戻れます。"
 }

@@ -262,5 +262,11 @@
   "updates.release.0.2.0.change.stories": "Halaman acara, kad dan watak memaut terus ke cerita masing-masing dalam Pembaca Cerita.",
   "updates.release.0.2.0.summary": "Pergi ke Pembaca Cerita, Live2D, Chibi dan alatan dari bar sisi, dan lihat serta-merta bahawa klik sedang dimuatkan.",
   "updates.release.0.2.0.title": "Laman lain dan pautan cerita",
+  "updates.release.0.2.1.change.downloads": "Memuat turun lagu, muzik latar acara atau runut bunyi MySekai tidak lagi gagal dengan ralat.",
+  "updates.release.0.2.1.summary": "Muat turun lagu, muzik acara dan runut bunyi MySekai berfungsi semula.",
+  "updates.release.0.2.1.title": "Muat turun audio dibaiki",
+  "updates.release.0.2.2.change.downloads": "Lagu yang nama versinya bukan dalam bahasa Inggeris kini boleh dimuat turun.",
+  "updates.release.0.2.2.summary": "Muat turun lagu berfungsi semula untuk lagu yang nama versinya bukan dalam bahasa Inggeris.",
+  "updates.release.0.2.2.title": "Muat turun lagu dibaiki",
   "updates.release.0.2.0.change.backLinks": "Pembaca Cerita dan Penjejak Acara memaut kembali ke halaman acara, kad dan watak yang sepadan di sini."
 }

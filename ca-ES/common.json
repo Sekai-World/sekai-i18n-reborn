@@ -262,5 +262,11 @@
   "updates.release.0.2.0.change.stories": "Les pàgines d'esdeveniments, cartes i personatges enllacen directament a les seves històries al Lector d'històries.",
   "updates.release.0.2.0.summary": "Ves al Lector d'històries, Live2D, Chibi i les eines des de la barra lateral, i comprova a l'instant que un clic s'està carregant.",
   "updates.release.0.2.0.title": "Més llocs i enllaços a històries",
+  "updates.release.0.2.1.change.downloads": "Baixar una cançó, la música de fons d'un esdeveniment o una banda sonora de MySekai ja no falla amb un error.",
+  "updates.release.0.2.1.summary": "Les baixades de cançons, de música d'esdeveniments i de bandes sonores de MySekai tornen a funcionar.",
+  "updates.release.0.2.1.title": "Baixades d'àudio corregides",
+  "updates.release.0.2.2.change.downloads": "Ara es poden baixar les cançons que tenen un nom de versió que no és en anglès.",
+  "updates.release.0.2.2.summary": "Les baixades tornen a funcionar per a les cançons que tenen un nom de versió que no és en anglès.",
+  "updates.release.0.2.2.title": "Baixades de cançons corregides",
   "updates.release.0.2.0.change.backLinks": "El Lector d'històries i el Seguiment d'esdeveniments enllacen de tornada a les pàgines corresponents d'esdeveniments, cartes i personatges d'aquest lloc."
 }

@@ -262,5 +262,11 @@
   "updates.release.0.2.0.change.stories": "As páginas de eventos, cartas e personagens levam direto às suas histórias no Leitor de histórias.",
   "updates.release.0.2.0.summary": "Acesse o Leitor de histórias, Live2D, Chibi e as ferramentas pela barra lateral, e veja na hora que um clique está carregando.",
   "updates.release.0.2.0.title": "Mais sites e links para histórias",
+  "updates.release.0.2.1.change.downloads": "Baixar uma música, a música de fundo de um evento ou uma trilha sonora do MySekai não falha mais com um erro.",
+  "updates.release.0.2.1.summary": "Os downloads de músicas, de música de eventos e de trilhas sonoras do MySekai voltaram a funcionar.",
+  "updates.release.0.2.1.title": "Downloads de áudio corrigidos",
+  "updates.release.0.2.2.change.downloads": "Agora é possível baixar as músicas cujo nome da versão não está em inglês.",
+  "updates.release.0.2.2.summary": "Os downloads voltaram a funcionar para as músicas cujo nome da versão não está em inglês.",
+  "updates.release.0.2.2.title": "Downloads de músicas corrigidos",
   "updates.release.0.2.0.change.backLinks": "O Leitor de histórias e o Acompanhamento de eventos levam de volta às páginas correspondentes de eventos, cartas e personagens deste site."
 }

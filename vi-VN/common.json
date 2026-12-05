@@ -262,5 +262,11 @@
   "updates.release.0.2.0.change.stories": "Trang sự kiện, thẻ và nhân vật liên kết thẳng đến cốt truyện tương ứng trong Trình đọc cốt truyện.",
   "updates.release.0.2.0.summary": "Đi đến Trình đọc cốt truyện, Live2D, Chibi và các công cụ từ thanh bên, và thấy ngay trang đang tải sau khi nhấp.",
   "updates.release.0.2.0.title": "Trang khác và liên kết cốt truyện",
+  "updates.release.0.2.1.change.downloads": "Việc tải xuống bài hát, nhạc nền của sự kiện hoặc nhạc nền MySekai không còn bị lỗi nữa.",
+  "updates.release.0.2.1.summary": "Đã có thể tải xuống lại bài hát, nhạc sự kiện và nhạc nền MySekai.",
+  "updates.release.0.2.1.title": "Đã sửa lỗi tải xuống âm thanh",
+  "updates.release.0.2.2.change.downloads": "Giờ đã có thể tải xuống những bài hát có tên phiên bản không phải tiếng Anh.",
+  "updates.release.0.2.2.summary": "Đã có thể tải xuống lại những bài hát có tên phiên bản không phải tiếng Anh.",
+  "updates.release.0.2.2.title": "Đã sửa lỗi tải xuống bài hát",
   "updates.release.0.2.0.change.backLinks": "Trình đọc cốt truyện và Theo dõi sự kiện liên kết ngược về các trang sự kiện, thẻ và nhân vật tương ứng tại đây."
 }

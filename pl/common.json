@@ -262,5 +262,11 @@
   "updates.release.0.2.0.change.stories": "Strony wydarzeń, kart i postaci prowadzą bezpośrednio do ich historii w Czytniku historii.",
   "updates.release.0.2.0.summary": "Przechodź z paska bocznego do Czytnika historii, Live2D, Chibi i narzędzi oraz od razu widź, że po kliknięciu trwa wczytywanie.",
   "updates.release.0.2.0.title": "Więcej stron i linki do historii",
+  "updates.release.0.2.1.change.downloads": "Pobieranie utworu, muzyki w tle wydarzenia lub ścieżki dźwiękowej z MySekai nie kończy się już błędem.",
+  "updates.release.0.2.1.summary": "Pobieranie utworów, muzyki z wydarzeń i ścieżek dźwiękowych z MySekai znów działa.",
+  "updates.release.0.2.1.title": "Naprawiono pobieranie dźwięku",
+  "updates.release.0.2.2.change.downloads": "Można teraz pobierać utwory, których nazwa wersji nie jest po angielsku.",
+  "updates.release.0.2.2.summary": "Pobieranie znów działa w przypadku utworów, których nazwa wersji nie jest po angielsku.",
+  "updates.release.0.2.2.title": "Naprawiono pobieranie utworów",
   "updates.release.0.2.0.change.backLinks": "Czytnik historii i Event Tracker prowadzą z powrotem do odpowiednich stron wydarzeń, kart i postaci w tym serwisie."
 }

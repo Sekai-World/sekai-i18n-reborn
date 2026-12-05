@@ -262,5 +262,11 @@
   "updates.release.0.2.0.change.stories": "Stránky udalostí, kariet a postáv odkazujú priamo na svoje príbehy v Čítačke príbehov.",
   "updates.release.0.2.0.summary": "Prejdite z bočného panela do Čítačky príbehov, Live2D, Chibi a nástrojov a hneď uvidíte, že sa po kliknutí načítava.",
   "updates.release.0.2.0.title": "Ďalšie stránky a odkazy na príbehy",
+  "updates.release.0.2.1.change.downloads": "Sťahovanie skladby, hudby na pozadí udalosti alebo soundtracku z časti Môj Sekai sa už nekončí chybou.",
+  "updates.release.0.2.1.summary": "Sťahovanie skladieb, hudby udalostí a soundtrackov z časti Môj Sekai opäť funguje.",
+  "updates.release.0.2.1.title": "Opravené sťahovanie zvuku",
+  "updates.release.0.2.2.change.downloads": "Sťahovanie teraz funguje aj pri skladbách, ktorých názov verzie nie je v angličtine.",
+  "updates.release.0.2.2.summary": "Sťahovanie opäť funguje aj pri skladbách, ktorých názov verzie nie je v angličtine.",
+  "updates.release.0.2.2.title": "Opravené sťahovanie skladieb",
   "updates.release.0.2.0.change.backLinks": "Čítačka príbehov a Sledovanie udalostí odkazujú späť na zodpovedajúce stránky udalostí, kariet a postáv na tomto webe."
 }

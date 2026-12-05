@@ -262,5 +262,11 @@
   "updates.release.0.2.0.change.stories": "Evenement-, kaart- en personagepagina's linken rechtstreeks naar hun verhalen in de Verhalenlezer.",
   "updates.release.0.2.0.summary": "Ga vanuit de zijbalk naar de Verhalenlezer, Live2D, Chibi en de tools, en zie meteen dat er na een klik wordt geladen.",
   "updates.release.0.2.0.title": "Meer sites en verhaallinks",
+  "updates.release.0.2.1.change.downloads": "Het downloaden van een song, de achtergrondmuziek van een evenement of een MySekai-soundtrack mislukt niet meer met een foutmelding.",
+  "updates.release.0.2.1.summary": "Downloads van songs, evenementmuziek en MySekai-soundtracks werken weer.",
+  "updates.release.0.2.1.title": "Audiodownloads hersteld",
+  "updates.release.0.2.2.change.downloads": "Songs waarvan de versienaam niet in het Engels is, kunnen nu worden gedownload.",
+  "updates.release.0.2.2.summary": "Songdownloads werken weer voor songs waarvan de versienaam niet in het Engels is.",
+  "updates.release.0.2.2.title": "Songdownloads hersteld",
   "updates.release.0.2.0.change.backLinks": "De Verhalenlezer en Evenementen volgen linken terug naar de bijbehorende evenement-, kaart- en personagepagina's hier."
 }
