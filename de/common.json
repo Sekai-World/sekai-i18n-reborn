@@ -1,5 +1,7 @@
 {
   "aria.closeSidebar": "Navigation schließen",
+  "aria.collapseSidebar": "Navigation einklappen",
+  "aria.expandSidebar": "Navigation ausklappen",
   "aria.loadingPage": "Seite wird geladen",
   "aria.openSidebar": "Navigation öffnen",
   "aria.skipToMainContent": "Zum Hauptinhalt springen",
@@ -278,5 +280,10 @@
   "updates.release.0.3.0.change.mobile": "Auf Smartphones zeigt das Einstellungsmenü deine aktuelle Sprache in einer Zeile; tippe darauf, um in einer Vollbildliste eine andere Sprache zu wählen.",
   "updates.release.0.3.0.summary": "Finde deine Sprache schneller: Durchsuche das Sprachmenü und sieh die Website beim ersten Besuch in der Sprache deines Browsers.",
   "updates.release.0.3.0.title": "Einfachere Sprachauswahl",
+  "updates.release.0.4.0.change.collapse": "Auf breiten Bildschirmen verkleinert die Schaltfläche oben in der Seitenleiste diese auf eine schmale Spalte mit Symbolen, sodass die Seiten mehr Platz haben. Drücke sie erneut, um die vollständige Seitenleiste wieder anzuzeigen.",
+  "updates.release.0.4.0.change.labels": "Zeige in der schmalen Seitenleiste auf ein Symbol oder wechsle mit der Tastatur dorthin, um den Namen zu sehen.",
+  "updates.release.0.4.0.change.remember": "Die Website merkt sich deine Auswahl für den nächsten Besuch.",
+  "updates.release.0.4.0.summary": "Verkleinere die Seitenleiste auf breiten Bildschirmen zu Symbolen, damit die Seiten mehr Platz haben.",
+  "updates.release.0.4.0.title": "Kompakte Seitenleiste",
   "updates.release.0.2.0.change.backLinks": "Story-Reader und Event-Tracker verlinken zurück auf die passenden Event-, Karten- und Charakterseiten hier."
 }

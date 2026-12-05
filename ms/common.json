@@ -1,5 +1,7 @@
 {
   "aria.closeSidebar": "Tutup navigasi",
+  "aria.collapseSidebar": "Runtuhkan navigasi",
+  "aria.expandSidebar": "Kembangkan navigasi",
   "aria.loadingPage": "Sedang memuatkan halaman",
   "aria.openSidebar": "Buka navigasi",
   "aria.skipToMainContent": "Langkau ke kandungan utama",
@@ -278,5 +280,10 @@
   "updates.release.0.3.0.change.mobile": "Pada telefon, menu tetapan memaparkan bahasa semasa anda dalam satu baris; ketik baris itu untuk memilih bahasa lain daripada senarai skrin penuh.",
   "updates.release.0.3.0.summary": "Cari bahasa anda dengan lebih pantas: cari dalam menu bahasa, dan lihat laman dalam bahasa pelayar anda pada lawatan pertama.",
   "updates.release.0.3.0.title": "Pilihan bahasa lebih mudah",
+  "updates.release.0.4.0.change.collapse": "Pada skrin lebar, butang di bahagian atas bar sisi mengecilkannya menjadi lajur ikon yang sempit, supaya halaman mendapat lebih banyak ruang. Tekan sekali lagi untuk memaparkan semula bar sisi penuh.",
+  "updates.release.0.4.0.change.labels": "Dalam bar sisi yang sempit, tuding pada ikon atau beralih kepadanya dengan papan kekunci untuk melihat namanya.",
+  "updates.release.0.4.0.change.remember": "Laman mengingati pilihan anda pada lawatan seterusnya.",
+  "updates.release.0.4.0.summary": "Kecilkan bar sisi kepada ikon pada skrin lebar untuk memberi halaman lebih banyak ruang.",
+  "updates.release.0.4.0.title": "Bar sisi padat",
   "updates.release.0.2.0.change.backLinks": "Pembaca Cerita dan Penjejak Acara memaut kembali ke halaman acara, kad dan watak yang sepadan di sini."
 }

@@ -1,5 +1,7 @@
 {
   "aria.closeSidebar": "Cerrar la navegación",
+  "aria.collapseSidebar": "Contraer la navegación",
+  "aria.expandSidebar": "Expandir la navegación",
   "aria.loadingPage": "Cargando la página",
   "aria.openSidebar": "Abrir la navegación",
   "aria.skipToMainContent": "Saltar al contenido principal",
@@ -278,5 +280,10 @@
   "updates.release.0.3.0.change.mobile": "En el móvil, el menú de ajustes muestra tu idioma actual en una sola fila; tócala para elegir otro idioma en una lista a pantalla completa.",
   "updates.release.0.3.0.summary": "Encuentra tu idioma más rápido: busca en el menú de idiomas y ve el sitio en el idioma de tu navegador en tu primera visita.",
   "updates.release.0.3.0.title": "Elegir idioma es más fácil",
+  "updates.release.0.4.0.change.collapse": "En pantallas anchas, el botón de la parte superior de la barra lateral la reduce a una columna estrecha de iconos, para que las páginas tengan más espacio. Púlsalo de nuevo para recuperar la barra lateral completa.",
+  "updates.release.0.4.0.change.labels": "En la barra lateral estrecha, señala un icono o ve hasta él con el teclado para ver su nombre.",
+  "updates.release.0.4.0.change.remember": "El sitio recuerda tu elección la próxima vez que lo visites.",
+  "updates.release.0.4.0.summary": "Reduce la barra lateral a iconos en pantallas anchas para dar más espacio a las páginas.",
+  "updates.release.0.4.0.title": "Barra lateral compacta",
   "updates.release.0.2.0.change.backLinks": "El Lector de historias y Event Tracker enlazan de vuelta a las páginas correspondientes de eventos, cartas y personajes de este sitio."
 }

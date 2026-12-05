@@ -1,5 +1,7 @@
 {
   "aria.closeSidebar": "Navigatie sluiten",
+  "aria.collapseSidebar": "Navigatie inklappen",
+  "aria.expandSidebar": "Navigatie uitklappen",
   "aria.loadingPage": "Pagina laden",
   "aria.openSidebar": "Navigatie openen",
   "aria.skipToMainContent": "Naar de hoofdinhoud gaan",
@@ -278,5 +280,10 @@
   "updates.release.0.3.0.change.mobile": "Op telefoons toont het instellingenmenu je huidige taal op één rij; tik erop om een andere taal te kiezen in een schermvullende lijst.",
   "updates.release.0.3.0.summary": "Vind je taal sneller: zoek in het taalmenu en bekijk de site bij je eerste bezoek in de taal van je browser.",
   "updates.release.0.3.0.title": "Makkelijker een taal kiezen",
+  "updates.release.0.4.0.change.collapse": "Op brede schermen maakt de knop bovenaan de zijbalk er een smalle kolom met pictogrammen van, zodat pagina's meer ruimte krijgen. Druk er opnieuw op om de volledige zijbalk terug te halen.",
+  "updates.release.0.4.0.change.labels": "Wijs in de smalle zijbalk een pictogram aan of ga er met het toetsenbord naartoe om de naam te zien.",
+  "updates.release.0.4.0.change.remember": "De site onthoudt je keuze voor je volgende bezoek.",
+  "updates.release.0.4.0.summary": "Maak de zijbalk op brede schermen smal met alleen pictogrammen, zodat pagina's meer ruimte krijgen.",
+  "updates.release.0.4.0.title": "Compacte zijbalk",
   "updates.release.0.2.0.change.backLinks": "De Verhalenlezer en Evenementen volgen linken terug naar de bijbehorende evenement-, kaart- en personagepagina's hier."
 }

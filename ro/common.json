@@ -1,5 +1,7 @@
 {
   "aria.closeSidebar": "Închideți meniul de navigare",
+  "aria.collapseSidebar": "Restrângeți meniul de navigare",
+  "aria.expandSidebar": "Extindeți meniul de navigare",
   "aria.loadingPage": "Se încarcă pagina",
   "aria.openSidebar": "Deschideți meniul de navigare",
   "aria.skipToMainContent": "Treceți la conținutul principal",
@@ -278,5 +280,10 @@
   "updates.release.0.3.0.change.mobile": "Pe telefoane, meniul de setări afișează limba curentă pe un singur rând; atingeți-l pentru a alege altă limbă dintr-o listă pe tot ecranul.",
   "updates.release.0.3.0.summary": "Găsiți-vă limba mai repede: căutați în meniul de limbi și vedeți site-ul în limba browserului dumneavoastră la prima vizită.",
   "updates.release.0.3.0.title": "Alegerea limbii, mai simplă",
+  "updates.release.0.4.0.change.collapse": "Pe ecranele late, butonul din partea de sus a barei laterale o reduce la o coloană îngustă de pictograme, astfel încât paginile au mai mult spațiu. Apăsați-l din nou pentru a readuce bara laterală completă.",
+  "updates.release.0.4.0.change.labels": "În bara laterală îngustă, indicați o pictogramă sau ajungeți la ea cu tastatura pentru a-i vedea numele.",
+  "updates.release.0.4.0.change.remember": "Site-ul reține alegerea dumneavoastră la următoarea vizită.",
+  "updates.release.0.4.0.summary": "Reduceți bara laterală la pictograme pe ecranele late pentru a oferi paginilor mai mult spațiu.",
+  "updates.release.0.4.0.title": "Bară laterală compactă",
   "updates.release.0.2.0.change.backLinks": "Cititorul de povești și Urmărirea evenimentului trimit înapoi la paginile corespunzătoare de evenimente, cărți și personaje de aici."
 }

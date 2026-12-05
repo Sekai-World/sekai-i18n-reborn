@@ -1,5 +1,7 @@
 {
   "aria.closeSidebar": "Chiudi la navigazione",
+  "aria.collapseSidebar": "Comprimi la navigazione",
+  "aria.expandSidebar": "Espandi la navigazione",
   "aria.loadingPage": "Caricamento della pagina",
   "aria.openSidebar": "Apri la navigazione",
   "aria.skipToMainContent": "Vai al contenuto principale",
@@ -278,5 +280,10 @@
   "updates.release.0.3.0.change.mobile": "Sui telefoni, il menu delle impostazioni mostra la lingua attuale in una sola riga; toccala per scegliere un’altra lingua da un elenco a schermo intero.",
   "updates.release.0.3.0.summary": "Trova la tua lingua più in fretta: cerca nel menu delle lingue e visualizza il sito nella lingua del tuo browser alla prima visita.",
   "updates.release.0.3.0.title": "Scelta della lingua più semplice",
+  "updates.release.0.4.0.change.collapse": "Sugli schermi larghi, il pulsante in cima alla barra laterale la riduce a una stretta colonna di icone, così le pagine hanno più spazio. Premilo di nuovo per riavere la barra laterale completa.",
+  "updates.release.0.4.0.change.labels": "Nella barra laterale stretta, passa il puntatore su un’icona o raggiungila con la tastiera per vederne il nome.",
+  "updates.release.0.4.0.change.remember": "Il sito ricorda la tua scelta alla visita successiva.",
+  "updates.release.0.4.0.summary": "Riduci la barra laterale a icone sugli schermi larghi per dare più spazio alle pagine.",
+  "updates.release.0.4.0.title": "Barra laterale compatta",
   "updates.release.0.2.0.change.backLinks": "Il Lettore di storie e il Monitor eventi rimandano alle pagine corrispondenti di eventi, carte e personaggi di questo sito."
 }

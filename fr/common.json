@@ -1,5 +1,7 @@
 {
   "aria.closeSidebar": "Fermer la navigation",
+  "aria.collapseSidebar": "Réduire la navigation",
+  "aria.expandSidebar": "Développer la navigation",
   "aria.loadingPage": "Chargement de la page",
   "aria.openSidebar": "Ouvrir la navigation",
   "aria.skipToMainContent": "Passer au contenu principal",
@@ -278,5 +280,10 @@
   "updates.release.0.3.0.change.mobile": "Sur téléphone, le menu des paramètres affiche votre langue actuelle sur une seule ligne ; touchez-la pour choisir une autre langue dans une liste en plein écran.",
   "updates.release.0.3.0.summary": "Trouvez votre langue plus vite : recherchez dans le menu des langues et découvrez le site dans la langue de votre navigateur dès votre première visite.",
   "updates.release.0.3.0.title": "Choix de la langue simplifié",
+  "updates.release.0.4.0.change.collapse": "Sur les grands écrans, le bouton en haut du menu latéral le réduit à une étroite colonne d’icônes, ce qui laisse plus de place aux pages. Appuyez de nouveau dessus pour retrouver le menu latéral complet.",
+  "updates.release.0.4.0.change.labels": "Dans le menu latéral réduit, pointez une icône ou atteignez-la au clavier pour voir son nom.",
+  "updates.release.0.4.0.change.remember": "Le site se souvient de votre choix à votre prochaine visite.",
+  "updates.release.0.4.0.summary": "Réduisez le menu latéral à des icônes sur les grands écrans pour laisser plus de place aux pages.",
+  "updates.release.0.4.0.title": "Menu latéral compact",
   "updates.release.0.2.0.change.backLinks": "Le Lecteur d'histoires et le Suivi des événements renvoient vers les pages d’événement, de carte et de personnage correspondantes ici."
 }

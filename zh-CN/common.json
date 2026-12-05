@@ -1,5 +1,7 @@
 {
   "aria.closeSidebar": "关闭导航",
+  "aria.collapseSidebar": "收起导航",
+  "aria.expandSidebar": "展开导航",
   "aria.loadingPage": "正在加载页面",
   "aria.openSidebar": "打开导航",
   "aria.switchTheme": "切换主题模式",
@@ -278,5 +280,10 @@
   "updates.release.0.3.0.change.mobile": "在手机上，设置菜单用一行显示当前语言；点按即可在全屏列表中选择其他语言。",
   "updates.release.0.3.0.summary": "更快找到你的语言：可以在语言菜单中搜索，首次访问时网站还会以浏览器语言显示。",
   "updates.release.0.3.0.title": "选择语言更方便",
+  "updates.release.0.4.0.change.collapse": "在宽屏上，侧边栏顶部的按钮可以把侧边栏收成一列只有图标的窄条，让页面有更多空间。再按一次即可恢复完整的侧边栏。",
+  "updates.release.0.4.0.change.labels": "在窄侧边栏中，将指针移到图标上或用键盘移到图标上，即可看到它的名称。",
+  "updates.release.0.4.0.change.remember": "网站会记住你的选择，下次访问时保持不变。",
+  "updates.release.0.4.0.summary": "在宽屏上把侧边栏收成图标，让页面有更多空间。",
+  "updates.release.0.4.0.title": "紧凑侧边栏",
   "updates.release.0.2.0.change.backLinks": "剧情阅读器和活动追踪器可跳转回本站对应的活动、卡牌和角色页面。"
 }

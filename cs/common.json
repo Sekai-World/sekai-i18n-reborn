@@ -1,5 +1,7 @@
 {
   "aria.closeSidebar": "Zavřít navigaci",
+  "aria.collapseSidebar": "Sbalit navigaci",
+  "aria.expandSidebar": "Rozbalit navigaci",
   "aria.loadingPage": "Načítání stránky",
   "aria.openSidebar": "Otevřít navigaci",
   "aria.skipToMainContent": "Přeskočit na hlavní obsah",
@@ -278,5 +280,10 @@
   "updates.release.0.3.0.change.mobile": "Na telefonech nabídka nastavení zobrazuje aktuální jazyk na jednom řádku; klepnutím na něj vyberete jiný jazyk ze seznamu přes celou obrazovku.",
   "updates.release.0.3.0.summary": "Najděte svůj jazyk rychleji: hledejte v nabídce jazyků a při první návštěvě uvidíte web v jazyce svého prohlížeče.",
   "updates.release.0.3.0.title": "Snazší výběr jazyka",
+  "updates.release.0.4.0.change.collapse": "Na širokých obrazovkách tlačítko v horní části postranního panelu panel zúží na úzký sloupec ikon, takže stránky mají víc místa. Dalším stisknutím vrátíte celý postranní panel zpět.",
+  "updates.release.0.4.0.change.labels": "V úzkém postranním panelu najeďte na ikonu nebo na ni přejděte klávesnicí a zobrazí se její název.",
+  "updates.release.0.4.0.change.remember": "Web si vaši volbu zapamatuje pro příští návštěvu.",
+  "updates.release.0.4.0.summary": "Na širokých obrazovkách zúžte postranní panel na ikony, aby stránky měly víc místa.",
+  "updates.release.0.4.0.title": "Kompaktní postranní panel",
   "updates.release.0.2.0.change.backLinks": "Čtečka příběhů a Sledování událostí odkazují zpět na odpovídající stránky událostí, karet a postav na tomto webu."
 }
