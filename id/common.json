@@ -1,5 +1,7 @@
 {
   "aria.closeSidebar": "Tutup navigasi",
+  "aria.collapseSidebar": "Ciutkan navigasi",
+  "aria.expandSidebar": "Luaskan navigasi",
   "aria.loadingPage": "Memuat halaman",
   "aria.openSidebar": "Buka navigasi",
   "aria.skipToMainContent": "Lompat ke konten utama",
@@ -278,5 +280,10 @@
   "updates.release.0.3.0.change.mobile": "Di ponsel, menu pengaturan menampilkan bahasa Anda saat ini dalam satu baris; ketuk baris itu untuk memilih bahasa lain dari daftar layar penuh.",
   "updates.release.0.3.0.summary": "Temukan bahasa Anda lebih cepat: cari di menu bahasa, dan lihat situs dalam bahasa browser Anda pada kunjungan pertama.",
   "updates.release.0.3.0.title": "Memilih bahasa jadi lebih mudah",
+  "updates.release.0.4.0.change.collapse": "Di layar lebar, tombol di bagian atas bilah sisi menciutkannya menjadi kolom ikon yang sempit, sehingga halaman mendapat lebih banyak ruang. Tekan lagi untuk menampilkan kembali bilah sisi secara penuh.",
+  "updates.release.0.4.0.change.labels": "Di bilah sisi yang sempit, arahkan kursor ke ikon atau pindah ke ikon itu dengan keyboard untuk melihat namanya.",
+  "updates.release.0.4.0.change.remember": "Situs mengingat pilihan Anda pada kunjungan berikutnya.",
+  "updates.release.0.4.0.summary": "Ciutkan bilah sisi menjadi ikon di layar lebar agar halaman mendapat lebih banyak ruang.",
+  "updates.release.0.4.0.title": "Bilah sisi ringkas",
   "updates.release.0.2.0.change.backLinks": "Pembaca Cerita dan Pelacak Event menautkan kembali ke halaman event, kartu, dan karakter yang sesuai di sini."
 }

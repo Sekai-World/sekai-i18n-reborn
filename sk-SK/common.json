@@ -1,5 +1,7 @@
 {
   "aria.closeSidebar": "Zavrieť navigačnú ponuku",
+  "aria.collapseSidebar": "Zbaliť navigačnú ponuku",
+  "aria.expandSidebar": "Rozbaliť navigačnú ponuku",
   "aria.loadingPage": "Načítavanie stránky",
   "aria.openSidebar": "Otvoriť navigačnú ponuku",
   "aria.skipToMainContent": "Prejsť na hlavný obsah",
@@ -278,5 +280,10 @@
   "updates.release.0.3.0.change.mobile": "Na telefónoch ponuka nastavení zobrazuje aktuálny jazyk v jednom riadku; ťuknutím naň vyberiete iný jazyk zo zoznamu na celú obrazovku.",
   "updates.release.0.3.0.summary": "Nájdite svoj jazyk rýchlejšie: hľadajte v ponuke jazykov a pri prvej návšteve uvidíte web v jazyku svojho prehliadača.",
   "updates.release.0.3.0.title": "Jednoduchší výber jazyka",
+  "updates.release.0.4.0.change.collapse": "Na širokých obrazovkách tlačidlo v hornej časti bočného panela panel zúži na úzky stĺpec ikon, takže stránky majú viac miesta. Ďalším stlačením vrátite celý bočný panel späť.",
+  "updates.release.0.4.0.change.labels": "V úzkom bočnom paneli ukážte na ikonu alebo na ňu prejdite klávesnicou a zobrazí sa jej názov.",
+  "updates.release.0.4.0.change.remember": "Web si vašu voľbu zapamätá pri ďalšej návšteve.",
+  "updates.release.0.4.0.summary": "Na širokých obrazovkách zúžte bočný panel na ikony, aby stránky mali viac miesta.",
+  "updates.release.0.4.0.title": "Kompaktný bočný panel",
   "updates.release.0.2.0.change.backLinks": "Čítačka príbehov a Sledovanie udalostí odkazujú späť na zodpovedajúce stránky udalostí, kariet a postáv na tomto webe."
 }

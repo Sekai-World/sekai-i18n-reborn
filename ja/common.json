@@ -1,5 +1,7 @@
 {
   "aria.closeSidebar": "ナビゲーションを閉じる",
+  "aria.collapseSidebar": "ナビゲーションを折りたたむ",
+  "aria.expandSidebar": "ナビゲーションを展開する",
   "aria.loadingPage": "ページを読み込み中",
   "aria.openSidebar": "ナビゲーションを開く",
   "aria.switchTheme": "テーマモードを切り替え",
@@ -278,5 +280,10 @@
   "updates.release.0.3.0.change.mobile": "スマートフォンでは、設定メニューに現在の言語が1行で表示されます。タップすると、全画面のリストから別の言語を選べます。",
   "updates.release.0.3.0.summary": "言語がより早く見つかります。言語メニューで検索でき、初回アクセス時にはブラウザの言語でサイトが表示されます。",
   "updates.release.0.3.0.title": "言語を選びやすくなりました",
+  "updates.release.0.4.0.change.collapse": "幅の広い画面では、サイドバー上部のボタンでサイドバーをアイコンだけの細い列に縮められ、ページを広く使えます。もう一度押すと元のサイドバーに戻ります。",
+  "updates.release.0.4.0.change.labels": "細いサイドバーでは、アイコンにポインターを合わせるか、キーボードで移動すると名前が表示されます。",
+  "updates.release.0.4.0.change.remember": "選んだ状態は次回アクセス時も保持されます。",
+  "updates.release.0.4.0.summary": "幅の広い画面でサイドバーをアイコンだけに縮めて、ページを広く使えます。",
+  "updates.release.0.4.0.title": "コンパクトなサイドバー",
   "updates.release.0.2.0.change.backLinks": "ストーリーリーダーとイベントトラッカーから、このサイトの該当するイベント、カード、キャラクターのページに戻れます。"
 }

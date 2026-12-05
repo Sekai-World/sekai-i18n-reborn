@@ -1,5 +1,7 @@
 {
   "aria.closeSidebar": "Đóng thanh điều hướng",
+  "aria.collapseSidebar": "Thu gọn thanh điều hướng",
+  "aria.expandSidebar": "Mở rộng thanh điều hướng",
   "aria.loadingPage": "Đang tải trang",
   "aria.openSidebar": "Mở thanh điều hướng",
   "aria.skipToMainContent": "Chuyển đến nội dung chính",
@@ -278,5 +280,10 @@
   "updates.release.0.3.0.change.mobile": "Trên điện thoại, menu cài đặt hiển thị ngôn ngữ hiện tại trên một dòng; chạm vào đó để chọn ngôn ngữ khác trong danh sách toàn màn hình.",
   "updates.release.0.3.0.summary": "Tìm ngôn ngữ của bạn nhanh hơn: tìm trong menu ngôn ngữ và xem trang web bằng ngôn ngữ của trình duyệt ngay lần truy cập đầu tiên.",
   "updates.release.0.3.0.title": "Chọn ngôn ngữ dễ hơn",
+  "updates.release.0.4.0.change.collapse": "Trên màn hình rộng, nút ở đầu thanh bên thu thanh này lại thành một cột biểu tượng hẹp để trang có thêm không gian. Nhấn lần nữa để hiện lại toàn bộ thanh bên.",
+  "updates.release.0.4.0.change.labels": "Trong thanh bên hẹp, trỏ vào một biểu tượng hoặc di chuyển tới đó bằng bàn phím để xem tên.",
+  "updates.release.0.4.0.change.remember": "Trang web ghi nhớ lựa chọn của bạn cho lần truy cập sau.",
+  "updates.release.0.4.0.summary": "Thu thanh bên thành các biểu tượng trên màn hình rộng để trang có thêm không gian.",
+  "updates.release.0.4.0.title": "Thanh bên gọn hơn",
   "updates.release.0.2.0.change.backLinks": "Trình đọc cốt truyện và Theo dõi sự kiện liên kết ngược về các trang sự kiện, thẻ và nhân vật tương ứng tại đây."
 }

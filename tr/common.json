@@ -1,5 +1,7 @@
 {
   "aria.closeSidebar": "Gezinme menüsünü kapat",
+  "aria.collapseSidebar": "Gezinme menüsünü daralt",
+  "aria.expandSidebar": "Gezinme menüsünü genişlet",
   "aria.loadingPage": "Sayfa yükleniyor",
   "aria.openSidebar": "Gezinme menüsünü aç",
   "aria.skipToMainContent": "Ana içeriğe geç",
@@ -278,5 +280,10 @@
   "updates.release.0.3.0.change.mobile": "Telefonlarda ayarlar menüsü geçerli dilinizi tek satırda gösterir; tam ekran listeden başka bir dil seçmek için bu satıra dokunun.",
   "updates.release.0.3.0.summary": "Dilinizi daha hızlı bulun: dil menüsünde arama yapın ve ilk ziyaretinizde siteyi tarayıcınızın dilinde görün.",
   "updates.release.0.3.0.title": "Daha kolay dil seçimi",
+  "updates.release.0.4.0.change.collapse": "Geniş ekranlarda kenar çubuğunun üstündeki düğme, çubuğu dar bir simge sütununa küçültür; böylece sayfalara daha fazla yer kalır. Tam kenar çubuğunu geri getirmek için düğmeye yeniden basın.",
+  "updates.release.0.4.0.change.labels": "Dar kenar çubuğunda bir simgenin adını görmek için üzerine gelin veya klavyeyle o simgeye gidin.",
+  "updates.release.0.4.0.change.remember": "Site, seçiminizi bir sonraki ziyaretinizde hatırlar.",
+  "updates.release.0.4.0.summary": "Sayfalara daha fazla yer açmak için geniş ekranlarda kenar çubuğunu simgelere küçültün.",
+  "updates.release.0.4.0.title": "Kompakt kenar çubuğu",
   "updates.release.0.2.0.change.backLinks": "Hikâye Okuyucu ve Etkinlik Takipçisi, buradaki ilgili etkinlik, kart ve karakter sayfalarına geri bağlantı veriyor."
 }

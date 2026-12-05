@@ -1,5 +1,7 @@
 {
   "aria.closeSidebar": "關閉導航",
+  "aria.collapseSidebar": "收合導航",
+  "aria.expandSidebar": "展開導航",
   "aria.loadingPage": "正在載入頁面",
   "aria.openSidebar": "開啟導航",
   "aria.switchTheme": "切換主題模式",
@@ -278,5 +280,10 @@
   "updates.release.0.3.0.change.mobile": "在手機上，設定選單會用一行顯示目前的語言；點一下即可在全螢幕清單中選擇其他語言。",
   "updates.release.0.3.0.summary": "更快找到你的語言：可以在語言選單中搜尋，首次造訪時網站還會以瀏覽器語言顯示。",
   "updates.release.0.3.0.title": "選擇語言更方便",
+  "updates.release.0.4.0.change.collapse": "在寬螢幕上，側邊欄頂部的按鈕可以把側邊欄收成一列只有圖示的窄條，讓頁面有更多空間。再按一次即可恢復完整的側邊欄。",
+  "updates.release.0.4.0.change.labels": "在窄側邊欄中，將指標移到圖示上或用鍵盤移到圖示上，即可看到它的名稱。",
+  "updates.release.0.4.0.change.remember": "網站會記住你的選擇，下次造訪時維持不變。",
+  "updates.release.0.4.0.summary": "在寬螢幕上把側邊欄收成圖示，讓頁面有更多空間。",
+  "updates.release.0.4.0.title": "精簡側邊欄",
   "updates.release.0.2.0.change.backLinks": "劇情閱讀器和活動追蹤器可前往本站對應的活動、卡片和角色頁面。"
 }

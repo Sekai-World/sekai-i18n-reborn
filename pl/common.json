@@ -1,5 +1,7 @@
 {
   "aria.closeSidebar": "Zamknij nawigację",
+  "aria.collapseSidebar": "Zwiń nawigację",
+  "aria.expandSidebar": "Rozwiń nawigację",
   "aria.loadingPage": "Wczytywanie strony",
   "aria.openSidebar": "Otwórz nawigację",
   "aria.skipToMainContent": "Przejdź do głównej treści",
@@ -278,5 +280,10 @@
   "updates.release.0.3.0.change.mobile": "Na telefonach menu ustawień pokazuje bieżący język w jednym wierszu; dotknij go, aby wybrać inny język z listy na pełnym ekranie.",
   "updates.release.0.3.0.summary": "Znajdź swój język szybciej: przeszukuj menu języków, a przy pierwszej wizycie zobacz stronę w języku swojej przeglądarki.",
   "updates.release.0.3.0.title": "Łatwiejszy wybór języka",
+  "updates.release.0.4.0.change.collapse": "Na szerokich ekranach przycisk u góry panelu bocznego zwęża go do wąskiej kolumny ikon, dzięki czemu strony mają więcej miejsca. Naciśnij go ponownie, aby przywrócić pełny panel boczny.",
+  "updates.release.0.4.0.change.labels": "W wąskim panelu bocznym wskaż ikonę lub przejdź do niej klawiaturą, aby zobaczyć jej nazwę.",
+  "updates.release.0.4.0.change.remember": "Strona zapamięta Twój wybór przy następnej wizycie.",
+  "updates.release.0.4.0.summary": "Zwęź panel boczny do ikon na szerokich ekranach, aby strony miały więcej miejsca.",
+  "updates.release.0.4.0.title": "Kompaktowy panel boczny",
   "updates.release.0.2.0.change.backLinks": "Czytnik historii i Event Tracker prowadzą z powrotem do odpowiednich stron wydarzeń, kart i postaci w tym serwisie."
 }
