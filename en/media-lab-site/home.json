@@ -1,7 +1,8 @@
 {
-  "home.tagline": "Read Project Sekai stories and explore Live2D models — more labs on the way.",
+  "home.tagline": "Read Project Sekai stories and preview Live2D and chibi models.",
+  "home.title": "Media Lab",
   "home.tracks.assetViewer.badge": "In preparation",
-  "home.tracks.assetViewer.description": "Browse model bundles, textures, and animation clips in the 3D asset viewer. Its route shell lands with the asset pipeline work.",
+  "home.tracks.assetViewer.description": "A viewer for model bundles, textures, and animation clips, arriving with the asset pipeline.",
   "home.tracks.assetViewer.pending": "Not available yet",
   "home.tracks.assetViewer.title": "3D Asset Lab",
   "home.tracks.chibi.action": "Open Chibi Studio",
@@ -13,8 +14,8 @@
   "home.tracks.live2d.description": "Preview Live2D models with textures, motions, and physics on an interactive stage.",
   "home.tracks.live2d.title": "Live2D Studio",
   "home.tracks.storyReader.action": "Open Story Reader",
-  "home.tracks.storyReader.badge": "Text & Live2D",
-  "home.tracks.storyReader.description": "Browse unit, event, card, character, special, and area-talk stories; read them as text or play them on a Live2D stage.",
+  "home.tracks.storyReader.badge": "Text and Live2D",
+  "home.tracks.storyReader.description": "Read stories as plain text or play them on a Live2D stage. Pick a story type to start.",
   "home.tracks.storyReader.title": "Story Reader",
   "support.cta": "Support this project"
 }

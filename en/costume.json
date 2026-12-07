@@ -3,8 +3,11 @@
   "costume.characterAll": "All characters",
   "costume.characterChange": "Change character",
   "costume.characters": "Characters",
+  "costume.charactersError": "The character list could not be loaded.",
+  "costume.charactersLoading": "Loading characters...",
   "costume.characterTitle": "Character",
   "costume.colors": "Colors",
+  "costume.count": "{count, plural, one {# costume} other {# costumes}}",
   "costume.designer": "Designer",
   "costume.detailError": "This costume could not be loaded. Please try again.",
   "costume.empty": "No costumes match these filters. Try other filters or another region.",
@@ -23,6 +26,7 @@
   "costume.publishedAt": "Published",
   "costume.rarity.normal": "Normal",
   "costume.rarity.rare": "Rare",
+  "costume.rarityAll": "All rarities",
   "costume.rarityTitle": "Rarity",
   "costume.results": "Results",
   "costume.retry": "Try again",
@@ -30,5 +34,8 @@
   "costume.searchAction": "Search",
   "costume.sortAscending": "Ascending",
   "costume.sortDescending": "Descending",
-  "costume.sortOrder": "ID order"
+  "costume.sortOrder": "ID order",
+  "costume.wearerCount": "Worn by {count}",
+  "costume.wearerOnly": "{name} only",
+  "costume.wornBy": "Worn by"
 }

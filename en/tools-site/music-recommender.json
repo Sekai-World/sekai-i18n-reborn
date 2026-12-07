@@ -3,6 +3,7 @@
   "musicRecommender.boostMultiplier": "Boost multiplier",
   "musicRecommender.controls": "JP Solo inputs",
   "musicRecommender.controlsDescription": "Enter your displayed total team power and other values to request recommendations.",
+  "musicRecommender.dataHeading": "Data",
   "musicRecommender.deckBonus": "Deck bonus (%)",
   "musicRecommender.deckBonusHint": "In a World Bloom event, enter the total including the support deck bonus.",
   "musicRecommender.deckPower": "Total team power",
@@ -123,6 +124,7 @@
   "musicRecommender.regionDataUnavailable": "The song list for this region could not be loaded.",
   "musicRecommender.regionNote": "Uses Japanese song data. Songs released only in this region are not included.",
   "musicRecommender.reset": "Reset inputs",
+  "musicRecommender.resultCount": "Top {shown} of {total}",
   "musicRecommender.results": "Recommended songs",
   "musicRecommender.score": "Estimated live score",
   "musicRecommender.scoreMetric": "Estimated score per live",
@@ -138,9 +140,10 @@
   "musicRecommender.sourceSelfHosted": "sekai.best (self-hosted)",
   "musicRecommender.sourceSwitchHint": "Changing the source reloads music metadata. Results never fall back silently.",
   "musicRecommender.sourceUnavailable": "Unknown or invalid source",
+  "musicRecommender.teamHeading": "Team",
   "musicRecommender.title": "JP Solo music recommender",
   "musicRecommender.unavailable": "Recommendations are unavailable for the requested settings.",
-  "musicRecommender.unsupported": "Unavailable",
+  "musicRecommender.unsupported": "Not available yet",
   "musicRecommender.unsupportedMode": "This recommendation mode is not supported.",
   "musicRecommender.unsupportedRegion": "Recommendations are not available for this region."
 }

@@ -14,12 +14,14 @@
   "honor.categoryLabel": "Title category",
   "honor.empty": "No titles found. Try another region.",
   "honor.error": "Titles could not be loaded. Please try again.",
+  "honor.groupTotal": "{count, plural, one {# title group} other {# title groups}}",
   "honor.level": "Level {level}",
   "honor.levels": "Title levels",
   "honor.loading": "Loading titles...",
   "honor.loadingMore": "Loading more titles...",
   "honor.loadMore": "Load more titles",
   "honor.loadMoreError": "More titles could not be loaded.",
+  "honor.maxLevel": "Max level {level}",
   "honor.memberCount": "Titles: {count}",
   "honor.next": "Next",
   "honor.page": "Page {page} of {total}",
@@ -35,5 +37,6 @@
   "honor.sortAscending": "Ascending",
   "honor.sortDescending": "Descending",
   "honor.sortOrder": "Title ID order",
+  "honor.titleCount": "{count, plural, one {# title} other {# titles}}",
   "honor.unnamed": "Title"
 }

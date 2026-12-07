@@ -4,7 +4,14 @@
   "unitMembersEmpty": "No members are available for this unit.",
   "unitPageTitlePrefix": "Unit",
   "unitProfileTitle": "Profile",
+  "unitRetry": "Try again",
   "unitRosterTitle": "Members",
+  "unitSongsEmpty": "No songs are available for this unit yet.",
+  "unitSongsLoadFailed": "Songs could not be loaded.",
+  "unitSongsLoading": "Loading songs...",
+  "unitSongsTitle": "Unit songs",
+  "unitSongsViewAll": "View all",
+  "unitSongsViewAllLabel": "View all {unit} songs",
   "unitSupportMembersTitle": "Support members",
   "unitUnavailable": "This unit is not available in the selected region."
 }
