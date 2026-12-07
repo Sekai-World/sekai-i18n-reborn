@@ -27,6 +27,7 @@
   "gachaUnavailableInCurrentRegion": "This gacha is not available in the current region. Switch region using the badges.",
   "homeEventDataRequestFailed": "Failed to request event data.",
   "homeEventDataUnavailable": "Event data is temporarily unavailable.",
+  "homeEventNoneRunning": "No event is running right now.",
   "musicUnavailableInCurrentRegion": "This music is not available in the current region. Switch region using the badges.",
   "virtualLiveUnavailableInCurrentRegion": "This virtual live is not available in the current region. Switch region using the badges."
 }

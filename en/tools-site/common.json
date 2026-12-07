@@ -1,6 +1,7 @@
 {
   "aria.switchUiLanguage": "Switch interface language",
   "errorPage.description": "Something went wrong while loading this page.",
+  "errorPage.errorKicker": "Page unavailable",
   "errorPage.homeAction": "Back to home",
   "errorPage.kicker": "Sekai Tools",
   "errorPage.nextStep": "Try loading the page again, or return to the tools home.",
@@ -8,6 +9,7 @@
   "errorPage.notFoundTitle": "We couldn't find that page",
   "errorPage.retryAction": "Try again",
   "errorPage.title": "This page couldn't load",
+  "errorPage.tryLater": "If this keeps happening, please try again later.",
   "home.bannerAltSuffix": "event banner",
   "home.bannerUnavailable": "Banner unavailable",
   "home.countdownEnded": "Event has ended",
