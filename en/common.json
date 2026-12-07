@@ -216,6 +216,7 @@
   "settings.currentLanguage": "Current",
   "settings.gameContentRegion": "Preferred Content Region",
   "settings.gameContentRegionDescription": "Sets the default region for home and database links.",
+  "settings.gameContentRegionHint": "Switching also moves this page to the chosen region.",
   "settings.interfaceLanguage": "Interface Language",
   "settings.lowMotionMode": "Low Motion Mode",
   "settings.lowMotionModeDescription": "Reduce animations and motion effects across the site.",
