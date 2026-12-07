@@ -35,6 +35,8 @@
   "cardRelatedEventsTitle": "関連イベント",
   "cardSkillTitle": "スキル",
   "cardStatsTitle": "ステータス",
+  "cardTab.overview": "概要",
+  "cardTab.related": "関連",
   "costsLabel": "コスト",
   "debugCardJsonTitle": "カードJSON",
   "durationLabel": "継続時間",

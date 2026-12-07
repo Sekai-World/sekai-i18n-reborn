@@ -1,4 +1,5 @@
 {
+  "comic.count": "{count, plural, one {# strip} other {# strips}}",
   "comic.empty": "Geen strips voldoen aan deze zoekopdracht. Probeer andere woorden of een andere regio.",
   "comic.error": "De strips konden niet worden geladen. Probeer het opnieuw.",
   "comic.loading": "Strips laden…",
@@ -9,5 +10,8 @@
   "comic.results": "Resultaten",
   "comic.retry": "Opnieuw proberen",
   "comic.search": "Strips zoeken",
-  "comic.searchAction": "Zoeken"
+  "comic.searchAction": "Zoeken",
+  "comic.sortAscending": "Oplopend",
+  "comic.sortDescending": "Aflopend",
+  "comic.sortOrder": "Volgorde van afleveringen"
 }

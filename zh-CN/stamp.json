@@ -8,6 +8,7 @@
   "stamp.characterAll": "全部角色",
   "stamp.characterChange": "更换角色",
   "stamp.characterTitle": "角色",
+  "stamp.count": "{count, plural, other {# 张贴纸}}",
   "stamp.empty": "没有符合这些筛选条件的贴纸。请尝试其他筛选条件或地区。",
   "stamp.error": "无法加载贴纸，请重试。",
   "stamp.loadMore": "加载更多",
@@ -35,5 +36,6 @@
   "stamp.source.live": "虚拟演出",
   "stamp.source.other": "其他",
   "stamp.source.rank": "角色等级",
-  "stamp.source.shop": "贴纸商店"
+  "stamp.source.shop": "贴纸商店",
+  "stamp.sourceAll": "全部来源"
 }

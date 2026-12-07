@@ -35,6 +35,7 @@
   "rankingRewardsLoadingLabel": "Se încarcă recompensele...",
   "rankingRewardsLoadErrorLabel": "Nu s-au putut încărca toate recompensele. Încercați din nou.",
   "eventRarityBonusLabel": "Bonus de raritate",
+  "eventStatus.upcoming": "În curând",
   "eventVirtualLiveTitle": "Spectacol virtual",
   "eventListEmpty": "Nu s-a găsit niciun eveniment.",
   "eventListEnd": "Nu mai sunt evenimente.",
@@ -53,5 +54,7 @@
   "eventTypeValues.worldLink": "Legătura lumilor",
   "world_bloom": "Legătura lumilor",
   "pageTitle.eventPrefix": "Eveniment",
-  "eventStoryReaderLink": "Citește povestea evenimentului"
+  "eventStoryReaderLink": "Citește povestea evenimentului",
+  "eventTab.images": "Imagini",
+  "eventTab.overview": "Prezentare generală"
 }

@@ -34,6 +34,8 @@
   "cardRelatedEventsTitle": "Bijbehorende evenementen",
   "cardSkillTitle": "Vaardigheid",
   "cardStatsTitle": "Statistieken",
+  "cardTab.overview": "Overzicht",
+  "cardTab.related": "Gerelateerd",
   "costsLabel": "Kosten",
   "debugCardJsonTitle": "Kaart-JSON",
   "durationLabel": "Duur",

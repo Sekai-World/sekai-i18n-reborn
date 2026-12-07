@@ -8,6 +8,7 @@
   "stamp.characterAll": "Všetky postavy",
   "stamp.characterChange": "Zmeniť postavu",
   "stamp.characterTitle": "Postava",
+  "stamp.count": "{count, plural, one {# nálepka} few {# nálepky} many {# nálepky} other {# nálepok}}",
   "stamp.empty": "Žiadne nálepky nezodpovedajú týmto filtrom. Skúste upraviť filtre alebo vybrať iný región.",
   "stamp.error": "Nálepky sa nepodarilo načítať. Skúste to znova.",
   "stamp.loadMore": "Načítať ďalšie",
@@ -35,5 +36,6 @@
   "stamp.source.live": "Virtuálne vystúpenie",
   "stamp.source.other": "Ostatné",
   "stamp.source.rank": "Hodnosť postavy",
-  "stamp.source.shop": "Obchod s nálepkami"
+  "stamp.source.shop": "Obchod s nálepkami",
+  "stamp.sourceAll": "Všetky zdroje"
 }

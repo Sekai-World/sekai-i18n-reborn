@@ -8,6 +8,7 @@
   "gachaUnavailableInCurrentRegion": "이 가챠는 현재 지역에서 사용할 수 없습니다. 배지를 사용해 지역을 전환하세요.",
   "homeEventDataRequestFailed": "이벤트 데이터 요청에 실패했습니다.",
   "homeEventDataUnavailable": "이벤트 데이터를 일시적으로 사용할 수 없습니다.",
+  "homeEventNoneRunning": "현재 진행 중인 이벤트가 없습니다.",
   "musicUnavailableInCurrentRegion": "이 곡은 현재 지역에서 사용할 수 없습니다. 배지로 지역을 전환하세요.",
   "failedToLoadVirtualLiveData": "버추얼 라이브 데이터를 불러오지 못했습니다.",
   "virtualLiveUnavailableInCurrentRegion": "현재 지역에서는 이 버추얼 라이브를 이용할 수 없습니다. 배지를 사용해 지역을 전환하세요.",

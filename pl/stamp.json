@@ -8,6 +8,7 @@
   "stamp.characterAll": "Wszystkie postacie",
   "stamp.characterChange": "Zmień postać",
   "stamp.characterTitle": "Postać",
+  "stamp.count": "{count, plural, one {# naklejka} few {# naklejki} many {# naklejek} other {# naklejki}}",
   "stamp.empty": "Żadne naklejki nie pasują do tych filtrów. Spróbuj użyć innych filtrów lub wybrać inny region.",
   "stamp.error": "Nie udało się wczytać naklejek. Spróbuj ponownie.",
   "stamp.loadMore": "Wczytaj więcej",
@@ -35,5 +36,6 @@
   "stamp.source.live": "Wirtualny koncert",
   "stamp.source.other": "Pozostałe",
   "stamp.source.rank": "Ranga postaci",
-  "stamp.source.shop": "Sklep z naklejkami"
+  "stamp.source.shop": "Sklep z naklejkami",
+  "stamp.sourceAll": "Wszystkie źródła"
 }

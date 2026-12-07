@@ -1,6 +1,8 @@
 {
   "aria.switchUiLanguage": "החלפת שפת הממשק",
+  "breadcrumbLabel": "פירורי לחם",
   "errorPage.description": "הדף נתקל בבעיה בזמן הטעינה.",
+  "errorPage.errorKicker": "הדף אינו זמין",
   "errorPage.homeAction": "חזרה לדף הבית",
   "errorPage.kicker": "Sekai Media Lab",
   "errorPage.nextStep": "אפשר לנסות שוב את הדף או לחזור לדף הבית של המעבדה.",
@@ -8,6 +10,7 @@
   "errorPage.notFoundTitle": "הנתיב לא נמצא",
   "errorPage.retryAction": "נסו שוב",
   "errorPage.title": "משהו השתבש",
+  "errorPage.tryLater": "אם הבעיה נמשכת, נסו שוב מאוחר יותר.",
   "navigation.assetViewer": "מעבדת נכסים תלת־ממדית",
   "navigation.chibi": "Chibi Studio",
   "navigation.closeSidebar": "סגירת סרגל הצד",

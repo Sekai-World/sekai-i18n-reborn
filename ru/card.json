@@ -34,6 +34,8 @@
   "cardRelatedEventsTitle": "Связанные события",
   "cardSkillTitle": "Навык",
   "cardStatsTitle": "Характеристики",
+  "cardTab.overview": "Обзор",
+  "cardTab.related": "Связанное",
   "costsLabel": "Затраты",
   "debugCardJsonTitle": "JSON карточки",
   "durationLabel": "Длительность",

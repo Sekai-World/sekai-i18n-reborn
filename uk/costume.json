@@ -3,8 +3,11 @@
   "costume.characterAll": "Усі персонажі",
   "costume.characterChange": "Змінити персонажа",
   "costume.characters": "Персонажі",
+  "costume.charactersError": "Не вдалося завантажити список персонажів.",
+  "costume.charactersLoading": "Завантаження персонажів...",
   "costume.characterTitle": "Персонаж",
   "costume.colors": "Кольори",
+  "costume.count": "{count, plural, one {# костюм} few {# костюми} many {# костюмів} other {# костюма}}",
   "costume.designer": "Дизайн",
   "costume.detailError": "Не вдалося завантажити цей костюм. Спробуйте ще раз.",
   "costume.empty": "За цими фільтрами костюмів не знайдено. Спробуйте змінити фільтри або вибрати інший регіон.",
@@ -23,6 +26,7 @@
   "costume.publishedAt": "Опубліковано",
   "costume.rarity.normal": "Звичайний",
   "costume.rarity.rare": "Рідкісний",
+  "costume.rarityAll": "Усі рідкості",
   "costume.rarityTitle": "Рідкість",
   "costume.results": "Результати",
   "costume.retry": "Спробувати ще раз",
@@ -30,5 +34,8 @@
   "costume.searchAction": "Шукати",
   "costume.sortAscending": "За зростанням",
   "costume.sortDescending": "За спаданням",
-  "costume.sortOrder": "За ID"
+  "costume.sortOrder": "За ID",
+  "costume.wearerCount": "Носять: {count}",
+  "costume.wearerOnly": "Лише {name}",
+  "costume.wornBy": "Носять"
 }

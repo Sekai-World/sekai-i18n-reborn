@@ -34,6 +34,8 @@
   "cardRelatedEventsTitle": "Event Terkait",
   "cardSkillTitle": "Kemampuan",
   "cardStatsTitle": "Statistik",
+  "cardTab.overview": "Ringkasan",
+  "cardTab.related": "Terkait",
   "costsLabel": "Biaya",
   "debugCardJsonTitle": "JSON Kartu",
   "durationLabel": "Durasi",

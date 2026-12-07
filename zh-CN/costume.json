@@ -3,8 +3,11 @@
   "costume.characterAll": "全部角色",
   "costume.characterChange": "更换角色",
   "costume.characters": "角色",
+  "costume.charactersError": "无法加载角色列表。",
+  "costume.charactersLoading": "正在加载角色...",
   "costume.characterTitle": "角色",
   "costume.colors": "颜色",
+  "costume.count": "{count, plural, other {# 套服装}}",
   "costume.designer": "设计师",
   "costume.detailError": "无法加载这套服装，请重试。",
   "costume.empty": "没有符合这些筛选条件的服装。请尝试其他筛选条件或地区。",
@@ -23,6 +26,7 @@
   "costume.publishedAt": "发布日期",
   "costume.rarity.normal": "普通",
   "costume.rarity.rare": "稀有",
+  "costume.rarityAll": "全部稀有度",
   "costume.rarityTitle": "稀有度",
   "costume.results": "搜索结果",
   "costume.retry": "重试",
@@ -30,5 +34,8 @@
   "costume.searchAction": "搜索",
   "costume.sortAscending": "升序",
   "costume.sortDescending": "降序",
-  "costume.sortOrder": "按 ID 排序"
+  "costume.sortOrder": "按 ID 排序",
+  "costume.wearerCount": "{count} 人可穿",
+  "costume.wearerOnly": "仅限{name}",
+  "costume.wornBy": "可穿着角色"
 }

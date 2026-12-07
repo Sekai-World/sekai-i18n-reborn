@@ -39,6 +39,7 @@
   "eventRankingRewardsTitle": "ランキング報酬",
   "eventRankingRewardTopLabel": "上位ランク",
   "eventRarityBonusLabel": "レアリティボーナス",
+  "eventStatus.upcoming": "開催予定",
   "eventTypeLabel": "イベントタイプ",
   "eventTypeValues.cheerfulCarnival": "チアフルカーニバル",
   "eventTypeValues.marathon": "マラソン",
@@ -53,5 +54,7 @@
   "eventHonorBonusHonorLabel": "称号",
   "eventHonorRewardLabel": "称号ランキング報酬",
   "eventBondsHonorRewardLabel": "キズナ称号ランキング報酬",
-  "eventStoryReaderLink": "イベントストーリーを読む"
+  "eventStoryReaderLink": "イベントストーリーを読む",
+  "eventTab.images": "画像",
+  "eventTab.overview": "概要"
 }

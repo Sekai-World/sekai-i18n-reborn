@@ -35,6 +35,7 @@
   "rankingRewardsLoadingLabel": "Načítavanie odmien...",
   "rankingRewardsLoadErrorLabel": "Nepodarilo sa načítať všetky odmeny. Skúste to znova.",
   "eventRarityBonusLabel": "Bonus za vzácnosť",
+  "eventStatus.upcoming": "Pripravuje sa",
   "eventVirtualLiveTitle": "Virtuálne vystúpenie",
   "eventListEmpty": "Nenašli sa žiadne udalosti.",
   "eventListEnd": "Ďalšie udalosti už nie sú.",
@@ -53,5 +54,7 @@
   "eventTypeValues.worldLink": "Prepojenie svetov",
   "world_bloom": "Prepojenie svetov",
   "pageTitle.eventPrefix": "Udalosť",
-  "eventStoryReaderLink": "Čítať príbeh udalosti"
+  "eventStoryReaderLink": "Čítať príbeh udalosti",
+  "eventTab.images": "Obrázky",
+  "eventTab.overview": "Prehľad"
 }

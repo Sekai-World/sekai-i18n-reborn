@@ -8,6 +8,7 @@
   "stamp.characterAll": "Все персонажи",
   "stamp.characterChange": "Сменить персонажа",
   "stamp.characterTitle": "Персонаж",
+  "stamp.count": "{count, plural, one {# штамп} few {# штампа} many {# штампов} other {# штампа}}",
   "stamp.empty": "По этим фильтрам штампы не найдены. Попробуйте изменить фильтры или выбрать другой регион.",
   "stamp.error": "Не удалось загрузить штампы. Попробуйте ещё раз.",
   "stamp.loadMore": "Загрузить ещё",
@@ -35,5 +36,6 @@
   "stamp.source.live": "Виртуальный лайв",
   "stamp.source.other": "Другое",
   "stamp.source.rank": "Ранг персонажа",
-  "stamp.source.shop": "Магазин штампов"
+  "stamp.source.shop": "Магазин штампов",
+  "stamp.sourceAll": "Все источники"
 }

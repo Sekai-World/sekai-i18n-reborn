@@ -1,6 +1,8 @@
 {
   "aria.switchUiLanguage": "Schimbați limba interfeței",
+  "breadcrumbLabel": "Cale de navigare",
   "errorPage.description": "Pagina a întâmpinat o problemă la încărcare.",
+  "errorPage.errorKicker": "Pagină indisponibilă",
   "errorPage.homeAction": "Înapoi la pagina principală",
   "errorPage.kicker": "Sekai Media Lab",
   "errorPage.nextStep": "Puteți reîncerca pagina sau reveni la pagina principală a laboratorului.",
@@ -8,6 +10,7 @@
   "errorPage.notFoundTitle": "Ruta nu a fost găsită",
   "errorPage.retryAction": "Încercați din nou",
   "errorPage.title": "Ceva nu a funcționat",
+  "errorPage.tryLater": "Dacă problema persistă, încercați din nou mai târziu.",
   "navigation.assetViewer": "Laborator de resurse 3D",
   "navigation.chibi": "Chibi Studio",
   "navigation.closeSidebar": "Închideți bara laterală",

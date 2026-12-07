@@ -8,6 +8,7 @@
   "stamp.characterAll": "Alle Charaktere",
   "stamp.characterChange": "Charakter wechseln",
   "stamp.characterTitle": "Charakter",
+  "stamp.count": "{count, plural, one {# Sticker} other {# Sticker}}",
   "stamp.empty": "Keine Sticker entsprechen diesen Filtern. Probiere andere Filter oder eine andere Region.",
   "stamp.error": "Sticker konnten nicht geladen werden. Versuch es erneut.",
   "stamp.loadMore": "Mehr laden",
@@ -35,5 +36,6 @@
   "stamp.source.live": "Virtual Live",
   "stamp.source.other": "Sonstige",
   "stamp.source.rank": "Charakterrang",
-  "stamp.source.shop": "Sticker-Shop"
+  "stamp.source.shop": "Sticker-Shop",
+  "stamp.sourceAll": "Alle Quellen"
 }

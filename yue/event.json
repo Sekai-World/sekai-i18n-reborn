@@ -35,6 +35,7 @@
   "rankingRewardsLoadingLabel": "載入緊獎勵……",
   "rankingRewardsLoadErrorLabel": "載入唔到全部獎勵。請再試一次。",
   "eventRarityBonusLabel": "稀有度加成",
+  "eventStatus.upcoming": "即將開始",
   "eventVirtualLiveTitle": "虛擬演出",
   "eventListEmpty": "搵唔到活動。",
   "eventListEnd": "冇更多活動。",
@@ -53,5 +54,7 @@
   "eventTypeValues.worldLink": "World Link",
   "world_bloom": "World Link",
   "pageTitle.eventPrefix": "活動",
-  "eventStoryReaderLink": "睇活動劇情"
+  "eventStoryReaderLink": "睇活動劇情",
+  "eventTab.images": "圖片",
+  "eventTab.overview": "概覽"
 }

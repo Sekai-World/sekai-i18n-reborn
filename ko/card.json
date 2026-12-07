@@ -23,6 +23,8 @@
   "cardRelatedEventsTitle": "관련 이벤트",
   "cardSkillTitle": "스킬",
   "cardStatsTitle": "스테이터스",
+  "cardTab.overview": "개요",
+  "cardTab.related": "관련",
   "costsLabel": "비용",
   "debugCardJsonTitle": "카드 JSON",
   "durationLabel": "지속 시간",

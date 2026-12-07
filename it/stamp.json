@@ -8,6 +8,7 @@
   "stamp.characterAll": "Tutti i personaggi",
   "stamp.characterChange": "Cambia personaggio",
   "stamp.characterTitle": "Personaggio",
+  "stamp.count": "{count, plural, one {# adesivo} other {# adesivi}}",
   "stamp.empty": "Nessun adesivo corrisponde a questi filtri. Prova altri filtri o un’altra regione.",
   "stamp.error": "Impossibile caricare gli adesivi. Riprova.",
   "stamp.loadMore": "Carica altro",
@@ -35,5 +36,6 @@
   "stamp.source.live": "Live virtuale",
   "stamp.source.other": "Altro",
   "stamp.source.rank": "Rango del personaggio",
-  "stamp.source.shop": "Negozio degli adesivi"
+  "stamp.source.shop": "Negozio degli adesivi",
+  "stamp.sourceAll": "Tutte le fonti"
 }

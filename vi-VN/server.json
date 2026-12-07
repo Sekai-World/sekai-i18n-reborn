@@ -5,6 +5,7 @@
   "failedToLoadEventData": "Không thể tải dữ liệu sự kiện.",
   "homeEventDataRequestFailed": "Không thể yêu cầu dữ liệu sự kiện.",
   "homeEventDataUnavailable": "Dữ liệu sự kiện hiện tạm thời không khả dụng.",
+  "homeEventNoneRunning": "Hiện không có sự kiện nào đang diễn ra.",
   "gachaUnavailableInCurrentRegion": "Gacha này không khả dụng ở khu vực hiện tại. Hãy dùng huy hiệu để chuyển khu vực.",
   "failedToLoadGachaData": "Không thể tải dữ liệu gacha.",
   "musicUnavailableInCurrentRegion": "Bài hát này không khả dụng ở khu vực hiện tại. Hãy dùng huy hiệu để chuyển khu vực.",

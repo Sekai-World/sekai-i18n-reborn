@@ -8,6 +8,7 @@
   "stamp.characterAll": "كل الشخصيات",
   "stamp.characterChange": "تغيير الشخصية",
   "stamp.characterTitle": "الشخصية",
+  "stamp.count": "{count, plural, zero {لا أختام} one {ختم واحد} two {ختمان} few {# أختام} many {# ختمًا} other {# ختمًا}}",
   "stamp.empty": "لا توجد أختام تطابق هذه المرشحات. جرّب مرشحات أخرى أو منطقة مختلفة.",
   "stamp.error": "تعذّر تحميل الأختام. يُرجى المحاولة مرة أخرى.",
   "stamp.loadMore": "تحميل المزيد",
@@ -35,5 +36,6 @@
   "stamp.source.live": "العرض الافتراضي المباشر",
   "stamp.source.other": "أخرى",
   "stamp.source.rank": "رتبة الشخصية",
-  "stamp.source.shop": "متجر الأختام"
+  "stamp.source.shop": "متجر الأختام",
+  "stamp.sourceAll": "كل المصادر"
 }

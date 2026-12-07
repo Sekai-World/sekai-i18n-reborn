@@ -17,7 +17,6 @@
   "characterMissionExp": "EXP +{count}",
   "characterMissionExtra": "EX",
   "characterMissionGoalCount": "{count, plural, one {# goal} other {# goals}}",
-  "characterMissionGoalCountOne": "1 goal",
   "characterMissionLevel": "Level {level} · {count}",
   "characterMissionLevelsError": "Level goals could not be loaded.",
   "characterMissionLevelsLoading": "Loading level goals...",

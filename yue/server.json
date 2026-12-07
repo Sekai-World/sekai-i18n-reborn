@@ -5,6 +5,7 @@
   "failedToLoadEventData": "載入活動資料失敗。",
   "homeEventDataRequestFailed": "未能取得活動資料。",
   "homeEventDataUnavailable": "活動資料暫時未能使用。",
+  "homeEventNoneRunning": "而家冇進行緊嘅活動。",
   "gachaUnavailableInCurrentRegion": "呢個抽卡喺目前地區冇提供。可以用地區徽章切換地區。",
   "failedToLoadGachaData": "載入抽卡資料失敗。",
   "musicUnavailableInCurrentRegion": "呢首歌喺目前地區冇提供。可以用地區徽章切換地區。",

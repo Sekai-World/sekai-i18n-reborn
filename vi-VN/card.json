@@ -34,6 +34,8 @@
   "cardRelatedEventsTitle": "Sự kiện liên quan",
   "cardSkillTitle": "Kỹ năng",
   "cardStatsTitle": "Chỉ số",
+  "cardTab.overview": "Tổng quan",
+  "cardTab.related": "Liên quan",
   "costsLabel": "Chi phí",
   "debugCardJsonTitle": "JSON thẻ",
   "durationLabel": "Thời lượng",

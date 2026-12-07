@@ -1,4 +1,5 @@
 {
+  "comic.count": "{count, plural, other {# komik}}",
   "comic.empty": "Tiada komik yang sepadan dengan carian ini. Cuba perkataan lain atau rantau lain.",
   "comic.error": "Komik tidak dapat dimuatkan. Sila cuba lagi.",
   "comic.loading": "Sedang memuatkan komik...",
@@ -9,5 +10,8 @@
   "comic.results": "Hasil",
   "comic.retry": "Cuba lagi",
   "comic.search": "Cari komik",
-  "comic.searchAction": "Cari"
+  "comic.searchAction": "Cari",
+  "comic.sortAscending": "Menaik",
+  "comic.sortDescending": "Menurun",
+  "comic.sortOrder": "Susunan episod"
 }

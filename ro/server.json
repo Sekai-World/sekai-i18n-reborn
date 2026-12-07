@@ -5,6 +5,7 @@
   "failedToLoadEventData": "Nu s-au putut încărca datele evenimentului.",
   "homeEventDataRequestFailed": "Nu s-au putut solicita datele evenimentului.",
   "homeEventDataUnavailable": "Datele evenimentului sunt temporar indisponibile.",
+  "homeEventNoneRunning": "Momentan nu se desfășoară niciun eveniment.",
   "gachaUnavailableInCurrentRegion": "Acest gacha nu este disponibil în regiunea curentă. Schimbați regiunea folosind insignele.",
   "failedToLoadGachaData": "Nu s-au putut încărca datele gacha.",
   "musicUnavailableInCurrentRegion": "Această melodie nu este disponibilă în regiunea curentă. Schimbați regiunea folosind insignele.",

@@ -34,6 +34,8 @@
   "cardRelatedEventsTitle": "Eventi correlati",
   "cardSkillTitle": "Abilità",
   "cardStatsTitle": "Statistiche",
+  "cardTab.overview": "Panoramica",
+  "cardTab.related": "Correlati",
   "costsLabel": "Costi",
   "debugCardJsonTitle": "JSON della carta",
   "durationLabel": "Durata",

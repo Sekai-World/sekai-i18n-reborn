@@ -1,4 +1,5 @@
 {
+  "comic.count": "{count, plural, one {# komiks} few {# komiksy} many {# komiksu} other {# komiksů}}",
   "comic.empty": "Tomuto hledání neodpovídají žádné komiksy. Zkuste jiná slova nebo jiný region.",
   "comic.error": "Komiksy se nepodařilo načíst. Zkuste to znovu.",
   "comic.loading": "Načítání komiksů...",
@@ -9,5 +10,8 @@
   "comic.results": "Výsledky",
   "comic.retry": "Zkusit znovu",
   "comic.search": "Hledat komiksy",
-  "comic.searchAction": "Hledat"
+  "comic.searchAction": "Hledat",
+  "comic.sortAscending": "Vzestupně",
+  "comic.sortDescending": "Sestupně",
+  "comic.sortOrder": "Pořadí epizod"
 }

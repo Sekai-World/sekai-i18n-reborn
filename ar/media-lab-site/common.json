@@ -1,6 +1,8 @@
 {
   "aria.switchUiLanguage": "تبديل لغة الواجهة",
+  "breadcrumbLabel": "مسار التنقل",
   "errorPage.description": "واجهت الصفحة مشكلة أثناء التحميل.",
+  "errorPage.errorKicker": "الصفحة غير متاحة",
   "errorPage.homeAction": "العودة إلى الرئيسية",
   "errorPage.kicker": "Sekai Media Lab",
   "errorPage.nextStep": "يمكنك إعادة محاولة الصفحة أو العودة إلى رئيسية المختبر.",
@@ -8,6 +10,7 @@
   "errorPage.notFoundTitle": "المسار غير موجود",
   "errorPage.retryAction": "حاول مرة أخرى",
   "errorPage.title": "حدث خطأ ما",
+  "errorPage.tryLater": "إذا استمرت المشكلة، فيُرجى المحاولة مرة أخرى لاحقًا.",
   "navigation.assetViewer": "مختبر الأصول ثلاثية الأبعاد",
   "navigation.chibi": "Chibi Studio",
   "navigation.closeSidebar": "إغلاق الشريط الجانبي",

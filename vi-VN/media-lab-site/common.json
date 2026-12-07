@@ -1,6 +1,8 @@
 {
   "aria.switchUiLanguage": "Đổi ngôn ngữ giao diện",
+  "breadcrumbLabel": "Đường dẫn điều hướng",
   "errorPage.description": "Trang gặp sự cố khi tải.",
+  "errorPage.errorKicker": "Trang không khả dụng",
   "errorPage.homeAction": "Về trang chủ",
   "errorPage.kicker": "Sekai Media Lab",
   "errorPage.nextStep": "Bạn có thể thử tải lại trang hoặc quay về trang chủ của Lab.",
@@ -8,6 +10,7 @@
   "errorPage.notFoundTitle": "Không tìm thấy đường dẫn",
   "errorPage.retryAction": "Thử lại",
   "errorPage.title": "Đã xảy ra lỗi",
+  "errorPage.tryLater": "Nếu lỗi vẫn tiếp diễn, hãy thử lại sau.",
   "navigation.assetViewer": "3D Asset Lab",
   "navigation.chibi": "Chibi Studio",
   "navigation.closeSidebar": "Đóng thanh bên",

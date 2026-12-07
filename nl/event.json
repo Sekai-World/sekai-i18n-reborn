@@ -35,6 +35,7 @@
   "rankingRewardsLoadingLabel": "Beloningen laden…",
   "rankingRewardsLoadErrorLabel": "Niet alle beloningen konden worden geladen. Probeer het opnieuw.",
   "eventRarityBonusLabel": "Zeldzaamheidsbonus",
+  "eventStatus.upcoming": "Binnenkort",
   "eventVirtualLiveTitle": "Virtuele liveshow",
   "eventListEmpty": "Geen evenementen gevonden.",
   "eventListEnd": "Geen evenementen meer.",
@@ -53,5 +54,7 @@
   "eventTypeValues.worldLink": "World Link",
   "world_bloom": "World Link",
   "pageTitle.eventPrefix": "Evenement",
-  "eventStoryReaderLink": "Evenementverhaal lezen"
+  "eventStoryReaderLink": "Evenementverhaal lezen",
+  "eventTab.images": "Afbeeldingen",
+  "eventTab.overview": "Overzicht"
 }

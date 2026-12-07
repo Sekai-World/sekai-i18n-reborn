@@ -1,6 +1,8 @@
 {
   "aria.switchUiLanguage": "Сменить язык интерфейса",
+  "breadcrumbLabel": "Навигационная цепочка",
   "errorPage.description": "При загрузке страницы возникла проблема.",
+  "errorPage.errorKicker": "Страница недоступна",
   "errorPage.homeAction": "На главную",
   "errorPage.kicker": "Sekai Media Lab",
   "errorPage.nextStep": "Можно повторить загрузку страницы или вернуться на главную лаборатории.",
@@ -8,6 +10,7 @@
   "errorPage.notFoundTitle": "Маршрут не найден",
   "errorPage.retryAction": "Повторить",
   "errorPage.title": "Что-то пошло не так",
+  "errorPage.tryLater": "Если проблема не исчезнет, попробуйте позже.",
   "navigation.assetViewer": "Лаборатория 3D-ресурсов",
   "navigation.chibi": "Chibi Studio",
   "navigation.closeSidebar": "Закрыть боковую панель",

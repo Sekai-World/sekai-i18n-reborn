@@ -35,6 +35,7 @@
   "rankingRewardsLoadingLabel": "A carregar recompensas...",
   "rankingRewardsLoadErrorLabel": "Não foi possível carregar todas as recompensas. Tente novamente.",
   "eventRarityBonusLabel": "Bónus de Raridade",
+  "eventStatus.upcoming": "Em Breve",
   "eventVirtualLiveTitle": "Live Virtual",
   "eventListEmpty": "Não foram encontrados eventos.",
   "eventListEnd": "Não existem mais eventos.",
@@ -53,5 +54,7 @@
   "eventTypeValues.worldLink": "Ligação Mundial",
   "world_bloom": "Ligação Mundial",
   "pageTitle.eventPrefix": "Evento",
-  "eventStoryReaderLink": "Ler história do evento"
+  "eventStoryReaderLink": "Ler história do evento",
+  "eventTab.images": "Imagens",
+  "eventTab.overview": "Visão geral"
 }

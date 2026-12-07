@@ -3,8 +3,11 @@
   "costume.characterAll": "כל הדמויות",
   "costume.characterChange": "החלפת דמות",
   "costume.characters": "דמויות",
+  "costume.charactersError": "טעינת רשימת הדמויות נכשלה.",
+  "costume.charactersLoading": "הדמויות נטענות...",
   "costume.characterTitle": "דמות",
   "costume.colors": "צבעים",
+  "costume.count": "{count, plural, one {תלבושת אחת} two {שתי תלבושות} other {# תלבושות}}",
   "costume.designer": "עיצוב",
   "costume.detailError": "טעינת התלבושת נכשלה. נסו שוב.",
   "costume.empty": "לא נמצאו תלבושות שתואמות למסננים האלה. נסו מסננים אחרים או אזור אחר.",
@@ -23,6 +26,7 @@
   "costume.publishedAt": "פורסם",
   "costume.rarity.normal": "רגיל",
   "costume.rarity.rare": "נדיר",
+  "costume.rarityAll": "כל הנדירויות",
   "costume.rarityTitle": "נדירות",
   "costume.results": "תוצאות",
   "costume.retry": "ניסיון חוזר",
@@ -30,5 +34,8 @@
   "costume.searchAction": "חיפוש",
   "costume.sortAscending": "בסדר עולה",
   "costume.sortDescending": "בסדר יורד",
-  "costume.sortOrder": "סדר לפי מזהה"
+  "costume.sortOrder": "סדר לפי מזהה",
+  "costume.wearerCount": "לובשים: {count}",
+  "costume.wearerOnly": "{name} בלבד",
+  "costume.wornBy": "לובשים"
 }

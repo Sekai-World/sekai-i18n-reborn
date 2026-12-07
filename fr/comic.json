@@ -1,4 +1,5 @@
 {
+  "comic.count": "{count, plural, one {# bande dessinée} other {# bandes dessinées}}",
   "comic.empty": "Aucune bande dessinée ne correspond à cette recherche. Essayez d’autres mots ou une autre région.",
   "comic.error": "Impossible de charger les bandes dessinées. Réessayez.",
   "comic.loading": "Chargement des bandes dessinées…",
@@ -9,5 +10,8 @@
   "comic.results": "Résultats",
   "comic.retry": "Réessayer",
   "comic.search": "Rechercher des bandes dessinées",
-  "comic.searchAction": "Rechercher"
+  "comic.searchAction": "Rechercher",
+  "comic.sortAscending": "Croissant",
+  "comic.sortDescending": "Décroissant",
+  "comic.sortOrder": "Ordre des épisodes"
 }

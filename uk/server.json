@@ -5,6 +5,7 @@
   "failedToLoadEventData": "Не вдалося завантажити дані події.",
   "homeEventDataRequestFailed": "Не вдалося отримати дані події.",
   "homeEventDataUnavailable": "Дані події тимчасово недоступні.",
+  "homeEventNoneRunning": "Зараз немає активних подій.",
   "gachaUnavailableInCurrentRegion": "Ця ґача недоступна в поточному регіоні. Змініть регіон за допомогою позначок.",
   "failedToLoadGachaData": "Не вдалося завантажити дані ґачі.",
   "musicUnavailableInCurrentRegion": "Ця пісня недоступна в поточному регіоні. Змініть регіон за допомогою позначок.",

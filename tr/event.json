@@ -35,6 +35,7 @@
   "rankingRewardsLoadingLabel": "Ödüller yükleniyor...",
   "rankingRewardsLoadErrorLabel": "Tüm ödüller yüklenemedi. Yeniden deneyin.",
   "eventRarityBonusLabel": "Nadirlik Bonusu",
+  "eventStatus.upcoming": "Yaklaşan",
   "eventVirtualLiveTitle": "Sanal Canlı Etkinlik",
   "eventListEmpty": "Etkinlik bulunamadı.",
   "eventListEnd": "Başka etkinlik yok.",
@@ -53,5 +54,7 @@
   "eventTypeValues.worldLink": "Dünya Bağlantısı",
   "world_bloom": "Dünya Bağlantısı",
   "pageTitle.eventPrefix": "Etkinlik",
-  "eventStoryReaderLink": "Etkinlik hikâyesini oku"
+  "eventStoryReaderLink": "Etkinlik hikâyesini oku",
+  "eventTab.images": "Görseller",
+  "eventTab.overview": "Genel bakış"
 }

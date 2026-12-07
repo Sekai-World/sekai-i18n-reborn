@@ -35,6 +35,7 @@
   "rankingRewardsLoadingLabel": "Belohnungen werden geladen …",
   "rankingRewardsLoadErrorLabel": "Nicht alle Belohnungen konnten geladen werden. Versuch es erneut.",
   "eventRarityBonusLabel": "Seltenheitsbonus",
+  "eventStatus.upcoming": "Demnächst",
   "eventVirtualLiveTitle": "Virtual Live",
   "eventListEmpty": "Keine Events gefunden.",
   "eventListEnd": "Keine weiteren Events.",
@@ -53,5 +54,7 @@
   "eventTypeValues.worldLink": "World Link",
   "world_bloom": "World Link",
   "pageTitle.eventPrefix": "Event",
-  "eventStoryReaderLink": "Event-Geschichte lesen"
+  "eventStoryReaderLink": "Event-Geschichte lesen",
+  "eventTab.images": "Bilder",
+  "eventTab.overview": "Übersicht"
 }

@@ -34,6 +34,8 @@
   "cardRelatedEventsTitle": "אירועים קשורים",
   "cardSkillTitle": "מיומנות",
   "cardStatsTitle": "נתונים",
+  "cardTab.overview": "סקירה",
+  "cardTab.related": "קשורים",
   "costsLabel": "עלויות",
   "debugCardJsonTitle": "נתוני קלף בפורמט JSON",
   "durationLabel": "משך",

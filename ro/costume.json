@@ -3,8 +3,11 @@
   "costume.characterAll": "Toate personajele",
   "costume.characterChange": "Schimbați personajul",
   "costume.characters": "Personaje",
+  "costume.charactersError": "Lista de personaje nu a putut fi încărcată.",
+  "costume.charactersLoading": "Se încarcă personajele...",
   "costume.characterTitle": "Personaj",
   "costume.colors": "Culori",
+  "costume.count": "{count, plural, one {# costum} few {# costume} other {# de costume}}",
   "costume.designer": "Design",
   "costume.detailError": "Nu s-a putut încărca acest costum. Încercați din nou.",
   "costume.empty": "Nu există costume care să corespundă acestor filtre. Încercați alte filtre sau altă regiune.",
@@ -23,6 +26,7 @@
   "costume.publishedAt": "Publicat",
   "costume.rarity.normal": "Normal",
   "costume.rarity.rare": "Rar",
+  "costume.rarityAll": "Toate raritățile",
   "costume.rarityTitle": "Raritate",
   "costume.results": "Rezultate",
   "costume.retry": "Încercați din nou",
@@ -30,5 +34,8 @@
   "costume.searchAction": "Căutați",
   "costume.sortAscending": "Crescător",
   "costume.sortDescending": "Descrescător",
-  "costume.sortOrder": "Ordinea ID-ului"
+  "costume.sortOrder": "Ordinea ID-ului",
+  "costume.wearerCount": "Purtat de {count}",
+  "costume.wearerOnly": "Doar {name}",
+  "costume.wornBy": "Purtat de"
 }

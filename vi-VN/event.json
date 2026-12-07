@@ -35,6 +35,7 @@
   "rankingRewardsLoadingLabel": "Đang tải phần thưởng...",
   "rankingRewardsLoadErrorLabel": "Không thể tải toàn bộ phần thưởng. Hãy thử lại.",
   "eventRarityBonusLabel": "Điểm cộng độ hiếm",
+  "eventStatus.upcoming": "Sắp diễn ra",
   "eventVirtualLiveTitle": "Virtual Live",
   "eventListEmpty": "Không tìm thấy sự kiện nào.",
   "eventListEnd": "Không còn sự kiện nào nữa.",
@@ -53,5 +54,7 @@
   "eventTypeValues.worldLink": "World Link",
   "world_bloom": "World Link",
   "pageTitle.eventPrefix": "Sự kiện",
-  "eventStoryReaderLink": "Đọc cốt truyện sự kiện"
+  "eventStoryReaderLink": "Đọc cốt truyện sự kiện",
+  "eventTab.images": "Hình ảnh",
+  "eventTab.overview": "Tổng quan"
 }

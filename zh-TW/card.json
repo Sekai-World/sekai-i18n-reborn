@@ -34,6 +34,8 @@
   "cardRelatedEventsTitle": "關聯活動",
   "cardSkillTitle": "技能",
   "cardStatsTitle": "屬性值",
+  "cardTab.overview": "總覽",
+  "cardTab.related": "相關",
   "costsLabel": "花費",
   "debugCardJsonTitle": "卡片 JSON",
   "durationLabel": "持續時間",

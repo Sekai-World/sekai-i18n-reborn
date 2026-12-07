@@ -1,4 +1,5 @@
 {
+  "comic.count": "{count, plural, one {# komiks} few {# komiksy} many {# komiksów} other {# komiksu}}",
   "comic.empty": "Żadne komiksy nie pasują do tego wyszukiwania. Spróbuj innych słów lub wybierz inny region.",
   "comic.error": "Nie udało się wczytać komiksów. Spróbuj ponownie.",
   "comic.loading": "Wczytywanie komiksów...",
@@ -9,5 +10,8 @@
   "comic.results": "Wyniki",
   "comic.retry": "Spróbuj ponownie",
   "comic.search": "Szukaj komiksów",
-  "comic.searchAction": "Szukaj"
+  "comic.searchAction": "Szukaj",
+  "comic.sortAscending": "Rosnąco",
+  "comic.sortDescending": "Malejąco",
+  "comic.sortOrder": "Kolejność odcinków"
 }

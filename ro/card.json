@@ -34,6 +34,8 @@
   "cardRelatedEventsTitle": "Evenimente asociate",
   "cardSkillTitle": "Abilitate",
   "cardStatsTitle": "Statistici",
+  "cardTab.overview": "Prezentare generală",
+  "cardTab.related": "Asociate",
   "costsLabel": "Costuri",
   "debugCardJsonTitle": "JSON-ul cardului",
   "durationLabel": "Durată",

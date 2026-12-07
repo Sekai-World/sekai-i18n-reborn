@@ -1,6 +1,8 @@
 {
   "aria.switchUiLanguage": "Alternar idioma da interface",
+  "breadcrumbLabel": "Trilha de navegação",
   "errorPage.description": "A página teve um problema ao carregar.",
+  "errorPage.errorKicker": "Página indisponível",
   "errorPage.homeAction": "Voltar ao início",
   "errorPage.kicker": "Sekai Media Lab",
   "errorPage.nextStep": "Você pode tentar a página novamente ou voltar ao início do laboratório.",
@@ -8,6 +10,7 @@
   "errorPage.notFoundTitle": "Rota não encontrada",
   "errorPage.retryAction": "Tentar novamente",
   "errorPage.title": "Algo deu errado",
+  "errorPage.tryLater": "Se isso continuar acontecendo, tente novamente mais tarde.",
   "navigation.assetViewer": "Laboratório de recursos 3D",
   "navigation.chibi": "Chibi Studio",
   "navigation.closeSidebar": "Fechar barra lateral",

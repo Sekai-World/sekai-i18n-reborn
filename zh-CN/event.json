@@ -39,6 +39,7 @@
   "eventRankingRewardsTitle": "排名奖励",
   "eventRankingRewardTopLabel": "高排名",
   "eventRarityBonusLabel": "稀有度加成",
+  "eventStatus.upcoming": "即将开始",
   "eventTypeLabel": "活动类型",
   "eventTypeValues.cheerfulCarnival": "欢乐嘉年华",
   "eventTypeValues.marathon": "马拉松",
@@ -53,5 +54,7 @@
   "eventHonorBonusHonorLabel": "称号",
   "eventHonorRewardLabel": "称号排名奖励",
   "eventBondsHonorRewardLabel": "羁绊称号排名奖励",
-  "eventStoryReaderLink": "阅读活动剧情"
+  "eventStoryReaderLink": "阅读活动剧情",
+  "eventTab.images": "图片",
+  "eventTab.overview": "概览"
 }

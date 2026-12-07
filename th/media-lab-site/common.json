@@ -1,6 +1,8 @@
 {
   "aria.switchUiLanguage": "เปลี่ยนภาษาของอินเทอร์เฟซ",
+  "breadcrumbLabel": "เส้นทางนำทาง",
   "errorPage.description": "เกิดปัญหาขณะโหลดหน้านี้",
+  "errorPage.errorKicker": "ไม่มีหน้านี้",
   "errorPage.homeAction": "กลับหน้าแรก",
   "errorPage.kicker": "Sekai Media Lab",
   "errorPage.nextStep": "คุณสามารถลองโหลดหน้าอีกครั้ง หรือกลับไปที่หน้าแรกของ Lab",
@@ -8,6 +10,7 @@
   "errorPage.notFoundTitle": "ไม่พบเส้นทาง",
   "errorPage.retryAction": "ลองอีกครั้ง",
   "errorPage.title": "เกิดข้อผิดพลาด",
+  "errorPage.tryLater": "หากยังเป็นอยู่ โปรดลองอีกครั้งภายหลัง",
   "navigation.assetViewer": "3D Asset Lab",
   "navigation.chibi": "Chibi Studio",
   "navigation.closeSidebar": "ปิดแถบนำทาง",

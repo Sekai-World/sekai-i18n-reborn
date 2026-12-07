@@ -3,8 +3,11 @@
   "costume.characterAll": "Všechny postavy",
   "costume.characterChange": "Změnit postavu",
   "costume.characters": "Postavy",
+  "costume.charactersError": "Seznam postav se nepodařilo načíst.",
+  "costume.charactersLoading": "Načítání postav...",
   "costume.characterTitle": "Postava",
   "costume.colors": "Barvy",
+  "costume.count": "{count, plural, one {# kostým} few {# kostýmy} many {# kostýmu} other {# kostýmů}}",
   "costume.designer": "Návrh",
   "costume.detailError": "Tento kostým se nepodařilo načíst. Zkuste to znovu.",
   "costume.empty": "Žádné kostýmy neodpovídají těmto filtrům. Zkuste jiné filtry nebo jiný region.",
@@ -23,6 +26,7 @@
   "costume.publishedAt": "Zveřejněno",
   "costume.rarity.normal": "Normální",
   "costume.rarity.rare": "Vzácný",
+  "costume.rarityAll": "Všechny vzácnosti",
   "costume.rarityTitle": "Vzácnost",
   "costume.results": "Výsledky",
   "costume.retry": "Zkusit znovu",
@@ -30,5 +34,8 @@
   "costume.searchAction": "Hledat",
   "costume.sortAscending": "Vzestupně",
   "costume.sortDescending": "Sestupně",
-  "costume.sortOrder": "Pořadí podle ID"
+  "costume.sortOrder": "Pořadí podle ID",
+  "costume.wearerCount": "Nosí: {count}",
+  "costume.wearerOnly": "Pouze {name}",
+  "costume.wornBy": "Nosí"
 }

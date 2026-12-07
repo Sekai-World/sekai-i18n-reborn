@@ -1,6 +1,8 @@
 {
   "aria.switchUiLanguage": "인터페이스 언어 전환",
+  "breadcrumbLabel": "이동 경로",
   "errorPage.description": "페이지를 불러오는 중 문제가 발생했습니다.",
+  "errorPage.errorKicker": "페이지를 표시할 수 없음",
   "errorPage.homeAction": "홈으로 이동",
   "errorPage.kicker": "Sekai Media Lab",
   "errorPage.nextStep": "페이지를 다시 시도하거나 랩 홈으로 돌아가 보세요.",
@@ -8,6 +10,7 @@
   "errorPage.notFoundTitle": "페이지를 찾을 수 없습니다",
   "errorPage.retryAction": "다시 시도",
   "errorPage.title": "문제가 발생했습니다",
+  "errorPage.tryLater": "문제가 계속되면 나중에 다시 시도해 주세요.",
   "navigation.assetViewer": "3D 에셋 랩",
   "navigation.chibi": "SD 캐릭터 스튜디오",
   "navigation.closeSidebar": "사이드바 닫기",

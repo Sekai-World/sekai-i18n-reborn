@@ -1,6 +1,8 @@
 {
   "aria.switchUiLanguage": "Interfacetaal wijzigen",
+  "breadcrumbLabel": "Broodkruimelnavigatie",
   "errorPage.description": "Er is een probleem opgetreden bij het laden van de pagina.",
+  "errorPage.errorKicker": "Pagina niet beschikbaar",
   "errorPage.homeAction": "Terug naar startpagina",
   "errorPage.kicker": "Sekai Media Lab",
   "errorPage.nextStep": "Je kunt de pagina opnieuw proberen of teruggaan naar de startpagina van het lab.",
@@ -8,6 +10,7 @@
   "errorPage.notFoundTitle": "Route niet gevonden",
   "errorPage.retryAction": "Opnieuw proberen",
   "errorPage.title": "Er is iets misgegaan",
+  "errorPage.tryLater": "Als dit blijft gebeuren, probeer het dan later opnieuw.",
   "navigation.assetViewer": "3D Asset Lab",
   "navigation.chibi": "Chibi Studio",
   "navigation.closeSidebar": "Zijbalk sluiten",

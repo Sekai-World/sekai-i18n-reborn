@@ -8,6 +8,7 @@
   "stamp.characterAll": "Alle personages",
   "stamp.characterChange": "Personage wijzigen",
   "stamp.characterTitle": "Personage",
+  "stamp.count": "{count, plural, one {# sticker} other {# stickers}}",
   "stamp.empty": "Geen stickers voldoen aan deze filters. Probeer andere filters of een andere regio.",
   "stamp.error": "De stickers konden niet worden geladen. Probeer het opnieuw.",
   "stamp.loadMore": "Meer laden",
@@ -35,5 +36,6 @@
   "stamp.source.live": "Virtuele liveshow",
   "stamp.source.other": "Overig",
   "stamp.source.rank": "Personagerang",
-  "stamp.source.shop": "Stickerwinkel"
+  "stamp.source.shop": "Stickerwinkel",
+  "stamp.sourceAll": "Alle bronnen"
 }

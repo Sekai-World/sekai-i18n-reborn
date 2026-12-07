@@ -1,4 +1,5 @@
 {
+  "comic.count": "{count, plural, other {# 篇漫畫}}",
   "comic.empty": "冇漫畫符合呢個搜尋。試下其他字眼或者其他地區。",
   "comic.error": "載入唔到漫畫，請再試一次。",
   "comic.loading": "載入緊漫畫……",
@@ -9,5 +10,8 @@
   "comic.results": "搜尋結果",
   "comic.retry": "再試一次",
   "comic.search": "搜尋漫畫",
-  "comic.searchAction": "搜尋"
+  "comic.searchAction": "搜尋",
+  "comic.sortAscending": "由細到大",
+  "comic.sortDescending": "由大到細",
+  "comic.sortOrder": "依話數排序"
 }

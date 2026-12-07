@@ -39,6 +39,7 @@
   "eventRankingRewardsTitle": "랭킹 보상",
   "eventRankingRewardTopLabel": "상위 랭크",
   "eventRarityBonusLabel": "레어도 보너스",
+  "eventStatus.upcoming": "예정",
   "eventTypeLabel": "이벤트 유형",
   "eventTypeValues.cheerfulCarnival": "치어풀 카니발",
   "eventTypeValues.marathon": "마라톤",
@@ -53,5 +54,7 @@
   "eventHonorBonusHonorLabel": "칭호",
   "eventHonorRewardLabel": "칭호 랭킹 보상",
   "eventBondsHonorRewardLabel": "키즈나 칭호 랭킹 보상",
-  "eventStoryReaderLink": "이벤트 스토리 읽기"
+  "eventStoryReaderLink": "이벤트 스토리 읽기",
+  "eventTab.images": "이미지",
+  "eventTab.overview": "개요"
 }

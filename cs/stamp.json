@@ -8,6 +8,7 @@
   "stamp.characterAll": "Všechny postavy",
   "stamp.characterChange": "Změnit postavu",
   "stamp.characterTitle": "Postava",
+  "stamp.count": "{count, plural, one {# samolepka} few {# samolepky} many {# samolepky} other {# samolepek}}",
   "stamp.empty": "Žádné samolepky neodpovídají těmto filtrům. Zkuste jiné filtry nebo jiný region.",
   "stamp.error": "Samolepky se nepodařilo načíst. Zkuste to znovu.",
   "stamp.loadMore": "Načíst další",
@@ -35,5 +36,6 @@
   "stamp.source.live": "Virtuální live",
   "stamp.source.other": "Ostatní",
   "stamp.source.rank": "Hodnost postavy",
-  "stamp.source.shop": "Obchod se samolepkami"
+  "stamp.source.shop": "Obchod se samolepkami",
+  "stamp.sourceAll": "Všechny zdroje"
 }

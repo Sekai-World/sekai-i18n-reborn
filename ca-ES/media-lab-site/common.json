@@ -1,6 +1,8 @@
 {
   "aria.switchUiLanguage": "Canvia l'idioma de la interfície",
+  "breadcrumbLabel": "Fil d'Ariadna",
   "errorPage.description": "La pàgina ha tingut un problema en carregar-se.",
+  "errorPage.errorKicker": "Pàgina no disponible",
   "errorPage.homeAction": "Torna a l'inici",
   "errorPage.kicker": "Sekai Media Lab",
   "errorPage.nextStep": "Pots tornar a provar la pàgina o anar a l'inici del laboratori.",
@@ -8,6 +10,7 @@
   "errorPage.notFoundTitle": "Ruta no trobada",
   "errorPage.retryAction": "Torna-ho a provar",
   "errorPage.title": "Alguna cosa ha anat malament",
+  "errorPage.tryLater": "Si el problema continua, torna-ho a provar més tard.",
   "navigation.assetViewer": "Laboratori de recursos 3D",
   "navigation.chibi": "Chibi Studio",
   "navigation.closeSidebar": "Tanca la barra lateral",

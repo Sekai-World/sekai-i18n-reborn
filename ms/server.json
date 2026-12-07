@@ -5,6 +5,7 @@
   "failedToLoadEventData": "Data acara gagal dimuatkan.",
   "homeEventDataRequestFailed": "Permintaan data acara gagal.",
   "homeEventDataUnavailable": "Data acara buat sementara waktu tidak tersedia.",
+  "homeEventNoneRunning": "Tiada acara sedang berlangsung buat masa ini.",
   "gachaUnavailableInCurrentRegion": "Gacha ini tidak tersedia di rantau semasa. Tukar rantau menggunakan lencana.",
   "failedToLoadGachaData": "Data gacha gagal dimuatkan.",
   "musicUnavailableInCurrentRegion": "Muzik ini tidak tersedia di rantau semasa. Tukar rantau menggunakan lencana.",

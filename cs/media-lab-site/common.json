@@ -1,6 +1,8 @@
 {
   "aria.switchUiLanguage": "Přepnout jazyk rozhraní",
+  "breadcrumbLabel": "Drobečková navigace",
   "errorPage.description": "Při načítání stránky došlo k potížím.",
+  "errorPage.errorKicker": "Stránka není k dispozici",
   "errorPage.homeAction": "Zpět na domovskou stránku",
   "errorPage.kicker": "Sekai Media Lab",
   "errorPage.nextStep": "Můžete stránku zkusit znovu nebo se vrátit na úvodní stránku laboratoře.",
@@ -8,6 +10,7 @@
   "errorPage.notFoundTitle": "Cesta nenalezena",
   "errorPage.retryAction": "Zkusit znovu",
   "errorPage.title": "Něco se pokazilo",
+  "errorPage.tryLater": "Pokud problém přetrvá, zkuste to prosím později.",
   "navigation.assetViewer": "3D Asset Lab",
   "navigation.chibi": "Chibi Studio",
   "navigation.closeSidebar": "Zavřít postranní panel",

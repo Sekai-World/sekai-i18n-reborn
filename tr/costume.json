@@ -3,8 +3,11 @@
   "costume.characterAll": "Tüm Karakterler",
   "costume.characterChange": "Karakteri Değiştir",
   "costume.characters": "Karakterler",
+  "costume.charactersError": "Karakter listesi yüklenemedi.",
+  "costume.charactersLoading": "Karakterler yükleniyor...",
   "costume.characterTitle": "Karakter",
   "costume.colors": "Renkler",
+  "costume.count": "{count, plural, one {# kostüm} other {# kostüm}}",
   "costume.designer": "Tasarımcı",
   "costume.detailError": "Bu kostüm yüklenemedi. Lütfen yeniden deneyin.",
   "costume.empty": "Bu filtrelere uygun kostüm yok. Başka filtreler veya farklı bir bölge deneyin.",
@@ -23,6 +26,7 @@
   "costume.publishedAt": "Yayımlanma",
   "costume.rarity.normal": "Normal",
   "costume.rarity.rare": "Nadir",
+  "costume.rarityAll": "Tüm nadirlikler",
   "costume.rarityTitle": "Nadirlik",
   "costume.results": "Sonuçlar",
   "costume.retry": "Yeniden Dene",
@@ -30,5 +34,8 @@
   "costume.searchAction": "Ara",
   "costume.sortAscending": "Artan",
   "costume.sortDescending": "Azalan",
-  "costume.sortOrder": "ID Sırasına Göre"
+  "costume.sortOrder": "ID Sırasına Göre",
+  "costume.wearerCount": "Giyen: {count}",
+  "costume.wearerOnly": "Yalnızca {name}",
+  "costume.wornBy": "Giyenler"
 }

@@ -1,6 +1,8 @@
 {
   "aria.switchUiLanguage": "Tukar bahasa antara muka",
+  "breadcrumbLabel": "Jejak navigasi",
   "errorPage.description": "Halaman menghadapi masalah semasa dimuatkan.",
+  "errorPage.errorKicker": "Halaman tidak tersedia",
   "errorPage.homeAction": "Kembali ke laman utama",
   "errorPage.kicker": "Sekai Media Lab",
   "errorPage.nextStep": "Anda boleh cuba lagi halaman ini atau kembali ke laman utama makmal.",
@@ -8,6 +10,7 @@
   "errorPage.notFoundTitle": "Laluan tidak ditemui",
   "errorPage.retryAction": "Cuba lagi",
   "errorPage.title": "Sesuatu telah berlaku",
+  "errorPage.tryLater": "Jika ini berterusan, sila cuba lagi nanti.",
   "navigation.assetViewer": "Makmal Aset 3D",
   "navigation.chibi": "Chibi Studio",
   "navigation.closeSidebar": "Tutup bar sisi",

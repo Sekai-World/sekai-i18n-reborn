@@ -1,4 +1,5 @@
 {
+  "comic.count": "{count, plural, one {# quadrinho} other {# quadrinhos}}",
   "comic.empty": "Nenhum quadrinho corresponde a esta busca. Tente outras palavras ou outra região.",
   "comic.error": "Não foi possível carregar os quadrinhos. Tente novamente.",
   "comic.loading": "Carregando quadrinhos…",
@@ -9,5 +10,8 @@
   "comic.results": "Resultados",
   "comic.retry": "Tentar novamente",
   "comic.search": "Buscar quadrinhos",
-  "comic.searchAction": "Buscar"
+  "comic.searchAction": "Buscar",
+  "comic.sortAscending": "Crescente",
+  "comic.sortDescending": "Decrescente",
+  "comic.sortOrder": "Ordem dos episódios"
 }

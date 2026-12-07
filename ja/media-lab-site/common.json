@@ -1,6 +1,8 @@
 {
   "aria.switchUiLanguage": "表示言語を切り替える",
+  "breadcrumbLabel": "パンくずリスト",
   "errorPage.description": "ページの読み込み中に問題が発生しました。",
+  "errorPage.errorKicker": "ページを表示できません",
   "errorPage.homeAction": "ホームに戻る",
   "errorPage.kicker": "Sekai Media Lab",
   "errorPage.nextStep": "ページを再試行するか、ラボのホームに戻ってください。",
@@ -8,6 +10,7 @@
   "errorPage.notFoundTitle": "ページが見つかりません",
   "errorPage.retryAction": "再試行",
   "errorPage.title": "問題が発生しました",
+  "errorPage.tryLater": "問題が続く場合は、しばらくしてからもう一度お試しください。",
   "navigation.assetViewer": "3Dアセットラボ",
   "navigation.chibi": "ちびキャラスタジオ",
   "navigation.closeSidebar": "サイドバーを閉じる",

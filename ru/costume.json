@@ -3,8 +3,11 @@
   "costume.characterAll": "Все персонажи",
   "costume.characterChange": "Сменить персонажа",
   "costume.characters": "Персонажи",
+  "costume.charactersError": "Не удалось загрузить список персонажей.",
+  "costume.charactersLoading": "Загрузка персонажей...",
   "costume.characterTitle": "Персонаж",
   "costume.colors": "Цвета",
+  "costume.count": "{count, plural, one {# костюм} few {# костюма} many {# костюмов} other {# костюма}}",
   "costume.designer": "Дизайн",
   "costume.detailError": "Не удалось загрузить этот костюм. Попробуйте ещё раз.",
   "costume.empty": "По этим фильтрам костюмы не найдены. Попробуйте изменить фильтры или выбрать другой регион.",
@@ -23,6 +26,7 @@
   "costume.publishedAt": "Опубликовано",
   "costume.rarity.normal": "Обычный",
   "costume.rarity.rare": "Редкий",
+  "costume.rarityAll": "Все редкости",
   "costume.rarityTitle": "Редкость",
   "costume.results": "Результаты",
   "costume.retry": "Попробовать ещё раз",
@@ -30,5 +34,8 @@
   "costume.searchAction": "Найти",
   "costume.sortAscending": "По возрастанию",
   "costume.sortDescending": "По убыванию",
-  "costume.sortOrder": "По ID"
+  "costume.sortOrder": "По ID",
+  "costume.wearerCount": "Носят: {count}",
+  "costume.wearerOnly": "Только {name}",
+  "costume.wornBy": "Носят"
 }

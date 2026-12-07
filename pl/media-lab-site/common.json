@@ -1,6 +1,8 @@
 {
   "aria.switchUiLanguage": "Zmień język interfejsu",
+  "breadcrumbLabel": "Ścieżka nawigacji",
   "errorPage.description": "Podczas wczytywania strony wystąpił problem.",
+  "errorPage.errorKicker": "Strona niedostępna",
   "errorPage.homeAction": "Wróć na stronę główną",
   "errorPage.kicker": "Sekai Media Lab",
   "errorPage.nextStep": "Możesz ponowić próbę wczytania strony lub wrócić na stronę główną laboratorium.",
@@ -8,6 +10,7 @@
   "errorPage.notFoundTitle": "Nie znaleziono ścieżki",
   "errorPage.retryAction": "Spróbuj ponownie",
   "errorPage.title": "Coś poszło nie tak",
+  "errorPage.tryLater": "Jeśli problem się powtarza, spróbuj ponownie później.",
   "navigation.assetViewer": "3D Asset Lab",
   "navigation.chibi": "Chibi Studio",
   "navigation.closeSidebar": "Zamknij panel boczny",

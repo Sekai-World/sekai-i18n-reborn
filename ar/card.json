@@ -34,6 +34,8 @@
   "cardRelatedEventsTitle": "الفعاليات المرتبطة",
   "cardSkillTitle": "المهارة",
   "cardStatsTitle": "السمات",
+  "cardTab.overview": "نظرة عامة",
+  "cardTab.related": "ذات صلة",
   "costsLabel": "التكاليف",
   "debugCardJsonTitle": "بيانات البطاقة بتنسيق JSON",
   "durationLabel": "المدة",
