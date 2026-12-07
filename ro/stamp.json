@@ -8,6 +8,7 @@
   "stamp.characterAll": "Toate personajele",
   "stamp.characterChange": "Schimbați personajul",
   "stamp.characterTitle": "Personaj",
+  "stamp.count": "{count, plural, one {# abțibild} few {# abțibilduri} other {# de abțibilduri}}",
   "stamp.empty": "Nu există abțibilduri care să corespundă acestor filtre. Încercați alte filtre sau altă regiune.",
   "stamp.error": "Nu s-au putut încărca abțibildurile. Încercați din nou.",
   "stamp.loadMore": "Încărcați mai multe",
@@ -35,5 +36,6 @@
   "stamp.source.live": "Spectacol virtual",
   "stamp.source.other": "Altele",
   "stamp.source.rank": "Rangul personajului",
-  "stamp.source.shop": "Magazinul de abțibilduri"
+  "stamp.source.shop": "Magazinul de abțibilduri",
+  "stamp.sourceAll": "Toate sursele"
 }

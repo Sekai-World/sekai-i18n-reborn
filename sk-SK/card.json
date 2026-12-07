@@ -34,6 +34,8 @@
   "cardRelatedEventsTitle": "Súvisiace udalosti",
   "cardSkillTitle": "Schopnosť",
   "cardStatsTitle": "Štatistiky",
+  "cardTab.overview": "Prehľad",
+  "cardTab.related": "Súvisiace",
   "costsLabel": "Náklady",
   "debugCardJsonTitle": "JSON karty",
   "durationLabel": "Trvanie",

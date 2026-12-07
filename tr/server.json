@@ -5,6 +5,7 @@
   "failedToLoadEventData": "Etkinlik verileri yüklenemedi.",
   "homeEventDataRequestFailed": "Etkinlik verileri istenemedi.",
   "homeEventDataUnavailable": "Etkinlik verileri geçici olarak kullanılamıyor.",
+  "homeEventNoneRunning": "Şu anda devam eden bir etkinlik yok.",
   "gachaUnavailableInCurrentRegion": "Bu gacha mevcut bölgede bulunmuyor. Bölge rozetlerinden başka bir bölge seçin.",
   "failedToLoadGachaData": "Gacha verileri yüklenemedi.",
   "musicUnavailableInCurrentRegion": "Bu şarkı mevcut bölgede bulunmuyor. Bölge rozetlerinden başka bir bölge seçin.",

@@ -8,6 +8,7 @@
   "stamp.characterAll": "Todos os personagens",
   "stamp.characterChange": "Trocar personagem",
   "stamp.characterTitle": "Personagem",
+  "stamp.count": "{count, plural, one {# sticker} other {# stickers}}",
   "stamp.empty": "Nenhum sticker corresponde a estes filtros. Tente outros filtros ou outra região.",
   "stamp.error": "Não foi possível carregar os stickers. Tente novamente.",
   "stamp.loadMore": "Carregar mais",
@@ -35,5 +36,6 @@
   "stamp.source.live": "Live virtual",
   "stamp.source.other": "Outros",
   "stamp.source.rank": "Rank do personagem",
-  "stamp.source.shop": "Loja de stickers"
+  "stamp.source.shop": "Loja de stickers",
+  "stamp.sourceAll": "Todas as origens"
 }

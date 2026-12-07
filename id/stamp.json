@@ -8,6 +8,7 @@
   "stamp.characterAll": "Semua karakter",
   "stamp.characterChange": "Ganti karakter",
   "stamp.characterTitle": "Karakter",
+  "stamp.count": "{count, plural, other {# stamp}}",
   "stamp.empty": "Tidak ada stamp yang cocok dengan filter ini. Coba filter lain atau region lain.",
   "stamp.error": "Stamp tidak dapat dimuat. Silakan coba lagi.",
   "stamp.loadMore": "Muat lainnya",
@@ -35,5 +36,6 @@
   "stamp.source.live": "Virtual Live",
   "stamp.source.other": "Lainnya",
   "stamp.source.rank": "Rank Karakter",
-  "stamp.source.shop": "Toko Stamp"
+  "stamp.source.shop": "Toko Stamp",
+  "stamp.sourceAll": "Semua sumber"
 }

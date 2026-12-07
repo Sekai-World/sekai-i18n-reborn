@@ -3,8 +3,11 @@
   "costume.characterAll": "Alle personages",
   "costume.characterChange": "Personage wijzigen",
   "costume.characters": "Personages",
+  "costume.charactersError": "De lijst met personages kon niet worden geladen.",
+  "costume.charactersLoading": "Personages laden…",
   "costume.characterTitle": "Personage",
   "costume.colors": "Kleuren",
+  "costume.count": "{count, plural, one {# kostuum} other {# kostuums}}",
   "costume.designer": "Ontwerper",
   "costume.detailError": "Deze outfit kon niet worden geladen. Probeer het opnieuw.",
   "costume.empty": "Geen outfits voldoen aan deze filters. Probeer andere filters of een andere regio.",
@@ -23,6 +26,7 @@
   "costume.publishedAt": "Gepubliceerd",
   "costume.rarity.normal": "Normaal",
   "costume.rarity.rare": "Zeldzaam",
+  "costume.rarityAll": "Alle zeldzaamheden",
   "costume.rarityTitle": "Zeldzaamheid",
   "costume.results": "Resultaten",
   "costume.retry": "Opnieuw proberen",
@@ -30,5 +34,8 @@
   "costume.searchAction": "Zoeken",
   "costume.sortAscending": "Oplopend",
   "costume.sortDescending": "Aflopend",
-  "costume.sortOrder": "Sorteren op ID"
+  "costume.sortOrder": "Sorteren op ID",
+  "costume.wearerCount": "Gedragen door {count}",
+  "costume.wearerOnly": "Alleen {name}",
+  "costume.wornBy": "Gedragen door"
 }

@@ -8,6 +8,7 @@
   "gachaUnavailableInCurrentRegion": "此扭蛋在当前地区不可用，请使用角标切换地区。",
   "homeEventDataRequestFailed": "活动数据请求失败。",
   "homeEventDataUnavailable": "活动数据暂时不可用。",
+  "homeEventNoneRunning": "目前没有进行中的活动。",
   "musicUnavailableInCurrentRegion": "该歌曲在当前地区不可用。请使用角标切换地区。",
   "failedToLoadVirtualLiveData": "虚拟演唱会数据加载失败。",
   "virtualLiveUnavailableInCurrentRegion": "此虚拟演唱会在当前地区不可用，请使用角标切换地区。",

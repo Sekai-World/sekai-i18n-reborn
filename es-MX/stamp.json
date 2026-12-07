@@ -8,6 +8,7 @@
   "stamp.characterAll": "Todos los personajes",
   "stamp.characterChange": "Cambiar personaje",
   "stamp.characterTitle": "Personaje",
+  "stamp.count": "{count, plural, one {# estampa} other {# estampas}}",
   "stamp.empty": "Ninguna estampa coincide con estos filtros. Prueba con otros filtros o con otra región.",
   "stamp.error": "No se pudieron cargar las estampas. Inténtalo de nuevo.",
   "stamp.loadMore": "Cargar más",
@@ -35,5 +36,6 @@
   "stamp.source.live": "Concierto virtual",
   "stamp.source.other": "Otros",
   "stamp.source.rank": "Rango de personaje",
-  "stamp.source.shop": "Tienda de estampas"
+  "stamp.source.shop": "Tienda de estampas",
+  "stamp.sourceAll": "Todos los orígenes"
 }

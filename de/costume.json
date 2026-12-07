@@ -3,8 +3,11 @@
   "costume.characterAll": "Alle Charaktere",
   "costume.characterChange": "Charakter wechseln",
   "costume.characters": "Charaktere",
+  "costume.charactersError": "Die Charakterliste konnte nicht geladen werden.",
+  "costume.charactersLoading": "Charaktere werden geladen …",
   "costume.characterTitle": "Charakter",
   "costume.colors": "Farben",
+  "costume.count": "{count, plural, one {# Kostüm} other {# Kostüme}}",
   "costume.designer": "Design",
   "costume.detailError": "Dieses Kostüm konnte nicht geladen werden. Versuch es erneut.",
   "costume.empty": "Keine Kostüme entsprechen diesen Filtern. Probiere andere Filter oder eine andere Region.",
@@ -23,6 +26,7 @@
   "costume.publishedAt": "Veröffentlicht",
   "costume.rarity.normal": "Normal",
   "costume.rarity.rare": "Selten",
+  "costume.rarityAll": "Alle Seltenheiten",
   "costume.rarityTitle": "Seltenheit",
   "costume.results": "Ergebnisse",
   "costume.retry": "Erneut versuchen",
@@ -30,5 +34,8 @@
   "costume.searchAction": "Suchen",
   "costume.sortAscending": "Aufsteigend",
   "costume.sortDescending": "Absteigend",
-  "costume.sortOrder": "ID-Reihenfolge"
+  "costume.sortOrder": "ID-Reihenfolge",
+  "costume.wearerCount": "Getragen von {count}",
+  "costume.wearerOnly": "Nur {name}",
+  "costume.wornBy": "Getragen von"
 }

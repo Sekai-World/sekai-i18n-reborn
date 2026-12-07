@@ -3,8 +3,11 @@
   "costume.characterAll": "Todos los personajes",
   "costume.characterChange": "Cambiar personaje",
   "costume.characters": "Personajes",
+  "costume.charactersError": "No se ha podido cargar la lista de personajes.",
+  "costume.charactersLoading": "Cargando personajes...",
   "costume.characterTitle": "Personaje",
   "costume.colors": "Colores",
+  "costume.count": "{count, plural, one {# atuendo} other {# atuendos}}",
   "costume.designer": "Diseño",
   "costume.detailError": "No se ha podido cargar este atuendo. Inténtalo de nuevo.",
   "costume.empty": "No hay atuendos que coincidan con estos filtros. Prueba otros filtros u otra región.",
@@ -23,6 +26,7 @@
   "costume.publishedAt": "Publicado",
   "costume.rarity.normal": "Normal",
   "costume.rarity.rare": "Raro",
+  "costume.rarityAll": "Todas las rarezas",
   "costume.rarityTitle": "Rareza",
   "costume.results": "Resultados",
   "costume.retry": "Reintentar",
@@ -30,5 +34,8 @@
   "costume.searchAction": "Buscar",
   "costume.sortAscending": "Ascendente",
   "costume.sortDescending": "Descendente",
-  "costume.sortOrder": "Orden por ID"
+  "costume.sortOrder": "Orden por ID",
+  "costume.wearerCount": "Lo llevan {count}",
+  "costume.wearerOnly": "Solo {name}",
+  "costume.wornBy": "Lo llevan"
 }

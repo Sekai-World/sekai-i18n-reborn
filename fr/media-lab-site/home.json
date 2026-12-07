@@ -1,5 +1,6 @@
 {
   "home.tagline": "Lisez les histoires de Project Sekai et explorez des modèles Live2D — d’autres labos arrivent bientôt.",
+  "home.title": "Media Lab",
   "home.tracks.assetViewer.badge": "En préparation",
   "home.tracks.assetViewer.description": "Parcourez les paquets de modèles, les textures et les clips d’animation dans la visionneuse de ressources 3D. Sa structure de routes arrivera avec le travail sur le pipeline de ressources.",
   "home.tracks.assetViewer.pending": "Pas encore disponible",

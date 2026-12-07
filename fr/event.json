@@ -35,6 +35,7 @@
   "rankingRewardsLoadingLabel": "Chargement des récompenses…",
   "rankingRewardsLoadErrorLabel": "Impossible de charger toutes les récompenses. Réessayez.",
   "eventRarityBonusLabel": "Bonus de rareté",
+  "eventStatus.upcoming": "À venir",
   "eventVirtualLiveTitle": "Live virtuel",
   "eventListEmpty": "Aucun événement trouvé.",
   "eventListEnd": "Plus aucun événement.",
@@ -53,5 +54,7 @@
   "eventTypeValues.worldLink": "World Link",
   "world_bloom": "World Link",
   "pageTitle.eventPrefix": "Événement",
-  "eventStoryReaderLink": "Lire l'histoire de l'événement"
+  "eventStoryReaderLink": "Lire l'histoire de l'événement",
+  "eventTab.images": "Images",
+  "eventTab.overview": "Aperçu"
 }

@@ -9,6 +9,7 @@
   "gachaUnavailableInCurrentRegion": "このガチャは現在の地域では利用できません。バッジから地域を切り替えてください。",
   "homeEventDataRequestFailed": "イベントデータの取得に失敗しました。",
   "homeEventDataUnavailable": "イベントデータは一時的に利用できません。",
+  "homeEventNoneRunning": "現在開催中のイベントはありません。",
   "musicUnavailableInCurrentRegion": "この楽曲は現在の地域では利用できません。バッジから地域を切り替えてください。",
   "virtualLiveUnavailableInCurrentRegion": "このバーチャルライブは現在の地域では利用できません。バッジから地域を切り替えてください。",
   "discordEmbedOpen": "開く",

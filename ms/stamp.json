@@ -8,6 +8,7 @@
   "stamp.characterAll": "Semua watak",
   "stamp.characterChange": "Tukar watak",
   "stamp.characterTitle": "Watak",
+  "stamp.count": "{count, plural, other {# stiker}}",
   "stamp.empty": "Tiada stiker yang sepadan dengan penapis ini. Cuba penapis lain atau rantau lain.",
   "stamp.error": "Stiker tidak dapat dimuatkan. Sila cuba lagi.",
   "stamp.loadMore": "Muatkan lagi",
@@ -35,5 +36,6 @@
   "stamp.source.live": "Virtual Live",
   "stamp.source.other": "Lain-lain",
   "stamp.source.rank": "Pangkat Watak",
-  "stamp.source.shop": "Kedai Stiker"
+  "stamp.source.shop": "Kedai Stiker",
+  "stamp.sourceAll": "Semua sumber"
 }

@@ -3,8 +3,11 @@
   "costume.characterAll": "Wszystkie postacie",
   "costume.characterChange": "Zmień postać",
   "costume.characters": "Postacie",
+  "costume.charactersError": "Nie udało się wczytać listy postaci.",
+  "costume.charactersLoading": "Wczytywanie postaci...",
   "costume.characterTitle": "Postać",
   "costume.colors": "Kolory",
+  "costume.count": "{count, plural, one {# strój} few {# stroje} many {# strojów} other {# stroju}}",
   "costume.designer": "Projekt",
   "costume.detailError": "Nie udało się wczytać tego stroju. Spróbuj ponownie.",
   "costume.empty": "Żadne stroje nie pasują do tych filtrów. Spróbuj użyć innych filtrów lub wybrać inny region.",
@@ -23,6 +26,7 @@
   "costume.publishedAt": "Opublikowano",
   "costume.rarity.normal": "Zwykły",
   "costume.rarity.rare": "Rzadki",
+  "costume.rarityAll": "Wszystkie rzadkości",
   "costume.rarityTitle": "Rzadkość",
   "costume.results": "Wyniki",
   "costume.retry": "Spróbuj ponownie",
@@ -30,5 +34,8 @@
   "costume.searchAction": "Szukaj",
   "costume.sortAscending": "Rosnąco",
   "costume.sortDescending": "Malejąco",
-  "costume.sortOrder": "Kolejność według ID"
+  "costume.sortOrder": "Kolejność według ID",
+  "costume.wearerCount": "Noszą: {count}",
+  "costume.wearerOnly": "Tylko {name}",
+  "costume.wornBy": "Noszą"
 }

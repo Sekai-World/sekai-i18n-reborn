@@ -35,6 +35,7 @@
   "rankingRewardsLoadingLabel": "S'estan carregant les recompenses...",
   "rankingRewardsLoadErrorLabel": "No s'han pogut carregar totes les recompenses. Torna-ho a provar.",
   "eventRarityBonusLabel": "Bonificació per raresa",
+  "eventStatus.upcoming": "Properament",
   "eventVirtualLiveTitle": "Concert virtual",
   "eventListEmpty": "No s'ha trobat cap esdeveniment.",
   "eventListEnd": "No hi ha més esdeveniments.",
@@ -53,5 +54,7 @@
   "eventTypeValues.worldLink": "World Link",
   "world_bloom": "World Link",
   "pageTitle.eventPrefix": "Esdeveniment",
-  "eventStoryReaderLink": "Llegeix la història de l'esdeveniment"
+  "eventStoryReaderLink": "Llegeix la història de l'esdeveniment",
+  "eventTab.images": "Imatges",
+  "eventTab.overview": "Resum"
 }

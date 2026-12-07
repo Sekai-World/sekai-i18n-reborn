@@ -3,8 +3,11 @@
   "costume.characterAll": "すべてのキャラクター",
   "costume.characterChange": "キャラクターを変更",
   "costume.characters": "キャラクター",
+  "costume.charactersError": "キャラクター一覧を読み込めませんでした。",
+  "costume.charactersLoading": "キャラクターを読み込み中...",
   "costume.characterTitle": "キャラクター",
   "costume.colors": "カラー",
+  "costume.count": "{count, plural, other {# 着の衣装}}",
   "costume.designer": "デザイナー",
   "costume.detailError": "この衣装を読み込めませんでした。もう一度お試しください。",
   "costume.empty": "条件に一致する衣装がありません。フィルターを変えるか、ほかの地域をお試しください。",
@@ -23,6 +26,7 @@
   "costume.publishedAt": "公開日",
   "costume.rarity.normal": "ノーマル",
   "costume.rarity.rare": "レア",
+  "costume.rarityAll": "すべてのレアリティ",
   "costume.rarityTitle": "レアリティ",
   "costume.results": "検索結果",
   "costume.retry": "再試行",
@@ -30,5 +34,8 @@
   "costume.searchAction": "検索",
   "costume.sortAscending": "昇順",
   "costume.sortDescending": "降順",
-  "costume.sortOrder": "ID順"
+  "costume.sortOrder": "ID順",
+  "costume.wearerCount": "{count}人が着用可能",
+  "costume.wearerOnly": "{name}のみ",
+  "costume.wornBy": "着用できるキャラクター"
 }

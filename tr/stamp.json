@@ -8,6 +8,7 @@
   "stamp.characterAll": "Tüm Karakterler",
   "stamp.characterChange": "Karakteri Değiştir",
   "stamp.characterTitle": "Karakter",
+  "stamp.count": "{count, plural, one {# damga} other {# damga}}",
   "stamp.empty": "Bu filtrelere uygun damga yok. Başka filtreler veya farklı bir bölge deneyin.",
   "stamp.error": "Damgalar yüklenemedi. Lütfen yeniden deneyin.",
   "stamp.loadMore": "Daha Fazla Yükle",
@@ -35,5 +36,6 @@
   "stamp.source.live": "Sanal Canlı Etkinlik",
   "stamp.source.other": "Diğer",
   "stamp.source.rank": "Karakter Rütbesi",
-  "stamp.source.shop": "Damga Dükkânı"
+  "stamp.source.shop": "Damga Dükkânı",
+  "stamp.sourceAll": "Tüm kaynaklar"
 }

@@ -3,8 +3,11 @@
   "costume.characterAll": "كل الشخصيات",
   "costume.characterChange": "تغيير الشخصية",
   "costume.characters": "الشخصيات",
+  "costume.charactersError": "تعذّر تحميل قائمة الشخصيات.",
+  "costume.charactersLoading": "جارٍ تحميل الشخصيات...",
   "costume.characterTitle": "الشخصية",
   "costume.colors": "الألوان",
+  "costume.count": "{count, plural, zero {لا أزياء} one {زي واحد} two {زيان} few {# أزياء} many {# زيًا} other {# زيًا}}",
   "costume.designer": "التصميم",
   "costume.detailError": "تعذّر تحميل هذا الزي. يُرجى المحاولة مرة أخرى.",
   "costume.empty": "لا توجد أزياء تطابق هذه المرشحات. جرّب مرشحات أخرى أو منطقة مختلفة.",
@@ -23,6 +26,7 @@
   "costume.publishedAt": "تاريخ النشر",
   "costume.rarity.normal": "عادي",
   "costume.rarity.rare": "نادر",
+  "costume.rarityAll": "كل مستويات الندرة",
   "costume.rarityTitle": "الندرة",
   "costume.results": "النتائج",
   "costume.retry": "إعادة المحاولة",
@@ -30,5 +34,8 @@
   "costume.searchAction": "بحث",
   "costume.sortAscending": "تصاعديًا",
   "costume.sortDescending": "تنازليًا",
-  "costume.sortOrder": "الترتيب حسب المعرّف"
+  "costume.sortOrder": "الترتيب حسب المعرّف",
+  "costume.wearerCount": "يرتديه {count}",
+  "costume.wearerOnly": "{name} فقط",
+  "costume.wornBy": "يرتديه"
 }

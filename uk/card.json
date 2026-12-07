@@ -34,6 +34,8 @@
   "cardRelatedEventsTitle": "Пов'язані події",
   "cardSkillTitle": "Навичка",
   "cardStatsTitle": "Характеристики",
+  "cardTab.overview": "Огляд",
+  "cardTab.related": "Пов’язане",
   "costsLabel": "Вартість",
   "debugCardJsonTitle": "JSON картки",
   "durationLabel": "Тривалість",

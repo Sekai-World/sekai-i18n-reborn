@@ -1,4 +1,5 @@
 {
+  "comic.count": "{count, plural, one {# fumetto} other {# fumetti}}",
   "comic.empty": "Nessun fumetto corrisponde a questa ricerca. Prova altre parole o un’altra regione.",
   "comic.error": "Impossibile caricare i fumetti. Riprova.",
   "comic.loading": "Caricamento dei fumetti…",
@@ -9,5 +10,8 @@
   "comic.results": "Risultati",
   "comic.retry": "Riprova",
   "comic.search": "Cerca fumetti",
-  "comic.searchAction": "Cerca"
+  "comic.searchAction": "Cerca",
+  "comic.sortAscending": "Crescente",
+  "comic.sortDescending": "Decrescente",
+  "comic.sortOrder": "Ordine degli episodi"
 }

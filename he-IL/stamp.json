@@ -8,6 +8,7 @@
   "stamp.characterAll": "כל הדמויות",
   "stamp.characterChange": "החלפת דמות",
   "stamp.characterTitle": "דמות",
+  "stamp.count": "{count, plural, one {חותמת אחת} two {שתי חותמות} other {# חותמות}}",
   "stamp.empty": "לא נמצאו חותמות שתואמות למסננים האלה. נסו מסננים אחרים או אזור אחר.",
   "stamp.error": "טעינת החותמות נכשלה. נסו שוב.",
   "stamp.loadMore": "טעינת פריטים נוספים",
@@ -35,5 +36,6 @@
   "stamp.source.live": "הופעה וירטואלית",
   "stamp.source.other": "אחר",
   "stamp.source.rank": "דרגת דמות",
-  "stamp.source.shop": "חנות החותמות"
+  "stamp.source.shop": "חנות החותמות",
+  "stamp.sourceAll": "כל המקורות"
 }

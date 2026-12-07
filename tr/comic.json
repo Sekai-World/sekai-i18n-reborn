@@ -1,4 +1,5 @@
 {
+  "comic.count": "{count, plural, one {# çizgi roman} other {# çizgi roman}}",
   "comic.empty": "Bu aramayla eşleşen çizgi roman yok. Başka sözcükler veya farklı bir bölge deneyin.",
   "comic.error": "Çizgi romanlar yüklenemedi. Lütfen yeniden deneyin.",
   "comic.loading": "Çizgi romanlar yükleniyor...",
@@ -9,5 +10,8 @@
   "comic.results": "Sonuçlar",
   "comic.retry": "Yeniden Dene",
   "comic.search": "Çizgi roman ara",
-  "comic.searchAction": "Ara"
+  "comic.searchAction": "Ara",
+  "comic.sortAscending": "Artan",
+  "comic.sortDescending": "Azalan",
+  "comic.sortOrder": "Bölüm sırası"
 }

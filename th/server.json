@@ -5,6 +5,7 @@
   "failedToLoadEventData": "โหลดข้อมูลอีเวนต์ไม่สำเร็จ",
   "homeEventDataRequestFailed": "ขอข้อมูลอีเวนต์ไม่สำเร็จ",
   "homeEventDataUnavailable": "ข้อมูลอีเวนต์ไม่พร้อมใช้งานชั่วคราว",
+  "homeEventNoneRunning": "ขณะนี้ไม่มีอีเวนต์ที่กำลังดำเนินอยู่",
   "gachaUnavailableInCurrentRegion": "กาชานี้ไม่มีให้บริการในภูมิภาคปัจจุบัน เปลี่ยนภูมิภาคได้จากป้ายเลือกภูมิภาค",
   "failedToLoadGachaData": "โหลดข้อมูลกาชาไม่สำเร็จ",
   "musicUnavailableInCurrentRegion": "เพลงนี้ไม่มีให้บริการในภูมิภาคปัจจุบัน เปลี่ยนภูมิภาคได้จากป้ายเลือกภูมิภาค",

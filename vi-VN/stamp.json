@@ -8,6 +8,7 @@
   "stamp.characterAll": "Tất cả nhân vật",
   "stamp.characterChange": "Đổi nhân vật",
   "stamp.characterTitle": "Nhân vật",
+  "stamp.count": "{count, plural, other {# nhãn dán}}",
   "stamp.empty": "Không có nhãn dán nào khớp với các bộ lọc này. Hãy thử bộ lọc khác hoặc đổi khu vực.",
   "stamp.error": "Không thể tải nhãn dán. Vui lòng thử lại.",
   "stamp.loadMore": "Tải thêm",
@@ -35,5 +36,6 @@
   "stamp.source.live": "Virtual Live",
   "stamp.source.other": "Khác",
   "stamp.source.rank": "Rank nhân vật",
-  "stamp.source.shop": "Cửa hàng nhãn dán"
+  "stamp.source.shop": "Cửa hàng nhãn dán",
+  "stamp.sourceAll": "Tất cả nguồn"
 }

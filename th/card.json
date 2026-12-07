@@ -34,6 +34,8 @@
   "cardRelatedEventsTitle": "อีเวนต์ที่เกี่ยวข้อง",
   "cardSkillTitle": "สกิล",
   "cardStatsTitle": "ค่าสถานะ",
+  "cardTab.overview": "ภาพรวม",
+  "cardTab.related": "ที่เกี่ยวข้อง",
   "costsLabel": "ค่าใช้จ่าย",
   "debugCardJsonTitle": "JSON การ์ด",
   "durationLabel": "ระยะเวลา",

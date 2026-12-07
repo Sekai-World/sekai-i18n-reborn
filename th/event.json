@@ -35,6 +35,7 @@
   "rankingRewardsLoadingLabel": "กำลังโหลดรางวัล...",
   "rankingRewardsLoadErrorLabel": "โหลดรางวัลทั้งหมดไม่สำเร็จ ลองอีกครั้ง",
   "eventRarityBonusLabel": "โบนัสความหายาก",
+  "eventStatus.upcoming": "เร็ว ๆ นี้",
   "eventVirtualLiveTitle": "Virtual Live",
   "eventListEmpty": "ไม่พบอีเวนต์",
   "eventListEnd": "ไม่มีอีเวนต์เพิ่มเติม",
@@ -53,5 +54,7 @@
   "eventTypeValues.worldLink": "World Link",
   "world_bloom": "World Link",
   "pageTitle.eventPrefix": "อีเวนต์",
-  "eventStoryReaderLink": "อ่านเรื่องราวอีเวนต์"
+  "eventStoryReaderLink": "อ่านเรื่องราวอีเวนต์",
+  "eventTab.images": "รูปภาพ",
+  "eventTab.overview": "ภาพรวม"
 }

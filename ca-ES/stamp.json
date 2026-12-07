@@ -8,6 +8,7 @@
   "stamp.characterAll": "Tots els personatges",
   "stamp.characterChange": "Canvia de personatge",
   "stamp.characterTitle": "Personatge",
+  "stamp.count": "{count, plural, one {# adhesiu} other {# adhesius}}",
   "stamp.empty": "Cap adhesiu coincideix amb aquests filtres. Prova altres filtres o una altra regió.",
   "stamp.error": "No s'han pogut carregar els adhesius. Torna-ho a provar.",
   "stamp.loadMore": "Carrega'n més",
@@ -35,5 +36,6 @@
   "stamp.source.live": "Concert virtual",
   "stamp.source.other": "Altres",
   "stamp.source.rank": "Rang de personatge",
-  "stamp.source.shop": "Botiga d'adhesius"
+  "stamp.source.shop": "Botiga d'adhesius",
+  "stamp.sourceAll": "Totes les fonts"
 }

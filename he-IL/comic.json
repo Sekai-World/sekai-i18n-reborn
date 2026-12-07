@@ -1,4 +1,5 @@
 {
+  "comic.count": "{count, plural, one {קומיקס אחד} two {שני קומיקסים} other {# קומיקסים}}",
   "comic.empty": "לא נמצאו קומיקסים שתואמים לחיפוש הזה. נסו מילים אחרות או אזור אחר.",
   "comic.error": "טעינת הקומיקסים נכשלה. נסו שוב.",
   "comic.loading": "הקומיקסים נטענים...",
@@ -9,5 +10,8 @@
   "comic.results": "תוצאות",
   "comic.retry": "ניסיון חוזר",
   "comic.search": "חיפוש קומיקסים",
-  "comic.searchAction": "חיפוש"
+  "comic.searchAction": "חיפוש",
+  "comic.sortAscending": "עולה",
+  "comic.sortDescending": "יורד",
+  "comic.sortOrder": "סדר הפרקים"
 }

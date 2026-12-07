@@ -8,6 +8,7 @@
   "stamp.characterAll": "Todas as Personagens",
   "stamp.characterChange": "Alterar Personagem",
   "stamp.characterTitle": "Personagem",
+  "stamp.count": "{count, plural, one {# autocolante} other {# autocolantes}}",
   "stamp.empty": "Não existem autocolantes que correspondam a estes filtros. Experimente outros filtros ou outra região.",
   "stamp.error": "Não foi possível carregar os autocolantes. Tente novamente.",
   "stamp.loadMore": "Carregar mais",
@@ -35,5 +36,6 @@
   "stamp.source.live": "Live Virtual",
   "stamp.source.other": "Outro",
   "stamp.source.rank": "Classificação da Personagem",
-  "stamp.source.shop": "Loja de Autocolantes"
+  "stamp.source.shop": "Loja de Autocolantes",
+  "stamp.sourceAll": "Todas as origens"
 }

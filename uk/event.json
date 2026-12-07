@@ -35,6 +35,7 @@
   "rankingRewardsLoadingLabel": "Завантаження нагород...",
   "rankingRewardsLoadErrorLabel": "Не вдалося завантажити всі нагороди. Спробуйте ще раз.",
   "eventRarityBonusLabel": "Бонус рідкості",
+  "eventStatus.upcoming": "Незабаром",
   "eventVirtualLiveTitle": "Віртуальний лайв",
   "eventListEmpty": "Подій не знайдено.",
   "eventListEnd": "Більше подій немає.",
@@ -53,5 +54,7 @@
   "eventTypeValues.worldLink": "Зв'язок світів",
   "world_bloom": "Зв'язок світів",
   "pageTitle.eventPrefix": "Подія",
-  "eventStoryReaderLink": "Читати історію події"
+  "eventStoryReaderLink": "Читати історію події",
+  "eventTab.images": "Зображення",
+  "eventTab.overview": "Огляд"
 }

@@ -35,6 +35,7 @@
   "rankingRewardsLoadingLabel": "Загрузка наград...",
   "rankingRewardsLoadErrorLabel": "Не удалось загрузить все награды. Попробуйте ещё раз.",
   "eventRarityBonusLabel": "Бонус редкости",
+  "eventStatus.upcoming": "Скоро",
   "eventVirtualLiveTitle": "Виртуальный лайв",
   "eventListEmpty": "События не найдены.",
   "eventListEnd": "Больше событий нет.",
@@ -53,5 +54,7 @@
   "eventTypeValues.worldLink": "Связь миров",
   "world_bloom": "Связь миров",
   "pageTitle.eventPrefix": "Событие",
-  "eventStoryReaderLink": "Читать историю события"
+  "eventStoryReaderLink": "Читать историю события",
+  "eventTab.images": "Изображения",
+  "eventTab.overview": "Обзор"
 }

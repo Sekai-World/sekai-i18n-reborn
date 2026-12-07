@@ -3,8 +3,11 @@
   "costume.characterAll": "Tất cả nhân vật",
   "costume.characterChange": "Đổi nhân vật",
   "costume.characters": "Nhân vật",
+  "costume.charactersError": "Không thể tải danh sách nhân vật.",
+  "costume.charactersLoading": "Đang tải nhân vật...",
   "costume.characterTitle": "Nhân vật",
   "costume.colors": "Màu sắc",
+  "costume.count": "{count, plural, other {# trang phục}}",
   "costume.designer": "Nhà thiết kế",
   "costume.detailError": "Không thể tải trang phục này. Vui lòng thử lại.",
   "costume.empty": "Không có trang phục nào khớp với các bộ lọc này. Hãy thử bộ lọc khác hoặc đổi khu vực.",
@@ -23,6 +26,7 @@
   "costume.publishedAt": "Ngày phát hành",
   "costume.rarity.normal": "Thường",
   "costume.rarity.rare": "Hiếm",
+  "costume.rarityAll": "Tất cả độ hiếm",
   "costume.rarityTitle": "Độ hiếm",
   "costume.results": "Kết quả",
   "costume.retry": "Thử lại",
@@ -30,5 +34,8 @@
   "costume.searchAction": "Tìm kiếm",
   "costume.sortAscending": "Tăng dần",
   "costume.sortDescending": "Giảm dần",
-  "costume.sortOrder": "Thứ tự ID"
+  "costume.sortOrder": "Thứ tự ID",
+  "costume.wearerCount": "{count} người mặc được",
+  "costume.wearerOnly": "Chỉ {name}",
+  "costume.wornBy": "Người mặc được"
 }

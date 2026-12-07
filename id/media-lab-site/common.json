@@ -1,6 +1,8 @@
 {
   "aria.switchUiLanguage": "Ganti bahasa antarmuka",
+  "breadcrumbLabel": "Jejak navigasi",
   "errorPage.description": "Terjadi masalah saat memuat halaman.",
+  "errorPage.errorKicker": "Halaman tidak tersedia",
   "errorPage.homeAction": "Kembali ke beranda",
   "errorPage.kicker": "Sekai Media Lab",
   "errorPage.nextStep": "Anda dapat mencoba lagi halaman ini atau kembali ke beranda lab.",
@@ -8,6 +10,7 @@
   "errorPage.notFoundTitle": "Rute tidak ditemukan",
   "errorPage.retryAction": "Coba lagi",
   "errorPage.title": "Terjadi kesalahan",
+  "errorPage.tryLater": "Jika masalah ini terus terjadi, coba lagi nanti.",
   "navigation.assetViewer": "Lab Aset 3D",
   "navigation.chibi": "Chibi Studio",
   "navigation.closeSidebar": "Tutup bilah sisi",

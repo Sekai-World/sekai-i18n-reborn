@@ -35,6 +35,7 @@
   "rankingRewardsLoadingLabel": "جارٍ تحميل المكافآت...",
   "rankingRewardsLoadErrorLabel": "تعذّر تحميل كل المكافآت. حاول مرة أخرى.",
   "eventRarityBonusLabel": "مكافأة الندرة",
+  "eventStatus.upcoming": "قادمة",
   "eventVirtualLiveTitle": "عرض مباشر افتراضي",
   "eventListEmpty": "لم يتم العثور على فعاليات.",
   "eventListEnd": "لا توجد فعاليات أخرى.",
@@ -53,5 +54,7 @@
   "eventTypeValues.worldLink": "World Link",
   "world_bloom": "World Link",
   "pageTitle.eventPrefix": "الفعالية",
-  "eventStoryReaderLink": "قراءة قصة الفعالية"
+  "eventStoryReaderLink": "قراءة قصة الفعالية",
+  "eventTab.images": "الصور",
+  "eventTab.overview": "نظرة عامة"
 }

@@ -8,6 +8,7 @@
   "stamp.characterAll": "すべてのキャラクター",
   "stamp.characterChange": "キャラクターを変更",
   "stamp.characterTitle": "キャラクター",
+  "stamp.count": "{count, plural, other {# 個のスタンプ}}",
   "stamp.empty": "条件に一致するスタンプがありません。フィルターを変えるか、ほかの地域をお試しください。",
   "stamp.error": "スタンプを読み込めませんでした。もう一度お試しください。",
   "stamp.loadMore": "さらに読み込む",
@@ -35,5 +36,6 @@
   "stamp.source.live": "バーチャルライブ",
   "stamp.source.other": "その他",
   "stamp.source.rank": "キャラクターランク",
-  "stamp.source.shop": "スタンプショップ"
+  "stamp.source.shop": "スタンプショップ",
+  "stamp.sourceAll": "すべての入手先"
 }

@@ -1,6 +1,8 @@
 {
   "aria.switchUiLanguage": "Sprache der Benutzeroberfläche wechseln",
+  "breadcrumbLabel": "Brotkrumennavigation",
   "errorPage.description": "Beim Laden der Seite ist ein Problem aufgetreten.",
+  "errorPage.errorKicker": "Seite nicht verfügbar",
   "errorPage.homeAction": "Zurück zur Startseite",
   "errorPage.kicker": "Sekai Media Lab",
   "errorPage.nextStep": "Du kannst die Seite erneut laden oder zur Startseite des Labs zurückkehren.",
@@ -8,6 +10,7 @@
   "errorPage.notFoundTitle": "Route nicht gefunden",
   "errorPage.retryAction": "Erneut versuchen",
   "errorPage.title": "Etwas ist schiefgelaufen",
+  "errorPage.tryLater": "Wenn das weiterhin passiert, versuche es bitte später erneut.",
   "navigation.assetViewer": "3D Asset Lab",
   "navigation.chibi": "Chibi Studio",
   "navigation.closeSidebar": "Navigation schließen",

@@ -1,4 +1,5 @@
 {
+  "comic.count": "{count, plural, zero {لا قصص مصورة} one {قصة مصورة واحدة} two {قصتان مصورتان} few {# قصص مصورة} many {# قصة مصورة} other {# قصة مصورة}}",
   "comic.empty": "لا توجد قصص مصورة تطابق هذا البحث. جرّب كلمات أخرى أو منطقة مختلفة.",
   "comic.error": "تعذّر تحميل القصص المصورة. يُرجى المحاولة مرة أخرى.",
   "comic.loading": "جارٍ تحميل القصص المصورة...",
@@ -9,5 +10,8 @@
   "comic.results": "النتائج",
   "comic.retry": "إعادة المحاولة",
   "comic.search": "البحث عن القصص المصورة",
-  "comic.searchAction": "بحث"
+  "comic.searchAction": "بحث",
+  "comic.sortAscending": "تصاعدي",
+  "comic.sortDescending": "تنازلي",
+  "comic.sortOrder": "ترتيب الحلقات"
 }

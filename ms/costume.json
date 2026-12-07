@@ -3,8 +3,11 @@
   "costume.characterAll": "Semua watak",
   "costume.characterChange": "Tukar watak",
   "costume.characters": "Watak",
+  "costume.charactersError": "Senarai watak tidak dapat dimuatkan.",
+  "costume.charactersLoading": "Sedang memuatkan watak...",
   "costume.characterTitle": "Watak",
   "costume.colors": "Warna",
+  "costume.count": "{count, plural, other {# kostum}}",
   "costume.designer": "Pereka",
   "costume.detailError": "Kostum ini tidak dapat dimuatkan. Sila cuba lagi.",
   "costume.empty": "Tiada kostum yang sepadan dengan penapis ini. Cuba penapis lain atau rantau lain.",
@@ -23,6 +26,7 @@
   "costume.publishedAt": "Diterbitkan",
   "costume.rarity.normal": "Biasa",
   "costume.rarity.rare": "Jarang",
+  "costume.rarityAll": "Semua kelangkaan",
   "costume.rarityTitle": "Kelangkaan",
   "costume.results": "Hasil",
   "costume.retry": "Cuba lagi",
@@ -30,5 +34,8 @@
   "costume.searchAction": "Cari",
   "costume.sortAscending": "Menaik",
   "costume.sortDescending": "Menurun",
-  "costume.sortOrder": "Susunan ID"
+  "costume.sortOrder": "Susunan ID",
+  "costume.wearerCount": "Dipakai oleh {count}",
+  "costume.wearerOnly": "{name} sahaja",
+  "costume.wornBy": "Dipakai oleh"
 }

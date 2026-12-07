@@ -3,8 +3,11 @@
   "costume.characterAll": "Todas as Personagens",
   "costume.characterChange": "Alterar Personagem",
   "costume.characters": "Personagens",
+  "costume.charactersError": "Não foi possível carregar a lista de personagens.",
+  "costume.charactersLoading": "A carregar personagens...",
   "costume.characterTitle": "Personagem",
   "costume.colors": "Cores",
+  "costume.count": "{count, plural, one {# fato} other {# fatos}}",
   "costume.designer": "Design",
   "costume.detailError": "Não foi possível carregar este fato. Tente novamente.",
   "costume.empty": "Não existem fatos que correspondam a estes filtros. Experimente outros filtros ou outra região.",
@@ -23,6 +26,7 @@
   "costume.publishedAt": "Publicado",
   "costume.rarity.normal": "Normal",
   "costume.rarity.rare": "Raro",
+  "costume.rarityAll": "Todas as raridades",
   "costume.rarityTitle": "Raridade",
   "costume.results": "Resultados",
   "costume.retry": "Tentar novamente",
@@ -30,5 +34,8 @@
   "costume.searchAction": "Pesquisar",
   "costume.sortAscending": "Ascendente",
   "costume.sortDescending": "Descendente",
-  "costume.sortOrder": "Ordem do ID"
+  "costume.sortOrder": "Ordem do ID",
+  "costume.wearerCount": "Usado por {count}",
+  "costume.wearerOnly": "Só {name}",
+  "costume.wornBy": "Usado por"
 }

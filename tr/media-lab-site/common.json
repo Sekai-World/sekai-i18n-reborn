@@ -1,6 +1,8 @@
 {
   "aria.switchUiLanguage": "Arayüz dilini değiştir",
+  "breadcrumbLabel": "İçerik yolu",
   "errorPage.description": "Sayfa yüklenirken bir sorunla karşılaşıldı.",
+  "errorPage.errorKicker": "Sayfa kullanılamıyor",
   "errorPage.homeAction": "Ana sayfaya dön",
   "errorPage.kicker": "Sekai Media Lab",
   "errorPage.nextStep": "Sayfayı yeniden deneyebilir veya laboratuvar ana sayfasına dönebilirsiniz.",
@@ -8,6 +10,7 @@
   "errorPage.notFoundTitle": "Rota bulunamadı",
   "errorPage.retryAction": "Yeniden dene",
   "errorPage.title": "Bir şeyler ters gitti",
+  "errorPage.tryLater": "Bu durum devam ederse lütfen daha sonra yeniden deneyin.",
   "navigation.assetViewer": "3D Varlık Laboratuvarı",
   "navigation.chibi": "Chibi Studio",
   "navigation.closeSidebar": "Kenar çubuğunu kapat",

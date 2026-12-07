@@ -3,8 +3,11 @@
   "costume.characterAll": "所有角色",
   "costume.characterChange": "變更角色",
   "costume.characters": "角色",
+  "costume.charactersError": "無法載入角色列表。",
+  "costume.charactersLoading": "正在載入角色……",
   "costume.characterTitle": "角色",
   "costume.colors": "顏色",
+  "costume.count": "{count, plural, other {# 套服裝}}",
   "costume.designer": "設計師",
   "costume.detailError": "無法載入這套服裝，請再試一次。",
   "costume.empty": "沒有符合這些篩選條件的服裝。請嘗試其他篩選條件或地區。",
@@ -23,6 +26,7 @@
   "costume.publishedAt": "發布日期",
   "costume.rarity.normal": "普通",
   "costume.rarity.rare": "稀有",
+  "costume.rarityAll": "所有稀有度",
   "costume.rarityTitle": "稀有度",
   "costume.results": "搜尋結果",
   "costume.retry": "重試",
@@ -30,5 +34,8 @@
   "costume.searchAction": "搜尋",
   "costume.sortAscending": "升冪",
   "costume.sortDescending": "降冪",
-  "costume.sortOrder": "依 ID 排序"
+  "costume.sortOrder": "依 ID 排序",
+  "costume.wearerCount": "{count} 人可穿",
+  "costume.wearerOnly": "僅限{name}",
+  "costume.wornBy": "可穿著角色"
 }

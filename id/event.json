@@ -35,6 +35,7 @@
   "rankingRewardsLoadingLabel": "Memuat hadiah...",
   "rankingRewardsLoadErrorLabel": "Semua hadiah gagal dimuat. Coba lagi.",
   "eventRarityBonusLabel": "Bonus Kelangkaan",
+  "eventStatus.upcoming": "Akan datang",
   "eventVirtualLiveTitle": "Virtual Live",
   "eventListEmpty": "Event tidak ditemukan.",
   "eventListEnd": "Tidak ada event lagi.",
@@ -53,5 +54,7 @@
   "eventTypeValues.worldLink": "World Link",
   "world_bloom": "World Link",
   "pageTitle.eventPrefix": "Event",
-  "eventStoryReaderLink": "Baca cerita event"
+  "eventStoryReaderLink": "Baca cerita event",
+  "eventTab.images": "Gambar",
+  "eventTab.overview": "Ringkasan"
 }

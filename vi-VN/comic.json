@@ -1,4 +1,5 @@
 {
+  "comic.count": "{count, plural, other {# truyện tranh}}",
   "comic.empty": "Không có truyện tranh nào khớp với tìm kiếm này. Hãy thử từ khác hoặc đổi khu vực.",
   "comic.error": "Không thể tải truyện tranh. Vui lòng thử lại.",
   "comic.loading": "Đang tải truyện tranh...",
@@ -9,5 +10,8 @@
   "comic.results": "Kết quả",
   "comic.retry": "Thử lại",
   "comic.search": "Tìm truyện tranh",
-  "comic.searchAction": "Tìm kiếm"
+  "comic.searchAction": "Tìm kiếm",
+  "comic.sortAscending": "Tăng dần",
+  "comic.sortDescending": "Giảm dần",
+  "comic.sortOrder": "Thứ tự tập"
 }

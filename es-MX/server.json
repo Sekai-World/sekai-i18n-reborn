@@ -5,6 +5,7 @@
   "failedToLoadEventData": "No se pudieron cargar los datos del evento.",
   "homeEventDataRequestFailed": "No se pudieron solicitar los datos del evento.",
   "homeEventDataUnavailable": "Los datos del evento no están disponibles temporalmente.",
+  "homeEventNoneRunning": "Ahora mismo no hay ningún evento en curso.",
   "gachaUnavailableInCurrentRegion": "Esta gacha no está disponible en la región actual. Cambia de región con los distintivos.",
   "failedToLoadGachaData": "No se pudieron cargar los datos de la gacha.",
   "musicUnavailableInCurrentRegion": "Esta canción no está disponible en la región actual. Cambia de región con los distintivos.",

@@ -3,8 +3,11 @@
   "costume.characterAll": "모든 캐릭터",
   "costume.characterChange": "캐릭터 변경",
   "costume.characters": "캐릭터",
+  "costume.charactersError": "캐릭터 목록을 불러오지 못했습니다.",
+  "costume.charactersLoading": "캐릭터 불러오는 중...",
   "costume.characterTitle": "캐릭터",
   "costume.colors": "색상",
+  "costume.count": "{count, plural, other {의상 #개}}",
   "costume.designer": "디자이너",
   "costume.detailError": "이 의상을 불러오지 못했습니다. 다시 시도하세요.",
   "costume.empty": "필터에 맞는 의상이 없습니다. 다른 필터나 지역을 선택해 보세요.",
@@ -23,6 +26,7 @@
   "costume.publishedAt": "공개일",
   "costume.rarity.normal": "일반",
   "costume.rarity.rare": "레어",
+  "costume.rarityAll": "모든 레어리티",
   "costume.rarityTitle": "레어리티",
   "costume.results": "결과",
   "costume.retry": "다시 시도",
@@ -30,5 +34,8 @@
   "costume.searchAction": "검색",
   "costume.sortAscending": "오름차순",
   "costume.sortDescending": "내림차순",
-  "costume.sortOrder": "ID순"
+  "costume.sortOrder": "ID순",
+  "costume.wearerCount": "{count}명 착용 가능",
+  "costume.wearerOnly": "{name} 전용",
+  "costume.wornBy": "착용 가능 캐릭터"
 }

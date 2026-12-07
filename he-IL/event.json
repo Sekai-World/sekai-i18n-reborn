@@ -35,6 +35,7 @@
   "rankingRewardsLoadingLabel": "הפרסים נטענים...",
   "rankingRewardsLoadErrorLabel": "טעינת כל הפרסים נכשלה. נסו שוב.",
   "eventRarityBonusLabel": "בונוס נדירות",
+  "eventStatus.upcoming": "בקרוב",
   "eventVirtualLiveTitle": "הופעה וירטואלית",
   "eventListEmpty": "לא נמצאו אירועים.",
   "eventListEnd": "אין אירועים נוספים.",
@@ -53,5 +54,7 @@
   "eventTypeValues.worldLink": "World Link",
   "world_bloom": "World Link",
   "pageTitle.eventPrefix": "אירוע",
-  "eventStoryReaderLink": "קריאת סיפור האירוע"
+  "eventStoryReaderLink": "קריאת סיפור האירוע",
+  "eventTab.images": "תמונות",
+  "eventTab.overview": "סקירה"
 }

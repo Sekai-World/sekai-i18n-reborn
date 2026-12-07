@@ -3,8 +3,11 @@
   "costume.characterAll": "Tots els personatges",
   "costume.characterChange": "Canvia de personatge",
   "costume.characters": "Personatges",
+  "costume.charactersError": "No s'ha pogut carregar la llista de personatges.",
+  "costume.charactersLoading": "S'estan carregant els personatges...",
   "costume.characterTitle": "Personatge",
   "costume.colors": "Colors",
+  "costume.count": "{count, plural, one {# vestit} other {# vestits}}",
   "costume.designer": "Disseny",
   "costume.detailError": "No s'ha pogut carregar aquest vestit. Torna-ho a provar.",
   "costume.empty": "Cap vestit coincideix amb aquests filtres. Prova altres filtres o una altra regió.",
@@ -23,6 +26,7 @@
   "costume.publishedAt": "Publicat",
   "costume.rarity.normal": "Normal",
   "costume.rarity.rare": "Rar",
+  "costume.rarityAll": "Totes les rareses",
   "costume.rarityTitle": "Raresa",
   "costume.results": "Resultats",
   "costume.retry": "Torna-ho a provar",
@@ -30,5 +34,8 @@
   "costume.searchAction": "Cerca",
   "costume.sortAscending": "Ascendent",
   "costume.sortDescending": "Descendent",
-  "costume.sortOrder": "Ordre per ID"
+  "costume.sortOrder": "Ordre per ID",
+  "costume.wearerCount": "El porten {count}",
+  "costume.wearerOnly": "Només {name}",
+  "costume.wornBy": "El porten"
 }

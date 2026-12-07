@@ -8,6 +8,7 @@
   "stamp.characterAll": "ตัวละครทั้งหมด",
   "stamp.characterChange": "เปลี่ยนตัวละคร",
   "stamp.characterTitle": "ตัวละคร",
+  "stamp.count": "{count, plural, other {# สติกเกอร์}}",
   "stamp.empty": "ไม่มีสติกเกอร์ที่ตรงกับตัวกรองนี้ ลองใช้ตัวกรองอื่นหรือเลือกภูมิภาคอื่น",
   "stamp.error": "โหลดสติกเกอร์ไม่สำเร็จ โปรดลองอีกครั้ง",
   "stamp.loadMore": "โหลดเพิ่มเติม",
@@ -35,5 +36,6 @@
   "stamp.source.live": "Virtual Live",
   "stamp.source.other": "อื่น ๆ",
   "stamp.source.rank": "แรงก์ตัวละคร",
-  "stamp.source.shop": "ร้านค้าสติกเกอร์"
+  "stamp.source.shop": "ร้านค้าสติกเกอร์",
+  "stamp.sourceAll": "ทุกแหล่งที่มา"
 }

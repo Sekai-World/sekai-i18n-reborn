@@ -5,6 +5,7 @@
   "failedToLoadEventData": "טעינת נתוני האירוע נכשלה.",
   "homeEventDataRequestFailed": "בקשת נתוני האירוע נכשלה.",
   "homeEventDataUnavailable": "נתוני האירוע אינם זמינים באופן זמני.",
+  "homeEventNoneRunning": "אין אירוע פעיל כרגע.",
   "gachaUnavailableInCurrentRegion": "הגאצ'ה הזו אינה זמינה באזור הנוכחי. אפשר להחליף אזור באמצעות תגי האזור.",
   "failedToLoadGachaData": "טעינת נתוני הגאצ'ה נכשלה.",
   "musicUnavailableInCurrentRegion": "השיר הזה אינו זמין באזור הנוכחי. אפשר להחליף אזור באמצעות תגי האזור.",

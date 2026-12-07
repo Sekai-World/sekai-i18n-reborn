@@ -1,6 +1,8 @@
 {
   "aria.switchUiLanguage": "切換介面語言",
+  "breadcrumbLabel": "導覽路徑",
   "errorPage.description": "載入此頁面時遇到了問題。",
+  "errorPage.errorKicker": "頁面無法使用",
   "errorPage.homeAction": "返回首頁",
   "errorPage.kicker": "Sekai Media Lab",
   "errorPage.nextStep": "您可以重新載入此頁面，或返回實驗室首頁。",
@@ -8,6 +10,7 @@
   "errorPage.notFoundTitle": "找不到該頁面",
   "errorPage.retryAction": "重試",
   "errorPage.title": "發生了一些問題",
+  "errorPage.tryLater": "如果問題持續發生，請稍後再試。",
   "navigation.assetViewer": "3D 資源實驗室",
   "navigation.chibi": "Q版工作室",
   "navigation.closeSidebar": "關閉導航",

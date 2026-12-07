@@ -1,6 +1,8 @@
 {
   "aria.switchUiLanguage": "Changer la langue de l’interface",
+  "breadcrumbLabel": "Fil d’Ariane",
   "errorPage.description": "La page a rencontré un problème au chargement.",
+  "errorPage.errorKicker": "Page indisponible",
   "errorPage.homeAction": "Retour à l’accueil",
   "errorPage.kicker": "Sekai Media Lab",
   "errorPage.nextStep": "Vous pouvez réessayer la page ou revenir à l’accueil du labo.",
@@ -8,6 +10,7 @@
   "errorPage.notFoundTitle": "Route introuvable",
   "errorPage.retryAction": "Réessayer",
   "errorPage.title": "Une erreur s’est produite",
+  "errorPage.tryLater": "Si le problème persiste, veuillez réessayer plus tard.",
   "navigation.assetViewer": "Labo de ressources 3D",
   "navigation.chibi": "Chibi Studio",
   "navigation.closeSidebar": "Fermer le menu latéral",

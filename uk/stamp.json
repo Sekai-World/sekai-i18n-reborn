@@ -8,6 +8,7 @@
   "stamp.characterAll": "Усі персонажі",
   "stamp.characterChange": "Змінити персонажа",
   "stamp.characterTitle": "Персонаж",
+  "stamp.count": "{count, plural, one {# стікер} few {# стікери} many {# стікерів} other {# стікера}}",
   "stamp.empty": "За цими фільтрами стікерів не знайдено. Спробуйте змінити фільтри або вибрати інший регіон.",
   "stamp.error": "Не вдалося завантажити стікери. Спробуйте ще раз.",
   "stamp.loadMore": "Завантажити ще",
@@ -35,5 +36,6 @@
   "stamp.source.live": "Віртуальний лайв",
   "stamp.source.other": "Інше",
   "stamp.source.rank": "Ранг персонажа",
-  "stamp.source.shop": "Крамниця стікерів"
+  "stamp.source.shop": "Крамниця стікерів",
+  "stamp.sourceAll": "Усі джерела"
 }

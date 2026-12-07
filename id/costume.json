@@ -3,8 +3,11 @@
   "costume.characterAll": "Semua karakter",
   "costume.characterChange": "Ganti karakter",
   "costume.characters": "Karakter",
+  "costume.charactersError": "Daftar karakter tidak dapat dimuat.",
+  "costume.charactersLoading": "Memuat karakter...",
   "costume.characterTitle": "Karakter",
   "costume.colors": "Warna",
+  "costume.count": "{count, plural, other {# kostum}}",
   "costume.designer": "Desainer",
   "costume.detailError": "Kostum ini tidak dapat dimuat. Silakan coba lagi.",
   "costume.empty": "Tidak ada kostum yang cocok dengan filter ini. Coba filter lain atau region lain.",
@@ -23,6 +26,7 @@
   "costume.publishedAt": "Diterbitkan",
   "costume.rarity.normal": "Normal",
   "costume.rarity.rare": "Langka",
+  "costume.rarityAll": "Semua kelangkaan",
   "costume.rarityTitle": "Kelangkaan",
   "costume.results": "Hasil",
   "costume.retry": "Coba lagi",
@@ -30,5 +34,8 @@
   "costume.searchAction": "Cari",
   "costume.sortAscending": "Urut naik",
   "costume.sortDescending": "Urut turun",
-  "costume.sortOrder": "Urutan ID"
+  "costume.sortOrder": "Urutan ID",
+  "costume.wearerCount": "Dipakai {count}",
+  "costume.wearerOnly": "Hanya {name}",
+  "costume.wornBy": "Dipakai oleh"
 }

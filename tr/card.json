@@ -34,6 +34,8 @@
   "cardRelatedEventsTitle": "İlgili Etkinlikler",
   "cardSkillTitle": "Yetenek",
   "cardStatsTitle": "İstatistikler",
+  "cardTab.overview": "Genel bakış",
+  "cardTab.related": "İlgili",
   "costsLabel": "Maliyetler",
   "debugCardJsonTitle": "Kart JSON Verisi",
   "durationLabel": "Süre",

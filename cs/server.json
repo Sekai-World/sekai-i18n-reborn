@@ -5,6 +5,7 @@
   "failedToLoadEventData": "Data události se nepodařilo načíst.",
   "homeEventDataRequestFailed": "Nepodařilo se vyžádat data události.",
   "homeEventDataUnavailable": "Data události jsou dočasně nedostupná.",
+  "homeEventNoneRunning": "Právě neprobíhá žádná událost.",
   "gachaUnavailableInCurrentRegion": "Tato gacha není v aktuálním regionu k dispozici. Region můžete změnit pomocí štítků.",
   "failedToLoadGachaData": "Data gachy se nepodařilo načíst.",
   "musicUnavailableInCurrentRegion": "Tato skladba není v aktuálním regionu k dispozici. Region můžete změnit pomocí štítků.",
