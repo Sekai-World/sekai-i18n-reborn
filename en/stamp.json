@@ -8,6 +8,7 @@
   "stamp.characterAll": "All characters",
   "stamp.characterChange": "Change character",
   "stamp.characterTitle": "Character",
+  "stamp.count": "{count, plural, one {# stamp} other {# stamps}}",
   "stamp.empty": "No stamps match these filters. Try other filters or another region.",
   "stamp.error": "The stamps could not be loaded. Please try again.",
   "stamp.loading": "Loading stamps...",
@@ -35,5 +36,6 @@
   "stamp.source.live": "Virtual live",
   "stamp.source.other": "Other",
   "stamp.source.rank": "Character rank",
-  "stamp.source.shop": "Stamp shop"
+  "stamp.source.shop": "Stamp shop",
+  "stamp.sourceAll": "All sources"
 }
