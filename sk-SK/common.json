@@ -219,6 +219,7 @@
   "settings.currentLanguage": "Aktuálne",
   "settings.gameContentRegion": "Uprednostňovaný región obsahu",
   "settings.gameContentRegionDescription": "Určuje predvolený región pre domovskú stránku a odkazy na databázu.",
+  "settings.gameContentRegionHint": "Prepnutím sa táto stránka tiež presunie do zvoleného regiónu.",
   "settings.interfaceLanguage": "Jazyk rozhrania",
   "settings.lowMotionMode": "Obmedziť pohyb",
   "settings.lowMotionModeDescription": "Obmedzí animácie a pohybové efekty na celej stránke.",

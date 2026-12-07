@@ -234,6 +234,7 @@
   "titlePreview.rarity.high": "高",
   "titlePreview.rarity.highest": "最高",
   "settings.gameContentRegionDescription": "设置主页和资料库链接的默认地区。",
+  "settings.gameContentRegionHint": "切换后，当前页面也会转到所选地区。",
   "settings.lowMotionModeDescription": "减少网站中的动画和动态效果。",
   "settings.mosaickedSpoilerContentDescription": "在目录中将尚未发布的条目模糊处理，点击后再显示。",
   "settings.noMatchingLanguage": "没有符合搜索条件的语言。",

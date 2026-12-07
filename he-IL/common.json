@@ -219,6 +219,7 @@
   "settings.currentLanguage": "נוכחית",
   "settings.gameContentRegion": "אזור תוכן מועדף",
   "settings.gameContentRegionDescription": "הגדרת אזור ברירת המחדל לדף הבית ולקישורי מסד הנתונים.",
+  "settings.gameContentRegionHint": "ההחלפה מעבירה גם את הדף הזה לאזור שנבחר.",
   "settings.interfaceLanguage": "שפת ממשק",
   "settings.lowMotionMode": "הפחתת תנועה",
   "settings.lowMotionModeDescription": "הפחתת אנימציות ואפקטים של תנועה ברחבי האתר.",

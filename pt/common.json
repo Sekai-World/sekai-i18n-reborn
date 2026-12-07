@@ -219,6 +219,7 @@
   "settings.currentLanguage": "Atual",
   "settings.gameContentRegion": "Região de Conteúdo Preferida",
   "settings.gameContentRegionDescription": "Define a região predefinida para o início e as ligações à base de dados.",
+  "settings.gameContentRegionHint": "Ao mudar, esta página passa também para a região escolhida.",
   "settings.interfaceLanguage": "Idioma da Interface",
   "settings.lowMotionMode": "Movimento Reduzido",
   "settings.lowMotionModeDescription": "Reduz as animações e os efeitos de movimento em todo o site.",

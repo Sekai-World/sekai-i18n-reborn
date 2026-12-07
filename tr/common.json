@@ -219,6 +219,7 @@
   "settings.currentLanguage": "Mevcut",
   "settings.gameContentRegion": "Tercih edilen içerik bölgesi",
   "settings.gameContentRegionDescription": "Ana sayfa ve veritabanı bağlantıları için varsayılan bölgeyi belirler.",
+  "settings.gameContentRegionHint": "Değiştirince bu sayfa da seçilen bölgeye geçer.",
   "settings.interfaceLanguage": "Arayüz dili",
   "settings.lowMotionMode": "Hareketi azalt",
   "settings.lowMotionModeDescription": "Site genelindeki animasyonları ve hareket efektlerini azaltır.",

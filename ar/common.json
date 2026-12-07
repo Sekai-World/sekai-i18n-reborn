@@ -219,6 +219,7 @@
   "settings.currentLanguage": "الحالية",
   "settings.gameContentRegion": "منطقة المحتوى المفضلة",
   "settings.gameContentRegionDescription": "تحدد المنطقة الافتراضية للرئيسية وروابط قاعدة البيانات.",
+  "settings.gameContentRegionHint": "التبديل ينقل هذه الصفحة أيضًا إلى المنطقة المختارة.",
   "settings.interfaceLanguage": "لغة الواجهة",
   "settings.lowMotionMode": "تقليل الحركة",
   "settings.lowMotionModeDescription": "قلّل الرسوم المتحركة وتأثيرات الحركة في الموقع.",

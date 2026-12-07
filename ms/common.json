@@ -219,6 +219,7 @@
   "settings.currentLanguage": "Semasa",
   "settings.gameContentRegion": "Rantau Kandungan Pilihan",
   "settings.gameContentRegionDescription": "Menetapkan rantau lalai untuk laman utama dan pautan pangkalan data.",
+  "settings.gameContentRegionHint": "Menukar juga memindahkan halaman ini ke rantau yang dipilih.",
   "settings.interfaceLanguage": "Bahasa Antara Muka",
   "settings.lowMotionMode": "Mod Gerakan Rendah",
   "settings.lowMotionModeDescription": "Kurangkan animasi dan kesan gerakan di seluruh laman.",

@@ -219,6 +219,7 @@
   "settings.currentLanguage": "ปัจจุบัน",
   "settings.gameContentRegion": "ภูมิภาคเนื้อหาที่ต้องการ",
   "settings.gameContentRegionDescription": "กำหนดภูมิภาคเริ่มต้นสำหรับหน้าแรกและลิงก์ฐานข้อมูล",
+  "settings.gameContentRegionHint": "เมื่อสลับ หน้านี้จะย้ายไปยังภูมิภาคที่เลือกด้วย",
   "settings.interfaceLanguage": "ภาษาอินเทอร์เฟซ",
   "settings.lowMotionMode": "โหมดลดการเคลื่อนไหว",
   "settings.lowMotionModeDescription": "ลดภาพเคลื่อนไหวและเอฟเฟกต์การเคลื่อนไหวทั่วทั้งเว็บไซต์",
