@@ -219,6 +219,7 @@
   "settings.currentLanguage": "Поточна",
   "settings.gameContentRegion": "Бажаний регіон матеріалів",
   "settings.gameContentRegionDescription": "Визначає типовий регіон для головної сторінки та посилань на базу даних.",
+  "settings.gameContentRegionHint": "Після перемикання ця сторінка теж перейде до вибраного регіону.",
   "settings.interfaceLanguage": "Мова інтерфейсу",
   "settings.lowMotionMode": "Зменшення анімації",
   "settings.lowMotionModeDescription": "Зменшує кількість анімацій та ефектів руху на сайті.",

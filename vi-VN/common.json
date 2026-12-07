@@ -219,6 +219,7 @@
   "settings.currentLanguage": "Hiện tại",
   "settings.gameContentRegion": "Khu vực nội dung trò chơi",
   "settings.gameContentRegionDescription": "Đặt khu vực mặc định cho trang chủ và các liên kết cơ sở dữ liệu.",
+  "settings.gameContentRegionHint": "Khi chuyển, trang này cũng chuyển sang khu vực đã chọn.",
   "settings.interfaceLanguage": "Ngôn ngữ giao diện",
   "settings.lowMotionMode": "Giảm chuyển động",
   "settings.lowMotionModeDescription": "Giảm hoạt ảnh và hiệu ứng chuyển động trên toàn trang web.",

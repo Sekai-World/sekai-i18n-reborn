@@ -219,6 +219,7 @@
   "settings.currentLanguage": "Текущий язык",
   "settings.gameContentRegion": "Предпочитаемый регион данных",
   "settings.gameContentRegionDescription": "Задаёт регион по умолчанию для главной страницы и ссылок на базу данных.",
+  "settings.gameContentRegionHint": "При переключении эта страница тоже перейдёт в выбранный регион.",
   "settings.interfaceLanguage": "Язык интерфейса",
   "settings.lowMotionMode": "Уменьшение анимации",
   "settings.lowMotionModeDescription": "Уменьшает количество анимаций и эффектов движения на сайте.",

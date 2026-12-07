@@ -234,6 +234,7 @@
   "titlePreview.rarity.high": "높음",
   "titlePreview.rarity.highest": "최고",
   "settings.gameContentRegionDescription": "홈 및 데이터베이스 링크의 기본 지역을 설정합니다.",
+  "settings.gameContentRegionHint": "전환하면 이 페이지도 선택한 지역으로 이동합니다.",
   "settings.lowMotionModeDescription": "사이트 전체의 애니메이션과 움직임 효과를 줄입니다.",
   "settings.mosaickedSpoilerContentDescription": "목록에서 미공개 항목을 공개할 때까지 흐리게 표시합니다.",
   "settings.noMatchingLanguage": "검색과 일치하는 언어가 없습니다.",

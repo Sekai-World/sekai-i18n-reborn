@@ -234,6 +234,7 @@
   "titlePreview.rarity.high": "高",
   "titlePreview.rarity.highest": "最高",
   "settings.gameContentRegionDescription": "設定首頁及資料庫連結的預設地區。",
+  "settings.gameContentRegionHint": "切換後，目前頁面也會轉到所選地區。",
   "settings.lowMotionModeDescription": "減少網站中的動畫及動態效果。",
   "settings.mosaickedSpoilerContentDescription": "將圖鑑中尚未公開的項目模糊處理，直到你選擇顯示為止。",
   "settings.noMatchingLanguage": "沒有符合搜尋條件的語言。",

@@ -219,6 +219,7 @@
   "settings.currentLanguage": "Curentă",
   "settings.gameContentRegion": "Regiunea de conținut preferată",
   "settings.gameContentRegionDescription": "Setează regiunea implicită pentru pagina principală și linkurile către baza de date.",
+  "settings.gameContentRegionHint": "Comutarea mută și această pagină în regiunea aleasă.",
   "settings.interfaceLanguage": "Limba interfeței",
   "settings.lowMotionMode": "Mișcare redusă",
   "settings.lowMotionModeDescription": "Reduce animațiile și efectele de mișcare de pe site.",

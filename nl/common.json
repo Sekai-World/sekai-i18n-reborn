@@ -219,6 +219,7 @@
   "settings.currentLanguage": "Huidig",
   "settings.gameContentRegion": "Voorkeursregio voor content",
   "settings.gameContentRegionDescription": "Stelt de standaardregio in voor de startpagina en databaselinks.",
+  "settings.gameContentRegionHint": "Bij het wisselen gaat deze pagina ook naar de gekozen regio.",
   "settings.interfaceLanguage": "Interfacetaal",
   "settings.lowMotionMode": "Minder beweging",
   "settings.lowMotionModeDescription": "Vermindert animaties en bewegingseffecten op de hele site.",

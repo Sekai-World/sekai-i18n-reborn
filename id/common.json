@@ -219,6 +219,7 @@
   "settings.currentLanguage": "Saat ini",
   "settings.gameContentRegion": "Region Konten Pilihan",
   "settings.gameContentRegionDescription": "Menentukan region default untuk beranda dan tautan basis data.",
+  "settings.gameContentRegionHint": "Mengganti juga memindahkan halaman ini ke region yang dipilih.",
   "settings.interfaceLanguage": "Bahasa Antarmuka",
   "settings.lowMotionMode": "Mode Gerakan Minim",
   "settings.lowMotionModeDescription": "Kurangi animasi dan efek gerakan di seluruh situs.",

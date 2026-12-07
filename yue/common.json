@@ -219,6 +219,7 @@
   "settings.currentLanguage": "目前語言",
   "settings.gameContentRegion": "偏好內容地區",
   "settings.gameContentRegionDescription": "設定首頁同資料庫連結預設使用嘅地區。",
+  "settings.gameContentRegionHint": "切換之後，呢一頁都會轉去所揀嘅地區。",
   "settings.interfaceLanguage": "介面語言",
   "settings.lowMotionMode": "減少動態效果",
   "settings.lowMotionModeDescription": "減少網站各處嘅動畫同動態效果。",

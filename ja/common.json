@@ -234,6 +234,7 @@
   "titlePreview.rarity.high": "高",
   "titlePreview.rarity.highest": "最高",
   "settings.gameContentRegionDescription": "ホームやデータベースのリンクで使用する既定の地域を設定します。",
+  "settings.gameContentRegionHint": "切り替えると、このページも選択した地域に移動します。",
   "settings.lowMotionModeDescription": "サイト全体のアニメーションや動きを抑えます。",
   "settings.mosaickedSpoilerContentDescription": "カタログの未公開アイテムを、表示するまでぼかします。",
   "settings.noMatchingLanguage": "検索に一致する言語がありません。",
