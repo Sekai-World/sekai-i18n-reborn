@@ -74,5 +74,5 @@
   "musicListRegionDataNotReady": "Dostupnosť v regiónoch ešte nie je pripravená. Skúste to neskôr alebo vypnite filter regionálne exkluzívnych skladieb.",
   "musicListRegionLimitedOnlyLabel": "Iba regionálne exkluzívne skladby",
   "musicRegionLimitedHint": "Nie je na japonskom serveri",
-  "musicRegionLimitedLabel": "Exkluzívne"
+  "musicRegionLimitedLabel": "Exkluzívna"
 }

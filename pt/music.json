@@ -72,7 +72,7 @@
   "failedToLoadMusicData": "Não foi possível carregar os dados da música.",
   "pageTitle.musicPrefix": "Música",
   "musicListRegionDataNotReady": "A disponibilidade por região ainda não está pronta. Tenta mais tarde ou desativa o filtro de exclusivas de região.",
-  "musicListRegionLimitedOnlyLabel": "Apenas canções exclusivas de região",
+  "musicListRegionLimitedOnlyLabel": "Apenas músicas exclusivas de região",
   "musicRegionLimitedHint": "Não disponível no servidor japonês",
   "musicRegionLimitedLabel": "Exclusiva"
 }
