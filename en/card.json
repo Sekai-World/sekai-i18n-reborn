@@ -1,5 +1,8 @@
 {
   "bonusSumLabel": "Bonus Sum",
+  "card.count": "{count, plural, one {# card} other {# cards}}",
+  "cardArtEnlarge": "Enlarge card art",
+  "cardArtVersion": "Card art version",
   "cardAssetTabs.normal": "Normal",
   "cardAssetTabs.trained": "Trained",
   "cardEpisodesTitle": "Side Stories",

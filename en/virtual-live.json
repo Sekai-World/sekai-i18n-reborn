@@ -1,6 +1,7 @@
 {
   "failedToLoadVirtualLiveData": "Failed to load virtual live data.",
   "pageTitle.virtualLivePrefix": "Virtual Live",
+  "virtualLive.count": "{count, plural, one {# virtual live} other {# virtual lives}}",
   "virtualLiveAdditionalDataTitle": "Additional Data",
   "virtualLiveBannerAltSuffix": "virtual live banner",
   "virtualLiveCharactersTitle": "Characters",
