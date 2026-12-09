@@ -70,5 +70,9 @@
   "musicMvAudioUnavailable": "Bu video için ses mevcut değil. Başka bir vokal veya video sürümü deneyin ya da yeniden deneyin.",
   "audioUnavailableLabel": "Ses önizlemesi mevcut değil",
   "failedToLoadMusicData": "Şarkı verileri yüklenemedi.",
-  "pageTitle.musicPrefix": "Şarkı"
+  "pageTitle.musicPrefix": "Şarkı",
+  "musicListRegionDataNotReady": "Bölge kullanılabilirliği henüz hazır değil. Daha sonra tekrar deneyin veya bölgeye özel şarkı filtresini kapatın.",
+  "musicListRegionLimitedOnlyLabel": "Yalnızca bölgeye özel şarkılar",
+  "musicRegionLimitedHint": "Japonya sunucusunda yok",
+  "musicRegionLimitedLabel": "Bölgeye özel"
 }

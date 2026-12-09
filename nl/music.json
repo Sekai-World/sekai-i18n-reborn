@@ -70,5 +70,9 @@
   "musicMvAudioUnavailable": "De audio van deze video is niet beschikbaar. Probeer een andere zang- of videoversie, of probeer het opnieuw.",
   "audioUnavailableLabel": "Geen audiovoorbeeld beschikbaar",
   "failedToLoadMusicData": "De muziekgegevens konden niet worden geladen.",
-  "pageTitle.musicPrefix": "Muziek"
+  "pageTitle.musicPrefix": "Muziek",
+  "musicListRegionDataNotReady": "De beschikbaarheid per regio is nog niet gereed. Probeer het later opnieuw of zet het filter voor regio-exclusieve nummers uit.",
+  "musicListRegionLimitedOnlyLabel": "Alleen regio-exclusieve nummers",
+  "musicRegionLimitedHint": "Niet op de Japanse server",
+  "musicRegionLimitedLabel": "Exclusief"
 }

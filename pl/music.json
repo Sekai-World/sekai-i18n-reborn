@@ -70,5 +70,9 @@
   "musicMvAudioUnavailable": "Dźwięk tego wideo jest niedostępny. Spróbuj wybrać inny wokal lub wariant wideo albo ponów próbę.",
   "audioUnavailableLabel": "Brak dostępnego podglądu dźwięku",
   "failedToLoadMusicData": "Nie udało się wczytać danych utworu.",
-  "pageTitle.musicPrefix": "Utwór"
+  "pageTitle.musicPrefix": "Utwór",
+  "musicListRegionDataNotReady": "Dostępność w regionach nie jest jeszcze gotowa. Spróbuj ponownie później albo wyłącz filtr utworów dostępnych tylko w wybranych regionach.",
+  "musicListRegionLimitedOnlyLabel": "Tylko utwory na wyłączność regionu",
+  "musicRegionLimitedHint": "Niedostępne na serwerze japońskim",
+  "musicRegionLimitedLabel": "Na wyłączność"
 }

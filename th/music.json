@@ -70,5 +70,9 @@
   "musicMvAudioUnavailable": "ไม่มีเสียงสำหรับวิดีโอนี้ ลองเปลี่ยนเวอร์ชันเสียงร้องหรือวิดีโอ หรือลองอีกครั้ง",
   "audioUnavailableLabel": "ไม่มีตัวอย่างเสียง",
   "failedToLoadMusicData": "โหลดข้อมูลเพลงไม่สำเร็จ",
-  "pageTitle.musicPrefix": "เพลง"
+  "pageTitle.musicPrefix": "เพลง",
+  "musicListRegionDataNotReady": "ข้อมูลความพร้อมให้บริการรายภูมิภาคยังไม่พร้อม โปรดลองอีกครั้งภายหลัง หรือปิดตัวกรองเพลงเฉพาะภูมิภาค",
+  "musicListRegionLimitedOnlyLabel": "เฉพาะเพลงที่มีเฉพาะบางภูมิภาค",
+  "musicRegionLimitedHint": "ไม่มีในเซิร์ฟเวอร์ญี่ปุ่น",
+  "musicRegionLimitedLabel": "เฉพาะภูมิภาค"
 }
