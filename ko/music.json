@@ -74,5 +74,5 @@
   "musicListRegionDataNotReady": "지역별 제공 정보가 아직 준비되지 않았습니다. 나중에 다시 시도하거나 지역 한정 필터를 꺼 주세요.",
   "musicListRegionLimitedOnlyLabel": "지역 한정 곡만",
   "musicRegionLimitedHint": "일본 서버에는 없음",
-  "musicRegionLimitedLabel": "한정"
+  "musicRegionLimitedLabel": "지역 한정"
 }

@@ -74,5 +74,5 @@
   "musicListRegionDataNotReady": "地區可用性資料仲未準備好。請遲啲再試，或者關閉地區限定篩選。",
   "musicListRegionLimitedOnlyLabel": "淨係顯示地區限定歌曲",
   "musicRegionLimitedHint": "日服未收錄",
-  "musicRegionLimitedLabel": "限定"
+  "musicRegionLimitedLabel": "地區限定"
 }

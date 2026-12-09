@@ -74,5 +74,5 @@
   "musicListRegionDataNotReady": "地区可用性数据尚未就绪。请稍后再试，或关闭地区限定筛选。",
   "musicListRegionLimitedOnlyLabel": "仅显示地区限定歌曲",
   "musicRegionLimitedHint": "日服未收录",
-  "musicRegionLimitedLabel": "限定"
+  "musicRegionLimitedLabel": "地区限定"
 }

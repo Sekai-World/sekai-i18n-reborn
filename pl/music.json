@@ -72,7 +72,7 @@
   "failedToLoadMusicData": "Nie udało się wczytać danych utworu.",
   "pageTitle.musicPrefix": "Utwór",
   "musicListRegionDataNotReady": "Dostępność w regionach nie jest jeszcze gotowa. Spróbuj ponownie później albo wyłącz filtr utworów dostępnych tylko w wybranych regionach.",
-  "musicListRegionLimitedOnlyLabel": "Tylko utwory na wyłączność regionu",
+  "musicListRegionLimitedOnlyLabel": "Tylko utwory dostępne wyłącznie w wybranych regionach",
   "musicRegionLimitedHint": "Niedostępne na serwerze japońskim",
   "musicRegionLimitedLabel": "Na wyłączność"
 }
