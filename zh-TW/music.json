@@ -70,5 +70,9 @@
   "musicMvRetry": "重試",
   "musicMvNoVideo": "此音樂影片無法使用。",
   "musicMvUnsupported": "無法播放此音樂影片。",
-  "musicMvAudioUnavailable": "此影片的音訊無法使用。請嘗試其他演唱或影片版本，或重新載入。"
+  "musicMvAudioUnavailable": "此影片的音訊無法使用。請嘗試其他演唱或影片版本，或重新載入。",
+  "musicListRegionDataNotReady": "地區可用性資料尚未就緒。請稍後再試，或關閉地區限定篩選。",
+  "musicListRegionLimitedOnlyLabel": "僅顯示地區限定歌曲",
+  "musicRegionLimitedHint": "日服未收錄",
+  "musicRegionLimitedLabel": "限定"
 }

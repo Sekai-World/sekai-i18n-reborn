@@ -70,5 +70,9 @@
   "musicMvAudioUnavailable": "Sunetul acestui videoclip nu este disponibil. Încercați o altă variantă vocală sau video ori încercați din nou.",
   "audioUnavailableLabel": "Previzualizarea audio nu este disponibilă",
   "failedToLoadMusicData": "Nu s-au putut încărca datele melodiei.",
-  "pageTitle.musicPrefix": "Melodie"
+  "pageTitle.musicPrefix": "Melodie",
+  "musicListRegionDataNotReady": "Disponibilitatea pe regiuni nu este încă pregătită. Încearcă din nou mai târziu sau dezactivează filtrul pentru melodii exclusive unei regiuni.",
+  "musicListRegionLimitedOnlyLabel": "Doar melodii exclusive unei regiuni",
+  "musicRegionLimitedHint": "Nu există pe serverul japonez",
+  "musicRegionLimitedLabel": "Exclusivă"
 }

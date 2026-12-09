@@ -70,5 +70,9 @@
   "musicMvRetry": "다시 시도",
   "musicMvNoVideo": "뮤직비디오를 이용할 수 없습니다.",
   "musicMvUnsupported": "이 뮤직비디오를 재생할 수 없습니다.",
-  "musicMvAudioUnavailable": "이 영상의 오디오를 이용할 수 없습니다. 다른 보컬이나 영상 버전을 선택하거나 다시 시도하세요."
+  "musicMvAudioUnavailable": "이 영상의 오디오를 이용할 수 없습니다. 다른 보컬이나 영상 버전을 선택하거나 다시 시도하세요.",
+  "musicListRegionDataNotReady": "지역별 제공 정보가 아직 준비되지 않았습니다. 나중에 다시 시도하거나 지역 한정 필터를 꺼 주세요.",
+  "musicListRegionLimitedOnlyLabel": "지역 한정 곡만",
+  "musicRegionLimitedHint": "일본 서버에는 없음",
+  "musicRegionLimitedLabel": "한정"
 }

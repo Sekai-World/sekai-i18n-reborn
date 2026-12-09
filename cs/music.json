@@ -70,5 +70,9 @@
   "musicMvAudioUnavailable": "Zvuk tohoto videa není k dispozici. Zkuste jinou verzi vokálů nebo videa, případně to zkuste znovu.",
   "audioUnavailableLabel": "Zvuková ukázka není k dispozici",
   "failedToLoadMusicData": "Data skladby se nepodařilo načíst.",
-  "pageTitle.musicPrefix": "Skladba"
+  "pageTitle.musicPrefix": "Skladba",
+  "musicListRegionDataNotReady": "Dostupnost v regionech ještě není připravena. Zkuste to později nebo vypněte filtr regionálně exkluzivních skladeb.",
+  "musicListRegionLimitedOnlyLabel": "Pouze regionálně exkluzivní skladby",
+  "musicRegionLimitedHint": "Není na japonském serveru",
+  "musicRegionLimitedLabel": "Exkluzivní"
 }

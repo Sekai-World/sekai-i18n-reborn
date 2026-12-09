@@ -70,5 +70,9 @@
   "musicMvRetry": "再試行",
   "musicMvNoVideo": "ミュージックビデオはありません。",
   "musicMvUnsupported": "このミュージックビデオを再生できませんでした。",
-  "musicMvAudioUnavailable": "この動画の音声は利用できません。別の歌唱バージョンまたは動画を選ぶか、もう一度お試しください。"
+  "musicMvAudioUnavailable": "この動画の音声は利用できません。別の歌唱バージョンまたは動画を選ぶか、もう一度お試しください。",
+  "musicListRegionDataNotReady": "地域ごとの配信状況はまだ準備できていません。しばらくしてからもう一度お試しいただくか、地域限定フィルターをオフにしてください。",
+  "musicListRegionLimitedOnlyLabel": "地域限定の楽曲のみ",
+  "musicRegionLimitedHint": "日本版では未配信",
+  "musicRegionLimitedLabel": "限定"
 }

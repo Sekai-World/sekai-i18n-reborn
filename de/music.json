@@ -70,5 +70,9 @@
   "musicMvAudioUnavailable": "Der Ton dieses Videos ist nicht verfügbar. Versuche eine andere Gesangs- oder Videoversion oder starte den Vorgang erneut.",
   "audioUnavailableLabel": "Keine Audiovorschau verfügbar",
   "failedToLoadMusicData": "Musikdaten konnten nicht geladen werden.",
-  "pageTitle.musicPrefix": "Musik"
+  "pageTitle.musicPrefix": "Musik",
+  "musicListRegionDataNotReady": "Die regionale Verfügbarkeit ist noch nicht bereit. Versuche es später erneut oder schalte den Filter für regionsexklusive Songs aus.",
+  "musicListRegionLimitedOnlyLabel": "Nur regionsexklusive Songs",
+  "musicRegionLimitedHint": "Nicht auf dem japanischen Server",
+  "musicRegionLimitedLabel": "Exklusiv"
 }

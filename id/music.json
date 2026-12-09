@@ -70,5 +70,9 @@
   "musicMvAudioUnavailable": "Audio untuk video ini tidak tersedia. Coba versi vokal atau video lain, atau coba lagi.",
   "audioUnavailableLabel": "Pratinjau audio tidak tersedia",
   "failedToLoadMusicData": "Data musik gagal dimuat.",
-  "pageTitle.musicPrefix": "Musik"
+  "pageTitle.musicPrefix": "Musik",
+  "musicListRegionDataNotReady": "Ketersediaan wilayah belum siap. Coba lagi nanti, atau matikan filter lagu eksklusif wilayah.",
+  "musicListRegionLimitedOnlyLabel": "Hanya lagu eksklusif wilayah",
+  "musicRegionLimitedHint": "Tidak ada di server Jepang",
+  "musicRegionLimitedLabel": "Eksklusif"
 }

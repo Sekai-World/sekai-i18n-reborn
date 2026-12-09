@@ -70,5 +70,9 @@
   "musicMvAudioUnavailable": "呢段影片嘅音訊無法使用。試下選擇其他演唱或影片版本，或者再試一次。",
   "audioUnavailableLabel": "冇音訊預覽",
   "failedToLoadMusicData": "載入歌曲資料失敗。",
-  "pageTitle.musicPrefix": "歌曲"
+  "pageTitle.musicPrefix": "歌曲",
+  "musicListRegionDataNotReady": "地區可用性資料仲未準備好。請遲啲再試，或者關閉地區限定篩選。",
+  "musicListRegionLimitedOnlyLabel": "淨係顯示地區限定歌曲",
+  "musicRegionLimitedHint": "日服未收錄",
+  "musicRegionLimitedLabel": "限定"
 }
