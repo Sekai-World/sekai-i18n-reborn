@@ -353,5 +353,8 @@
   "updates.release.0.6.0.change.sharedSettings": "言語、テーマ、優先地域の設定が、同じブラウザーの Sekai Viewer、Sekai Tools、Sekai Media Lab で共通になりました。あるサイトで変更すると、別のサイトで次にページを開いたときに反映されます。",
   "updates.release.0.6.0.summary": "言語・テーマ・地域の設定が3つのサイトで共通になり、スマートフォンでは上部バーに言語ボタンが付きました。",
   "updates.release.0.6.0.title": "サイト間で設定を共有",
+  "updates.release.0.6.1.change.analytics": "Sekai Viewer、Sekai Tools、Sekai Media Lab で、Cloudflare Web Analytics によるページ閲覧数の集計を始めました。Cookie は使用せず、個人を特定することもありません。",
+  "updates.release.0.6.1.summary": "Cookie を使わずにページの閲覧数を集計するようになりました。よく使われているページの把握に役立てます。",
+  "updates.release.0.6.1.title": "プライバシーに配慮したアクセス統計",
   "updates.release.0.2.0.change.backLinks": "ストーリーリーダーとイベントトラッカーから、このサイトの該当するイベント、カード、キャラクターのページに戻れます。"
 }

@@ -353,5 +353,8 @@
   "updates.release.0.6.0.change.sharedSettings": "Tu idioma, tema y región preferida ahora se comparten entre Sekai Viewer, Sekai Tools y Sekai Media Lab en el mismo navegador. Un cambio en un sitio se aplica la próxima vez que abras una página en otro.",
   "updates.release.0.6.0.summary": "Tu idioma, tema y región ahora te acompañan en los tres sitios, y en el celular hay un botón de idioma en la barra superior.",
   "updates.release.0.6.0.title": "Ajustes compartidos entre sitios",
+  "updates.release.0.6.1.change.analytics": "Sekai Viewer, Sekai Tools y Sekai Media Lab ahora cuentan las vistas de página con Cloudflare Web Analytics. No guarda cookies ni te identifica.",
+  "updates.release.0.6.1.summary": "Los sitios ahora cuentan las vistas de página sin cookies, para saber qué páginas se usan más.",
+  "updates.release.0.6.1.title": "Estadísticas de visitas que respetan tu privacidad",
   "updates.release.0.2.0.change.backLinks": "El Lector de historias y Event Tracker enlazan de vuelta a las páginas correspondientes de eventos, cartas y personajes de este sitio."
 }

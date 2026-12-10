@@ -353,5 +353,8 @@
   "updates.release.0.6.0.change.sharedSettings": "השפה, ערכת הנושא והאזור המועדף שלך עוברים עכשיו בין Sekai Viewer, ‏Sekai Tools ו‑Sekai Media Lab באותו דפדפן. שינוי באתר אחד חל בפעם הבאה שפותחים דף באתר אחר.",
   "updates.release.0.6.0.summary": "השפה, ערכת הנושא והאזור שלך מלווים אותך עכשיו בשלושת האתרים, ובטלפונים נוסף כפתור שפה בסרגל העליון.",
   "updates.release.0.6.0.title": "הגדרות משותפות בין האתרים",
+  "updates.release.0.6.1.change.analytics": "Sekai Viewer, Sekai Tools ו-Sekai Media Lab סופרים כעת צפיות בדפים באמצעות Cloudflare Web Analytics. הוא אינו שומר עוגיות ואינו מזהה אותך.",
+  "updates.release.0.6.1.summary": "האתרים סופרים כעת צפיות בדפים ללא עוגיות, כדי שנדע אילו דפים נמצאים בשימוש הרב ביותר.",
+  "updates.release.0.6.1.title": "סטטיסטיקת ביקורים ששומרת על הפרטיות",
   "updates.release.0.2.0.change.backLinks": "קורא הסיפורים ומעקב האירועים מקשרים חזרה לדפי האירועים, הקלפים והדמויות המתאימים כאן."
 }

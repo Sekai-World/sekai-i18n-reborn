@@ -353,5 +353,8 @@
   "updates.release.0.6.0.change.sharedSettings": "喺同一個瀏覽器入面，語言、主題同偏好地區而家會喺 Sekai Viewer、Sekai Tools 同 Sekai Media Lab 之間共用。喺一個網站改咗，下次喺另一個網站開頁面就會生效。",
   "updates.release.0.6.0.summary": "語言、主題同地區設定而家喺三個網站通用，手機頂欄仲多咗個語言掣。",
   "updates.release.0.6.0.title": "跨網站共用設定",
+  "updates.release.0.6.1.change.analytics": "Sekai Viewer、Sekai Tools 同 Sekai Media Lab 而家會用 Cloudflare Web Analytics 統計頁面瀏覽量。佢唔會設定 Cookie，亦唔會識別你嘅身份。",
+  "updates.release.0.6.1.summary": "網站而家會喺唔用 Cookie 嘅情況下統計頁面瀏覽量，等我哋知道邊啲頁面最多人用。",
+  "updates.release.0.6.1.title": "尊重私隱嘅瀏覽統計",
   "updates.release.0.2.0.change.backLinks": "劇情閱讀器同活動追蹤器可以返嚟本站對應嘅活動、卡片同角色頁面。"
 }

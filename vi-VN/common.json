@@ -353,5 +353,8 @@
   "updates.release.0.6.0.change.sharedSettings": "Ngôn ngữ, giao diện và khu vực ưa thích của bạn giờ được dùng chung giữa Sekai Viewer, Sekai Tools và Sekai Media Lab trong cùng một trình duyệt. Thay đổi ở một trang sẽ áp dụng khi bạn mở trang tiếp theo ở trang khác.",
   "updates.release.0.6.0.summary": "Ngôn ngữ, giao diện và khu vực của bạn giờ đi theo bạn trên cả ba trang, và điện thoại có nút ngôn ngữ ở thanh trên cùng.",
   "updates.release.0.6.0.title": "Cài đặt dùng chung giữa các trang",
+  "updates.release.0.6.1.change.analytics": "Sekai Viewer, Sekai Tools và Sekai Media Lab hiện đếm lượt xem trang bằng Cloudflare Web Analytics. Dịch vụ này không đặt cookie và không nhận dạng bạn.",
+  "updates.release.0.6.1.summary": "Các trang web hiện đếm lượt xem trang mà không dùng cookie, để chúng tôi biết trang nào được dùng nhiều nhất.",
+  "updates.release.0.6.1.title": "Thống kê lượt truy cập tôn trọng quyền riêng tư",
   "updates.release.0.2.0.change.backLinks": "Trình đọc cốt truyện và Theo dõi sự kiện liên kết ngược về các trang sự kiện, thẻ và nhân vật tương ứng tại đây."
 }

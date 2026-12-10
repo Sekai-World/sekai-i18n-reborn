@@ -353,5 +353,8 @@
   "updates.release.0.6.0.change.sharedSettings": "Limba, tema și regiunea preferată sunt acum partajate între Sekai Viewer, Sekai Tools și Sekai Media Lab în același browser. O schimbare pe un site se aplică data viitoare când deschideți o pagină pe altul.",
   "updates.release.0.6.0.summary": "Limba, tema și regiunea vă însoțesc acum pe cele trei site-uri, iar pe telefoane există un buton de limbă în bara de sus.",
   "updates.release.0.6.0.title": "Setări partajate între site-uri",
+  "updates.release.0.6.1.change.analytics": "Sekai Viewer, Sekai Tools și Sekai Media Lab numără acum afișările de pagină cu Cloudflare Web Analytics. Nu setează cookie-uri și nu vă identifică.",
+  "updates.release.0.6.1.summary": "Site-urile numără acum afișările de pagină fără cookie-uri, ca să știm ce pagini sunt folosite cel mai mult.",
+  "updates.release.0.6.1.title": "Statistici de vizitare care respectă confidențialitatea",
   "updates.release.0.2.0.change.backLinks": "Cititorul de povești și Urmărirea evenimentului trimit înapoi la paginile corespunzătoare de evenimente, cărți și personaje de aici."
 }
