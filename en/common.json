@@ -347,6 +347,11 @@
   "updates.release.0.5.0.change.updates": "The update log is a timeline with each version beside its notes, shows the version you are using under the title, and marks its notes as current.",
   "updates.release.0.5.0.summary": "A new design across the site, from the home page and navigation to the catalogue and detail pages.",
   "updates.release.0.5.0.title": "Site-wide design refresh",
+  "updates.release.0.6.0.change.keepSettings": "The settings you already chose on each site are kept and carried over the first time you open it.",
+  "updates.release.0.6.0.change.languageButton": "On phones, a language button now sits in the top bar next to settings, and the setting is simply called \"Language\".",
+  "updates.release.0.6.0.change.sharedSettings": "Your language, theme, and preferred region now carry over between Sekai Viewer, Sekai Tools, and Sekai Media Lab in the same browser. A change on one site applies the next time you open a page on another.",
+  "updates.release.0.6.0.summary": "Your language, theme, and region now follow you across the three sites, and phones get a language button in the top bar.",
+  "updates.release.0.6.0.title": "Settings shared across sites",
   "updates.title": "Update log",
   "updates.versionLabel": "Version"
 }
