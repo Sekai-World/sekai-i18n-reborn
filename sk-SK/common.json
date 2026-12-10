@@ -348,5 +348,10 @@
   "updates.release.0.5.0.change.updates": "Záznam aktualizácií je časová os, na ktorej je každá verzia vedľa svojich poznámok. Pod nadpisom zobrazuje verziu, ktorú používate, a jej poznámky označuje ako aktuálne.",
   "updates.release.0.5.0.summary": "Nový vzhľad celej stránky, od domovskej stránky a navigácie po katalóg a stránky s podrobnosťami.",
   "updates.release.0.5.0.title": "Obnovený vzhľad celej stránky",
+  "updates.release.0.6.0.change.keepSettings": "Nastavenia, ktoré ste si na jednotlivých weboch už zvolili, zostávajú zachované a prenesú sa pri prvom otvorení.",
+  "updates.release.0.6.0.change.languageButton": "Na telefónoch je teraz v hornej lište vedľa nastavení tlačidlo jazyka a voľba sa volá jednoducho „Jazyk“.",
+  "updates.release.0.6.0.change.sharedSettings": "Váš jazyk, motív a preferovaný región sa teraz v tom istom prehliadači prenášajú medzi webmi Sekai Viewer, Sekai Tools a Sekai Media Lab. Zmena na jednom webe sa prejaví pri najbližšom otvorení stránky na inom.",
+  "updates.release.0.6.0.summary": "Jazyk, motív a región vás teraz sprevádzajú na všetkých troch weboch a telefóny majú v hornej lište tlačidlo jazyka.",
+  "updates.release.0.6.0.title": "Nastavenia zdieľané medzi webmi",
   "updates.release.0.2.0.change.backLinks": "Čítačka príbehov a Sledovanie udalostí odkazujú späť na zodpovedajúce stránky udalostí, kariet a postáv na tomto webe."
 }

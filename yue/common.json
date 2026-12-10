@@ -348,5 +348,10 @@
   "updates.release.0.5.0.change.updates": "更新記錄改為時間線，每個版本同佢嘅說明並排顯示，標題下面會顯示你而家用緊嘅版本，並標記屬於目前版本嘅說明。",
   "updates.release.0.5.0.summary": "全站嘅全新設計，由首頁同導覽到目錄同詳情頁面。",
   "updates.release.0.5.0.title": "全站設計更新",
+  "updates.release.0.6.0.change.keepSettings": "你喺各個網站已經揀好嘅設定會保留，第一次打開嗰陣會帶過去。",
+  "updates.release.0.6.0.change.languageButton": "喺手機，頂欄設定隔籬而家多咗個語言掣，設定名亦簡化做「語言」。",
+  "updates.release.0.6.0.change.sharedSettings": "喺同一個瀏覽器入面，語言、主題同偏好地區而家會喺 Sekai Viewer、Sekai Tools 同 Sekai Media Lab 之間共用。喺一個網站改咗，下次喺另一個網站開頁面就會生效。",
+  "updates.release.0.6.0.summary": "語言、主題同地區設定而家喺三個網站通用，手機頂欄仲多咗個語言掣。",
+  "updates.release.0.6.0.title": "跨網站共用設定",
   "updates.release.0.2.0.change.backLinks": "劇情閱讀器同活動追蹤器可以返嚟本站對應嘅活動、卡片同角色頁面。"
 }

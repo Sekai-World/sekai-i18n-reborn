@@ -348,5 +348,10 @@
   "updates.release.0.5.0.change.updates": "Güncelleme kaydı, her sürümün notlarının yanında yer aldığı bir zaman çizelgesi; kullandığınız sürümü başlığın altında gösteriyor ve notlarını güncel olarak işaretliyor.",
   "updates.release.0.5.0.summary": "Ana sayfa ve gezinmeden katalog ve ayrıntı sayfalarına kadar sitenin tamamında yeni bir tasarım.",
   "updates.release.0.5.0.title": "Sitenin tamamında tasarım yenilemesi",
+  "updates.release.0.6.0.change.keepSettings": "Her sitede daha önce seçtiğiniz ayarlar korunur ve siteyi ilk açtığınızda aktarılır.",
+  "updates.release.0.6.0.change.languageButton": "Telefonlarda artık üst çubukta ayarların yanında bir dil düğmesi var ve ayarın adı yalnızca \"Dil\".",
+  "updates.release.0.6.0.change.sharedSettings": "Diliniz, temanız ve tercih ettiğiniz bölge artık aynı tarayıcıda Sekai Viewer, Sekai Tools ve Sekai Media Lab arasında ortak. Bir sitede yaptığınız değişiklik, başka bir sitede bir sayfayı bir sonraki açışınızda uygulanır.",
+  "updates.release.0.6.0.summary": "Diliniz, temanız ve bölgeniz artık üç sitede de sizinle, telefonlarda ise üst çubukta bir dil düğmesi var.",
+  "updates.release.0.6.0.title": "Siteler arasında ortak ayarlar",
   "updates.release.0.2.0.change.backLinks": "Hikâye Okuyucu ve Etkinlik Takipçisi, buradaki ilgili etkinlik, kart ve karakter sayfalarına geri bağlantı veriyor."
 }

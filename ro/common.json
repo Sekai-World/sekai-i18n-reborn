@@ -348,5 +348,10 @@
   "updates.release.0.5.0.change.updates": "Jurnalul de actualizări este o cronologie cu fiecare versiune alături de notele sale, arată sub titlu versiunea pe care o folosiți și marchează notele acesteia drept curente.",
   "updates.release.0.5.0.summary": "Un design nou pe tot site-ul, de la pagina principală și navigare până la catalog și paginile de detalii.",
   "updates.release.0.5.0.title": "Reînnoirea designului pe tot site-ul",
+  "updates.release.0.6.0.change.keepSettings": "Setările pe care le-ați ales deja pe fiecare site sunt păstrate și preluate la prima deschidere.",
+  "updates.release.0.6.0.change.languageButton": "Pe telefoane există acum un buton de limbă în bara de sus, lângă setări, iar setarea se numește simplu „Limbă”.",
+  "updates.release.0.6.0.change.sharedSettings": "Limba, tema și regiunea preferată sunt acum partajate între Sekai Viewer, Sekai Tools și Sekai Media Lab în același browser. O schimbare pe un site se aplică data viitoare când deschideți o pagină pe altul.",
+  "updates.release.0.6.0.summary": "Limba, tema și regiunea vă însoțesc acum pe cele trei site-uri, iar pe telefoane există un buton de limbă în bara de sus.",
+  "updates.release.0.6.0.title": "Setări partajate între site-uri",
   "updates.release.0.2.0.change.backLinks": "Cititorul de povești și Urmărirea evenimentului trimit înapoi la paginile corespunzătoare de evenimente, cărți și personaje de aici."
 }

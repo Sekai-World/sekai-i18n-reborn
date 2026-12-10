@@ -348,5 +348,10 @@
   "updates.release.0.5.0.change.updates": "更新履歴はタイムライン形式になり、各バージョンがそのリリースノートの横に並びます。タイトルの下には使用中のバージョンが表示され、そのリリースノートには「現在」の印が付きます。",
   "updates.release.0.5.0.summary": "ホームやナビゲーションから、カタログ、詳細ページまで、サイト全体を新しいデザインにしました。",
   "updates.release.0.5.0.title": "サイト全体のデザインリニューアル",
+  "updates.release.0.6.0.change.keepSettings": "各サイトですでに選んでいた設定はそのまま残り、最初に開いたときに引き継がれます。",
+  "updates.release.0.6.0.change.languageButton": "スマートフォンでは、上部バーの設定の隣に言語ボタンが付き、設定名はシンプルに「言語」になりました。",
+  "updates.release.0.6.0.change.sharedSettings": "言語、テーマ、優先地域の設定が、同じブラウザーの Sekai Viewer、Sekai Tools、Sekai Media Lab で共通になりました。あるサイトで変更すると、別のサイトで次にページを開いたときに反映されます。",
+  "updates.release.0.6.0.summary": "言語・テーマ・地域の設定が3つのサイトで共通になり、スマートフォンでは上部バーに言語ボタンが付きました。",
+  "updates.release.0.6.0.title": "サイト間で設定を共有",
   "updates.release.0.2.0.change.backLinks": "ストーリーリーダーとイベントトラッカーから、このサイトの該当するイベント、カード、キャラクターのページに戻れます。"
 }

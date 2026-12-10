@@ -348,5 +348,10 @@
   "updates.release.0.5.0.change.updates": "업데이트 기록이 타임라인 형태가 되어 각 버전이 해당 릴리스 노트 옆에 놓입니다. 제목 아래에 사용 중인 버전이 표시되고, 해당 릴리스 노트에는 현재 표시가 붙습니다.",
   "updates.release.0.5.0.summary": "홈과 내비게이션부터 카탈로그와 상세 페이지까지, 사이트 전체에 새 디자인을 적용했습니다.",
   "updates.release.0.5.0.title": "사이트 전체 디자인 개편",
+  "updates.release.0.6.0.change.keepSettings": "각 사이트에서 이미 선택한 설정은 유지되며, 처음 열 때 그대로 이어집니다.",
+  "updates.release.0.6.0.change.languageButton": "휴대폰에서는 상단 바의 설정 옆에 언어 버튼이 생겼고, 설정 이름은 간단히 \"언어\"가 되었습니다.",
+  "updates.release.0.6.0.change.sharedSettings": "이제 같은 브라우저에서 언어, 테마, 선호 지역이 Sekai Viewer, Sekai Tools, Sekai Media Lab 사이에 공유됩니다. 한 사이트에서 바꾸면 다른 사이트에서 다음에 페이지를 열 때 적용됩니다.",
+  "updates.release.0.6.0.summary": "언어, 테마, 지역 설정이 세 사이트에서 함께 적용되고, 휴대폰에서는 상단 바에 언어 버튼이 생겼습니다.",
+  "updates.release.0.6.0.title": "사이트 간 설정 공유",
   "updates.release.0.2.0.change.backLinks": "스토리 리더와 이벤트 트래커에서 이 사이트의 해당 이벤트, 카드, 캐릭터 페이지로 돌아올 수 있습니다."
 }

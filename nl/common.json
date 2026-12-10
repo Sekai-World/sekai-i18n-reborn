@@ -348,5 +348,10 @@
   "updates.release.0.5.0.change.updates": "Het updatelogboek is een tijdlijn met elke versie naast de bijbehorende notities, toont onder de titel de versie die je gebruikt en markeert de notities daarvan als huidig.",
   "updates.release.0.5.0.summary": "Een nieuw ontwerp voor de hele site, van de startpagina en navigatie tot de catalogus- en detailpagina's.",
   "updates.release.0.5.0.title": "Vernieuwd ontwerp voor de hele site",
+  "updates.release.0.6.0.change.keepSettings": "De instellingen die je op elke site al had gekozen blijven bewaard en worden overgenomen wanneer je de site voor het eerst opent.",
+  "updates.release.0.6.0.change.languageButton": "Op telefoons staat nu een taalknop in de bovenbalk naast de instellingen, en de instelling heet gewoon ‘Taal’.",
+  "updates.release.0.6.0.change.sharedSettings": "Je taal, thema en voorkeursregio gelden nu in dezelfde browser voor Sekai Viewer, Sekai Tools en Sekai Media Lab. Een wijziging op de ene site geldt zodra je op een andere site een pagina opent.",
+  "updates.release.0.6.0.summary": "Je taal, thema en regio gaan nu mee naar alle drie de sites, en op telefoons staat een taalknop in de bovenbalk.",
+  "updates.release.0.6.0.title": "Instellingen gedeeld tussen sites",
   "updates.release.0.2.0.change.backLinks": "De Verhalenlezer en Evenementen volgen linken terug naar de bijbehorende evenement-, kaart- en personagepagina's hier."
 }

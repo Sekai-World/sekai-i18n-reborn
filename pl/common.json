@@ -348,5 +348,10 @@
   "updates.release.0.5.0.change.updates": "Historia aktualizacji to oś czasu, na której każda wersja znajduje się obok swoich notatek, pod tytułem widać używaną przez Ciebie wersję, a jej notatki są oznaczone jako bieżące.",
   "updates.release.0.5.0.summary": "Nowy wygląd całej strony, od strony głównej i nawigacji po katalog i strony szczegółów.",
   "updates.release.0.5.0.title": "Odświeżony wygląd całej strony",
+  "updates.release.0.6.0.change.keepSettings": "Ustawienia wybrane wcześniej w każdym serwisie zostają zachowane i są przenoszone przy pierwszym otwarciu.",
+  "updates.release.0.6.0.change.languageButton": "Na telefonach w górnym pasku obok ustawień jest teraz przycisk języka, a ustawienie nazywa się po prostu „Język”.",
+  "updates.release.0.6.0.change.sharedSettings": "Język, motyw i preferowany region są teraz wspólne dla Sekai Viewer, Sekai Tools i Sekai Media Lab w tej samej przeglądarce. Zmiana na jednej stronie zadziała przy następnym otwarciu strony w innym serwisie.",
+  "updates.release.0.6.0.summary": "Język, motyw i region działają teraz na wszystkich trzech stronach, a na telefonach w górnym pasku jest przycisk języka.",
+  "updates.release.0.6.0.title": "Ustawienia wspólne dla stron",
   "updates.release.0.2.0.change.backLinks": "Czytnik historii i Event Tracker prowadzą z powrotem do odpowiednich stron wydarzeń, kart i postaci w tym serwisie."
 }
