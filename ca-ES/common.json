@@ -348,5 +348,10 @@
   "updates.release.0.5.0.change.updates": "El registre d'actualitzacions és una cronologia amb cada versió al costat de les seves notes, mostra sota el títol la versió que fas servir i marca les seves notes com a actuals.",
   "updates.release.0.5.0.summary": "Un disseny nou a tot el lloc, des de la pàgina d'inici i la navegació fins al catàleg i les pàgines de detall.",
   "updates.release.0.5.0.title": "Renovació del disseny a tot el lloc",
+  "updates.release.0.6.0.change.keepSettings": "La configuració que ja havies triat a cada lloc es conserva i es trasllada el primer cop que l'obres.",
+  "updates.release.0.6.0.change.languageButton": "Als mòbils, ara hi ha un botó d'idioma a la barra superior, al costat de la configuració, i l'opció es diu simplement «Idioma».",
+  "updates.release.0.6.0.change.sharedSettings": "L'idioma, el tema i la regió preferida ara es comparteixen entre Sekai Viewer, Sekai Tools i Sekai Media Lab al mateix navegador. Un canvi en un lloc s'aplica la propera vegada que obris una pàgina d'un altre.",
+  "updates.release.0.6.0.summary": "L'idioma, el tema i la regió ara et segueixen als tres llocs, i els mòbils tenen un botó d'idioma a la barra superior.",
+  "updates.release.0.6.0.title": "Configuració compartida entre llocs",
   "updates.release.0.2.0.change.backLinks": "El Lector d'històries i el Seguiment d'esdeveniments enllacen de tornada a les pàgines corresponents d'esdeveniments, cartes i personatges d'aquest lloc."
 }

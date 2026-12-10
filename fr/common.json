@@ -348,5 +348,10 @@
   "updates.release.0.5.0.change.updates": "Le journal des mises à jour est une chronologie avec chaque version à côté de ses notes, indique sous le titre la version que vous utilisez et marque ses notes comme actuelles.",
   "updates.release.0.5.0.summary": "Un nouveau design pour l’ensemble du site, de la page d’accueil et de la navigation jusqu’au catalogue et aux pages de détail.",
   "updates.release.0.5.0.title": "Refonte du design de tout le site",
+  "updates.release.0.6.0.change.keepSettings": "Les réglages déjà choisis sur chaque site sont conservés et repris à la première ouverture.",
+  "updates.release.0.6.0.change.languageButton": "Sur téléphone, un bouton de langue se trouve désormais dans la barre du haut, à côté des réglages, et le réglage s’appelle simplement « Langue ».",
+  "updates.release.0.6.0.change.sharedSettings": "Votre langue, votre thème et votre région préférée sont désormais partagés entre Sekai Viewer, Sekai Tools et Sekai Media Lab dans le même navigateur. Un changement sur un site s’applique à la prochaine page ouverte sur un autre.",
+  "updates.release.0.6.0.summary": "Votre langue, votre thème et votre région vous suivent désormais sur les trois sites, et un bouton de langue apparaît dans la barre du haut sur téléphone.",
+  "updates.release.0.6.0.title": "Réglages partagés entre les sites",
   "updates.release.0.2.0.change.backLinks": "Le Lecteur d'histoires et le Suivi des événements renvoient vers les pages d’événement, de carte et de personnage correspondantes ici."
 }

@@ -348,5 +348,10 @@
   "updates.release.0.5.0.change.updates": "Log pembaruan berupa linimasa dengan setiap versi di samping catatannya, menampilkan versi yang Anda gunakan di bawah judul, dan menandai catatan versi saat ini.",
   "updates.release.0.5.0.summary": "Desain baru di seluruh situs, dari beranda dan navigasi hingga katalog dan halaman detail.",
   "updates.release.0.5.0.title": "Penyegaran desain di seluruh situs",
+  "updates.release.0.6.0.change.keepSettings": "Pengaturan yang sudah Anda pilih di tiap situs tetap disimpan dan dibawa saat pertama kali Anda membukanya.",
+  "updates.release.0.6.0.change.languageButton": "Di ponsel, kini ada tombol bahasa di bilah atas di samping pengaturan, dan pengaturannya cukup bernama \"Bahasa\".",
+  "updates.release.0.6.0.change.sharedSettings": "Bahasa, tema, dan wilayah pilihan Anda kini terbawa di antara Sekai Viewer, Sekai Tools, dan Sekai Media Lab di browser yang sama. Perubahan di satu situs berlaku saat Anda membuka halaman di situs lain berikutnya.",
+  "updates.release.0.6.0.summary": "Bahasa, tema, dan wilayah Anda kini mengikuti Anda di ketiga situs, dan ponsel mendapat tombol bahasa di bilah atas.",
+  "updates.release.0.6.0.title": "Pengaturan dibagikan antarsitus",
   "updates.release.0.2.0.change.backLinks": "Pembaca Cerita dan Pelacak Event menautkan kembali ke halaman event, kartu, dan karakter yang sesuai di sini."
 }

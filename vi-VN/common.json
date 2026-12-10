@@ -348,5 +348,10 @@
   "updates.release.0.5.0.change.updates": "Nhật ký cập nhật là một dòng thời gian với mỗi phiên bản nằm cạnh ghi chú của nó, hiển thị phiên bản bạn đang dùng dưới tiêu đề và đánh dấu ghi chú của phiên bản hiện tại.",
   "updates.release.0.5.0.summary": "Thiết kế mới trên toàn trang, từ trang chủ và điều hướng đến danh mục và các trang chi tiết.",
   "updates.release.0.5.0.title": "Làm mới thiết kế toàn trang",
+  "updates.release.0.6.0.change.keepSettings": "Các cài đặt bạn đã chọn trên từng trang được giữ lại và chuyển sang ngay lần đầu bạn mở trang đó.",
+  "updates.release.0.6.0.change.languageButton": "Trên điện thoại, giờ có nút ngôn ngữ ở thanh trên cùng cạnh phần cài đặt, và mục này chỉ gọi là \"Ngôn ngữ\".",
+  "updates.release.0.6.0.change.sharedSettings": "Ngôn ngữ, giao diện và khu vực ưa thích của bạn giờ được dùng chung giữa Sekai Viewer, Sekai Tools và Sekai Media Lab trong cùng một trình duyệt. Thay đổi ở một trang sẽ áp dụng khi bạn mở trang tiếp theo ở trang khác.",
+  "updates.release.0.6.0.summary": "Ngôn ngữ, giao diện và khu vực của bạn giờ đi theo bạn trên cả ba trang, và điện thoại có nút ngôn ngữ ở thanh trên cùng.",
+  "updates.release.0.6.0.title": "Cài đặt dùng chung giữa các trang",
   "updates.release.0.2.0.change.backLinks": "Trình đọc cốt truyện và Theo dõi sự kiện liên kết ngược về các trang sự kiện, thẻ và nhân vật tương ứng tại đây."
 }

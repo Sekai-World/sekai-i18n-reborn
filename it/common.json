@@ -348,5 +348,10 @@
   "updates.release.0.5.0.change.updates": "Il registro degli aggiornamenti è una cronologia con ogni versione accanto alle sue note, mostra sotto il titolo la versione che stai usando e contrassegna le sue note come attuali.",
   "updates.release.0.5.0.summary": "Un nuovo design per tutto il sito, dalla home e dalla navigazione fino al catalogo e alle pagine di dettaglio.",
   "updates.release.0.5.0.title": "Rinnovamento del design di tutto il sito",
+  "updates.release.0.6.0.change.keepSettings": "Le impostazioni che avevi già scelto su ciascun sito vengono mantenute e riprese alla prima apertura.",
+  "updates.release.0.6.0.change.languageButton": "Sui telefoni ora c’è un pulsante della lingua nella barra in alto, accanto alle impostazioni, e l’impostazione si chiama semplicemente «Lingua».",
+  "updates.release.0.6.0.change.sharedSettings": "Lingua, tema e regione preferita ora valgono per Sekai Viewer, Sekai Tools e Sekai Media Lab nello stesso browser. Una modifica su un sito si applica alla prossima pagina che apri su un altro.",
+  "updates.release.0.6.0.summary": "Lingua, tema e regione ora ti seguono sui tre siti, e sui telefoni c’è un pulsante della lingua nella barra in alto.",
+  "updates.release.0.6.0.title": "Impostazioni condivise tra i siti",
   "updates.release.0.2.0.change.backLinks": "Il Lettore di storie e il Monitor eventi rimandano alle pagine corrispondenti di eventi, carte e personaggi di questo sito."
 }

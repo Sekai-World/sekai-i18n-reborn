@@ -348,5 +348,10 @@
   "updates.release.0.5.0.change.updates": "更新日志改为时间线，每个版本与其更新说明并排显示，标题下方显示你正在使用的版本，并将对应的更新说明标记为当前。",
   "updates.release.0.5.0.summary": "全站采用全新设计，从首页和导航到目录页和详情页。",
   "updates.release.0.5.0.title": "全站设计焕新",
+  "updates.release.0.6.0.change.keepSettings": "你在各站点已经选好的设置会保留，并在首次打开时带过去。",
+  "updates.release.0.6.0.change.languageButton": "在手机上，顶栏的设置按钮旁新增了语言按钮，设置名称也简化为“语言”。",
+  "updates.release.0.6.0.change.sharedSettings": "在同一个浏览器中，语言、主题和偏好地区现在会在 Sekai Viewer、Sekai Tools 和 Sekai Media Lab 之间共享。在一个站点更改后，下次在另一个站点打开页面时生效。",
+  "updates.release.0.6.0.summary": "语言、主题和地区设置现在在三个站点间通用，手机顶栏新增了语言按钮。",
+  "updates.release.0.6.0.title": "跨站点共享设置",
   "updates.release.0.2.0.change.backLinks": "剧情阅读器和活动追踪器可跳转回本站对应的活动、卡牌和角色页面。"
 }

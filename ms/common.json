@@ -348,5 +348,10 @@
   "updates.release.0.5.0.change.updates": "Catatan kemas kini ialah garis masa dengan setiap versi di sebelah nota kemas kininya, menunjukkan versi yang sedang anda gunakan di bawah tajuk, dan menandakan notanya sebagai semasa.",
   "updates.release.0.5.0.summary": "Reka bentuk baharu di seluruh laman, daripada laman utama dan navigasi hingga katalog dan halaman butiran.",
   "updates.release.0.5.0.title": "Penyegaran reka bentuk seluruh laman",
+  "updates.release.0.6.0.change.keepSettings": "Tetapan yang telah anda pilih di setiap laman dikekalkan dan dibawa kali pertama anda membukanya.",
+  "updates.release.0.6.0.change.languageButton": "Pada telefon, kini terdapat butang bahasa di bar atas bersebelahan tetapan, dan tetapan itu hanya dinamakan \"Bahasa\".",
+  "updates.release.0.6.0.change.sharedSettings": "Bahasa, tema dan rantau pilihan anda kini dibawa antara Sekai Viewer, Sekai Tools dan Sekai Media Lab dalam pelayar yang sama. Perubahan di satu laman digunakan apabila anda membuka halaman di laman lain seterusnya.",
+  "updates.release.0.6.0.summary": "Bahasa, tema dan rantau anda kini mengikut anda di ketiga-tiga laman, dan telefon mendapat butang bahasa di bar atas.",
+  "updates.release.0.6.0.title": "Tetapan dikongsi antara laman",
   "updates.release.0.2.0.change.backLinks": "Pembaca Cerita dan Penjejak Acara memaut kembali ke halaman acara, kad dan watak yang sepadan di sini."
 }
