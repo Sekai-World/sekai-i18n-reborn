@@ -9,6 +9,7 @@
   "costResourceType.jewel": "水晶",
   "costResourceType.paid_jewel": "付费水晶",
   "currentGachaLabel": "当前扭蛋",
+  "gacha.count": "{count, plural, other {# 个扭蛋}}",
   "gachaAssetTabs.logo": "标志",
   "gachaBackgroundUnavailable": "此扭蛋暂无可用背景图片。",
   "gachaBehaviorLimit": "限制",

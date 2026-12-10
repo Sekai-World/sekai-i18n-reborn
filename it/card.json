@@ -1,5 +1,8 @@
 {
   "bonusSumLabel": "Totale bonus",
+  "card.count": "{count, plural, one {# carta} other {# carte}}",
+  "cardArtEnlarge": "Ingrandisci l’illustrazione della carta",
+  "cardArtVersion": "Versione dell’illustrazione",
   "cardAssetTabs.normal": "Normale",
   "cardAssetTabs.trained": "Allenata",
   "cardGallery.button": "Galleria delle carte",

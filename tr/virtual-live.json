@@ -94,5 +94,6 @@
   "virtualLivePermanent": "Kalıcı",
   "virtualLiveTicketTitle": "Bilet",
   "virtualLiveTicketType.normal": "Standart",
-  "pageTitle.virtualLivePrefix": "Sanal Canlı Etkinlik"
+  "pageTitle.virtualLivePrefix": "Sanal Canlı Etkinlik",
+  "virtualLive.count": "{count, plural, one {# sanal canlı etkinlik} other {# sanal canlı etkinlik}}"
 }

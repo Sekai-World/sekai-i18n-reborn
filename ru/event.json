@@ -2,6 +2,7 @@
   "audioUnavailableLabel": "Фоновая музыка события недоступна",
   "bannerCharacterLabel": "Персонаж баннера",
   "debugEventJsonTitle": "JSON события",
+  "event.count": "{count, plural, one {# событие} few {# события} many {# событий} other {# события}}",
   "eventAssetTabs.characters": "Персонажи",
   "eventAssetTabs.title": "Название",
   "eventBgmTitle": "Фоновая музыка события",

@@ -70,6 +70,7 @@
   "musicMvAudioUnavailable": "Âm thanh của video này không khả dụng. Hãy thử phiên bản giọng hát hoặc video khác, hoặc thử lại.",
   "audioUnavailableLabel": "Không có bản nghe thử âm thanh",
   "failedToLoadMusicData": "Không thể tải dữ liệu bài hát.",
+  "music.count": "{count, plural, other {# bài hát}}",
   "pageTitle.musicPrefix": "Bài hát",
   "musicListRegionDataNotReady": "Dữ liệu về khu vực phát hành chưa sẵn sàng. Hãy thử lại sau hoặc tắt bộ lọc bài hát độc quyền khu vực.",
   "musicListRegionLimitedOnlyLabel": "Chỉ bài hát độc quyền khu vực",

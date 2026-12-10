@@ -94,5 +94,6 @@
   "virtualLivePermanent": "دائم",
   "virtualLiveTicketTitle": "التذكرة",
   "virtualLiveTicketType.normal": "عادية",
-  "pageTitle.virtualLivePrefix": "العرض الافتراضي المباشر"
+  "pageTitle.virtualLivePrefix": "العرض الافتراضي المباشر",
+  "virtualLive.count": "{count, plural, zero {لا عروض افتراضية مباشرة} one {عرض افتراضي مباشر واحد} two {عرضان افتراضيان مباشران} few {# عروض افتراضية مباشرة} many {# عرضًا افتراضيًا مباشرًا} other {# عرضًا افتراضيًا مباشرًا}}"
 }

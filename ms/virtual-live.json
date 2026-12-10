@@ -94,5 +94,6 @@
   "virtualLivePermanent": "Kekal",
   "virtualLiveTicketTitle": "Tiket",
   "virtualLiveTicketType.normal": "Biasa",
-  "pageTitle.virtualLivePrefix": "Virtual Live"
+  "pageTitle.virtualLivePrefix": "Virtual Live",
+  "virtualLive.count": "{count, plural, other {# Virtual Live}}"
 }

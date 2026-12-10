@@ -90,6 +90,7 @@
   "gachaDescriptionShowMore": "Mostra altro",
   "gachaDescriptionShowLess": "Mostra meno",
   "currentGachaLabel": "Gacha attuale",
+  "gacha.count": "{count, plural, one {# gacha} other {# gacha}}",
   "simulatorTitle": "Simulatore gacha",
   "simulatorPull1": "Estrai ×1",
   "simulatorPull10": "Estrai ×10",

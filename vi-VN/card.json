@@ -1,5 +1,8 @@
 {
   "bonusSumLabel": "Tổng điểm cộng",
+  "card.count": "{count, plural, other {# thẻ}}",
+  "cardArtEnlarge": "Phóng to hình minh họa thẻ",
+  "cardArtVersion": "Phiên bản hình minh họa thẻ",
   "cardAssetTabs.normal": "Bình thường",
   "cardAssetTabs.trained": "Đã luyện tập",
   "cardGallery.button": "Thư viện thẻ",

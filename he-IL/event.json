@@ -2,6 +2,7 @@
   "audioUnavailableLabel": "אין מוזיקת רקע זמינה לאירוע",
   "bannerCharacterLabel": "דמות הבאנר",
   "debugEventJsonTitle": "נתוני אירוע בפורמט JSON",
+  "event.count": "{count, plural, one {אירוע אחד} two {שני אירועים} other {# אירועים}}",
   "eventAssetTabs.characters": "דמויות",
   "eventAssetTabs.title": "כותרת",
   "eventBgmTitle": "מוזיקת רקע לאירוע",

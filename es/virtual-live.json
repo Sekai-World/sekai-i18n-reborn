@@ -94,5 +94,6 @@
   "virtualLivePermanent": "Permanente",
   "virtualLiveTicketTitle": "Entrada",
   "virtualLiveTicketType.normal": "Estándar",
-  "pageTitle.virtualLivePrefix": "Directo virtual"
+  "pageTitle.virtualLivePrefix": "Directo virtual",
+  "virtualLive.count": "{count, plural, one {# directo virtual} other {# directos virtuales}}"
 }

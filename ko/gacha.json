@@ -9,6 +9,7 @@
   "costResourceType.jewel": "크리스탈",
   "costResourceType.paid_jewel": "유료 크리스탈",
   "currentGachaLabel": "현재 가챠",
+  "gacha.count": "{count, plural, other {가챠 #개}}",
   "gachaAssetTabs.logo": "로고",
   "gachaBehaviorLimit": "제한",
   "gachaBehaviorSpinCount": "횟수",

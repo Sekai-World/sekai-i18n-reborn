@@ -9,6 +9,7 @@
   "costResourceType.jewel": "水晶",
   "costResourceType.paid_jewel": "付費水晶",
   "currentGachaLabel": "目前轉蛋",
+  "gacha.count": "{count, plural, other {# 個轉蛋}}",
   "gachaAssetTabs.logo": "標誌",
   "gachaBackgroundUnavailable": "此轉蛋沒有可用的背景圖片。",
   "gachaBehaviorLimit": "限制",

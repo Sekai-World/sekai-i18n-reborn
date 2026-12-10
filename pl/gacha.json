@@ -90,6 +90,7 @@
   "gachaDescriptionShowMore": "Pokaż więcej",
   "gachaDescriptionShowLess": "Pokaż mniej",
   "currentGachaLabel": "Bieżące gacha",
+  "gacha.count": "{count, plural, one {# gacha} few {# gacha} many {# gacha} other {# gacha}}",
   "simulatorTitle": "Symulator gacha",
   "simulatorPull1": "Losuj ×1",
   "simulatorPull10": "Losuj ×10",

@@ -90,6 +90,7 @@
   "gachaDescriptionShowMore": "Zobrazit více",
   "gachaDescriptionShowLess": "Zobrazit méně",
   "currentGachaLabel": "Aktuální nabídka gacha",
+  "gacha.count": "{count, plural, one {# nabídka gacha} few {# nabídky gacha} many {# nabídky gacha} other {# nabídek gacha}}",
   "simulatorTitle": "Simulátor gachy",
   "simulatorPull1": "Tah ×1",
   "simulatorPull10": "Tah ×10",

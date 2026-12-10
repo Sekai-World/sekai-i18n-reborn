@@ -2,6 +2,7 @@
   "audioUnavailableLabel": "イベントBGMはありません",
   "bannerCharacterLabel": "バナーキャラクター",
   "debugEventJsonTitle": "イベント JSON",
+  "event.count": "{count, plural, other {# 件のイベント}}",
   "eventAnyCharacterLabel": "任意のキャラクター",
   "eventAssetTabs.characters": "キャラクター",
   "eventAssetTabs.title": "タイトル",

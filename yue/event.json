@@ -2,6 +2,7 @@
   "audioUnavailableLabel": "冇活動背景音樂提供",
   "bannerCharacterLabel": "橫額角色",
   "debugEventJsonTitle": "活動 JSON",
+  "event.count": "{count, plural, other {# 個活動}}",
   "eventAssetTabs.characters": "角色",
   "eventAssetTabs.title": "稱號",
   "eventBgmTitle": "活動背景音樂",

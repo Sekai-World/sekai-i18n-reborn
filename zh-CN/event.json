@@ -2,6 +2,7 @@
   "audioUnavailableLabel": "暂无活动 BGM",
   "bannerCharacterLabel": "封面角色",
   "debugEventJsonTitle": "活动 JSON",
+  "event.count": "{count, plural, other {# 个活动}}",
   "eventAnyCharacterLabel": "任意角色",
   "eventAssetTabs.characters": "角色",
   "eventAssetTabs.title": "标题",

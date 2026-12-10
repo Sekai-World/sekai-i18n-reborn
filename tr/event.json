@@ -2,6 +2,7 @@
   "audioUnavailableLabel": "Etkinlik arka plan müziği mevcut değil",
   "bannerCharacterLabel": "Öne Çıkan Karakter",
   "debugEventJsonTitle": "Etkinlik JSON Verisi",
+  "event.count": "{count, plural, one {# etkinlik} other {# etkinlik}}",
   "eventAssetTabs.characters": "Karakterler",
   "eventAssetTabs.title": "Unvan",
   "eventBgmTitle": "Etkinlik Arka Plan Müziği",

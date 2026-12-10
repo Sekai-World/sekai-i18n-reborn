@@ -90,6 +90,7 @@
   "gachaDescriptionShowMore": "Afișează mai mult",
   "gachaDescriptionShowLess": "Afișează mai puțin",
   "currentGachaLabel": "Gacha curent",
+  "gacha.count": "{count, plural, one {# gacha} few {# gach-uri} other {# de gach-uri}}",
   "simulatorTitle": "Simulator gacha",
   "simulatorPull1": "Extragere ×1",
   "simulatorPull10": "Extragere ×10",

@@ -70,6 +70,7 @@
   "musicMvAudioUnavailable": "Аудио этого видео недоступно. Попробуйте другую вокальную или видеоверсию либо повторите попытку.",
   "audioUnavailableLabel": "Предпросмотр аудио недоступен",
   "failedToLoadMusicData": "Не удалось загрузить данные о песне.",
+  "music.count": "{count, plural, one {# песня} few {# песни} many {# песен} other {# песни}}",
   "pageTitle.musicPrefix": "Песня",
   "musicListRegionDataNotReady": "Данные о доступности по регионам ещё не готовы. Повторите попытку позже или отключите фильтр региональных эксклюзивов.",
   "musicListRegionLimitedOnlyLabel": "Только региональные эксклюзивы",

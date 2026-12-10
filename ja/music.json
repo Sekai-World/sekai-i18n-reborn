@@ -1,6 +1,7 @@
 {
   "audioUnavailableLabel": "音声プレビューは利用できません",
   "failedToLoadMusicData": "楽曲データの読み込みに失敗しました。",
+  "music.count": "{count, plural, other {# 曲}}",
   "musicDetailArrangerLabel": "編曲",
   "musicDetailCategoryLabel": "MV タイプ",
   "musicDetailChartPreviewLabel": "譜面プレビュー",

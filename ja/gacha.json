@@ -9,6 +9,7 @@
   "costResourceType.jewel": "クリスタル",
   "costResourceType.paid_jewel": "有償クリスタル",
   "currentGachaLabel": "開催中ガチャ",
+  "gacha.count": "{count, plural, other {# 件のガチャ}}",
   "gachaAssetTabs.logo": "ロゴ",
   "gachaBackgroundUnavailable": "このガチャで利用できる背景画像はありません。",
   "gachaBehaviorLimit": "制限",

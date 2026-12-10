@@ -1,5 +1,8 @@
 {
   "bonusSumLabel": "ボーナス合計",
+  "card.count": "{count, plural, other {# 枚のカード}}",
+  "cardArtEnlarge": "カードイラストを拡大",
+  "cardArtVersion": "カードイラストの種類",
   "cardAssetTabs.normal": "通常",
   "cardAssetTabs.trained": "特訓後",
   "cardEpisodeStoryReaderLink": "ストーリーを読む",

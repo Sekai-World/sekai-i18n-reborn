@@ -1,5 +1,8 @@
 {
   "bonusSumLabel": "보너스 합계",
+  "card.count": "{count, plural, other {카드 #장}}",
+  "cardArtEnlarge": "카드 일러스트 확대",
+  "cardArtVersion": "카드 일러스트 버전",
   "cardAssetTabs.normal": "일반",
   "cardAssetTabs.trained": "수련 후",
   "cardEpisodesTitle": "사이드 스토리",

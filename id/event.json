@@ -2,6 +2,7 @@
   "audioUnavailableLabel": "Tidak ada BGM event",
   "bannerCharacterLabel": "Karakter Banner",
   "debugEventJsonTitle": "JSON Event",
+  "event.count": "{count, plural, other {# event}}",
   "eventAssetTabs.characters": "Karakter",
   "eventAssetTabs.title": "Judul",
   "eventBgmTitle": "BGM Event",

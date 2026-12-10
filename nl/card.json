@@ -1,5 +1,8 @@
 {
   "bonusSumLabel": "Bonustotaal",
+  "card.count": "{count, plural, one {# kaart} other {# kaarten}}",
+  "cardArtEnlarge": "Kaartillustratie vergroten",
+  "cardArtVersion": "Versie van kaartillustratie",
   "cardAssetTabs.normal": "Normaal",
   "cardAssetTabs.trained": "Getraind",
   "cardGallery.button": "Kaartengalerij",

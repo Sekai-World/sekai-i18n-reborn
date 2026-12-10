@@ -1,6 +1,7 @@
 {
   "failedToLoadVirtualLiveData": "無法載入虛擬演唱會資料。",
   "pageTitle.virtualLivePrefix": "虛擬演唱會",
+  "virtualLive.count": "{count, plural, other {# 場虛擬演唱會}}",
   "virtualLiveAdditionalDataTitle": "其他資料",
   "virtualLiveBannerAltSuffix": "虛擬演唱會橫幅",
   "virtualLiveCharactersTitle": "角色",

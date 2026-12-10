@@ -94,5 +94,6 @@
   "virtualLivePermanent": "Бессрочный",
   "virtualLiveTicketTitle": "Билет",
   "virtualLiveTicketType.normal": "Обычный",
-  "pageTitle.virtualLivePrefix": "Виртуальный лайв"
+  "pageTitle.virtualLivePrefix": "Виртуальный лайв",
+  "virtualLive.count": "{count, plural, one {# виртуальный лайв} few {# виртуальных лайва} many {# виртуальных лайвов} other {# виртуального лайва}}"
 }

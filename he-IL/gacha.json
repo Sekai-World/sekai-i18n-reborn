@@ -90,6 +90,7 @@
   "gachaDescriptionShowMore": "הצגת עוד",
   "gachaDescriptionShowLess": "הצגת פחות",
   "currentGachaLabel": "הגאצ'ה הנוכחית",
+  "gacha.count": "{count, plural, one {באנר גאצ'ה אחד} two {שני באנרי גאצ'ה} other {# באנרי גאצ'ה}}",
   "simulatorTitle": "סימולטור גאצ'ה",
   "simulatorPull1": "משיכה ×1",
   "simulatorPull10": "משיכה ×10",

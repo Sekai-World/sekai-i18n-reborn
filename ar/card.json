@@ -1,5 +1,8 @@
 {
   "bonusSumLabel": "مجموع المكافآت",
+  "card.count": "{count, plural, zero {لا بطاقات} one {بطاقة واحدة} two {بطاقتان} few {# بطاقات} many {# بطاقة} other {# بطاقة}}",
+  "cardArtEnlarge": "تكبير رسم البطاقة",
+  "cardArtVersion": "نسخة رسم البطاقة",
   "cardAssetTabs.normal": "عادية",
   "cardAssetTabs.trained": "مدرّبة",
   "cardGallery.button": "معرض البطاقات",

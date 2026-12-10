@@ -94,5 +94,6 @@
   "virtualLivePermanent": "Trvalé",
   "virtualLiveTicketTitle": "Vstupenka",
   "virtualLiveTicketType.normal": "Bežná",
-  "pageTitle.virtualLivePrefix": "Virtuálne vystúpenie"
+  "pageTitle.virtualLivePrefix": "Virtuálne vystúpenie",
+  "virtualLive.count": "{count, plural, one {# virtuálne vystúpenie} few {# virtuálne vystúpenia} many {# virtuálneho vystúpenia} other {# virtuálnych vystúpení}}"
 }

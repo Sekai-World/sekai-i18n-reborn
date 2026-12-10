@@ -70,6 +70,7 @@
   "musicMvAudioUnavailable": "Dźwięk tego wideo jest niedostępny. Spróbuj wybrać inny wokal lub wariant wideo albo ponów próbę.",
   "audioUnavailableLabel": "Brak dostępnego podglądu dźwięku",
   "failedToLoadMusicData": "Nie udało się wczytać danych utworu.",
+  "music.count": "{count, plural, one {# utwór} few {# utwory} many {# utworów} other {# utworu}}",
   "pageTitle.musicPrefix": "Utwór",
   "musicListRegionDataNotReady": "Dostępność w regionach nie jest jeszcze gotowa. Spróbuj ponownie później albo wyłącz filtr utworów dostępnych tylko w wybranych regionach.",
   "musicListRegionLimitedOnlyLabel": "Tylko utwory dostępne wyłącznie w wybranych regionach",

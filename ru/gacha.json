@@ -90,6 +90,7 @@
   "gachaDescriptionShowMore": "Развернуть",
   "gachaDescriptionShowLess": "Свернуть",
   "currentGachaLabel": "Текущая гача",
+  "gacha.count": "{count, plural, one {# гача} few {# гачи} many {# гач} other {# гачи}}",
   "simulatorTitle": "Симулятор гачи",
   "simulatorPull1": "Крутка ×1",
   "simulatorPull10": "Крутка ×10",

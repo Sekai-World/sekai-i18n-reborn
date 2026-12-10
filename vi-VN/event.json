@@ -2,6 +2,7 @@
   "audioUnavailableLabel": "Không có nhạc nền sự kiện",
   "bannerCharacterLabel": "Nhân vật trên banner",
   "debugEventJsonTitle": "JSON sự kiện",
+  "event.count": "{count, plural, other {# sự kiện}}",
   "eventAssetTabs.characters": "Nhân vật",
   "eventAssetTabs.title": "Tiêu đề",
   "eventBgmTitle": "Nhạc nền sự kiện",

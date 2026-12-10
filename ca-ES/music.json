@@ -70,6 +70,7 @@
   "musicMvAudioUnavailable": "L'àudio d'aquest vídeo no està disponible. Prova una altra versió vocal o de vídeo, o torna-ho a provar.",
   "audioUnavailableLabel": "No hi ha cap previsualització d'àudio disponible",
   "failedToLoadMusicData": "No s'han pogut carregar les dades de la cançó.",
+  "music.count": "{count, plural, one {# cançó} other {# cançons}}",
   "pageTitle.musicPrefix": "Música",
   "musicListRegionDataNotReady": "La disponibilitat per regió encara no està a punt. Torna-ho a provar més tard o desactiva el filtre d'exclusives de regió.",
   "musicListRegionLimitedOnlyLabel": "Només cançons exclusives de regió",

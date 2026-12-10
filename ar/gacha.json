@@ -90,6 +90,7 @@
   "gachaDescriptionShowMore": "عرض المزيد",
   "gachaDescriptionShowLess": "عرض أقل",
   "currentGachaLabel": "السحب الحالي",
+  "gacha.count": "{count, plural, zero {لا سحوبات} one {سحب واحد} two {سحبان} few {# سحوبات} many {# سحبًا} other {# سحبًا}}",
   "simulatorTitle": "محاكي السحب",
   "simulatorPull1": "سحب ×1",
   "simulatorPull10": "سحب ×10",

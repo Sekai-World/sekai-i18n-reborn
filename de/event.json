@@ -2,6 +2,7 @@
   "audioUnavailableLabel": "Keine Event-Hintergrundmusik verfügbar",
   "bannerCharacterLabel": "Banner-Charakter",
   "debugEventJsonTitle": "Event-JSON",
+  "event.count": "{count, plural, one {# Event} other {# Events}}",
   "eventAssetTabs.characters": "Charaktere",
   "eventAssetTabs.title": "Titel",
   "eventBgmTitle": "Event-Hintergrundmusik",

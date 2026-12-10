@@ -1,5 +1,8 @@
 {
   "bonusSumLabel": "加成合計",
+  "card.count": "{count, plural, other {# 張卡片}}",
+  "cardArtEnlarge": "放大卡片插圖",
+  "cardArtVersion": "卡片插圖版本",
   "cardAssetTabs.normal": "通常",
   "cardAssetTabs.trained": "特訓後",
   "cardGallery.asset.cutout": "成員去背圖",
