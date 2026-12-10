@@ -353,5 +353,8 @@
   "updates.release.0.6.0.change.sharedSettings": "在同一个浏览器中，语言、主题和偏好地区现在会在 Sekai Viewer、Sekai Tools 和 Sekai Media Lab 之间共享。在一个站点更改后，下次在另一个站点打开页面时生效。",
   "updates.release.0.6.0.summary": "语言、主题和地区设置现在在三个站点间通用，手机顶栏新增了语言按钮。",
   "updates.release.0.6.0.title": "跨站点共享设置",
+  "updates.release.0.6.1.change.analytics": "Sekai Viewer、Sekai Tools 和 Sekai Media Lab 现在使用 Cloudflare Web Analytics 统计页面浏览量。它不会设置 Cookie，也不会识别你的身份。",
+  "updates.release.0.6.1.summary": "站点现在会在不使用 Cookie 的情况下统计页面浏览量，以便了解哪些页面最常用。",
+  "updates.release.0.6.1.title": "注重隐私的访问统计",
   "updates.release.0.2.0.change.backLinks": "剧情阅读器和活动追踪器可跳转回本站对应的活动、卡牌和角色页面。"
 }

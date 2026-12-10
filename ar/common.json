@@ -353,5 +353,8 @@
   "updates.release.0.6.0.change.sharedSettings": "أصبحت لغتك وسمتك ومنطقتك المفضلة تنتقل بين Sekai Viewer و Sekai Tools و Sekai Media Lab في المتصفح نفسه. أي تغيير في موقع يُطبَّق عند فتح صفحة في موقع آخر.",
   "updates.release.0.6.0.summary": "لغتك وسمتك ومنطقتك تنتقل معك الآن بين المواقع الثلاثة، وأصبح للهواتف زر للغة في الشريط العلوي.",
   "updates.release.0.6.0.title": "إعدادات مشتركة بين المواقع",
+  "updates.release.0.6.1.change.analytics": "أصبحت Sekai Viewer و Sekai Tools و Sekai Media Lab تحصي مشاهدات الصفحات باستخدام Cloudflare Web Analytics. لا يضع أي ملفات تعريف ارتباط ولا يحدد هويتك.",
+  "updates.release.0.6.1.summary": "أصبحت المواقع تحصي مشاهدات الصفحات بدون ملفات تعريف الارتباط، لنعرف أي الصفحات هي الأكثر استخدامًا.",
+  "updates.release.0.6.1.title": "إحصاءات زيارات تحترم الخصوصية",
   "updates.release.0.2.0.change.backLinks": "قارئ القصص ومتتبع الفعاليات يرتبطان بصفحات الفعاليات والبطاقات والشخصيات المطابقة هنا."
 }

@@ -353,5 +353,8 @@
   "updates.release.0.6.0.change.sharedSettings": "L'idioma, el tema i la regió preferida ara es comparteixen entre Sekai Viewer, Sekai Tools i Sekai Media Lab al mateix navegador. Un canvi en un lloc s'aplica la propera vegada que obris una pàgina d'un altre.",
   "updates.release.0.6.0.summary": "L'idioma, el tema i la regió ara et segueixen als tres llocs, i els mòbils tenen un botó d'idioma a la barra superior.",
   "updates.release.0.6.0.title": "Configuració compartida entre llocs",
+  "updates.release.0.6.1.change.analytics": "Sekai Viewer, Sekai Tools i Sekai Media Lab ara compten les pàgines vistes amb Cloudflare Web Analytics. No desa galetes ni t'identifica.",
+  "updates.release.0.6.1.summary": "Els llocs ara compten les pàgines vistes sense galetes, per saber quines pàgines es fan servir més.",
+  "updates.release.0.6.1.title": "Estadístiques de visites respectuoses amb la privadesa",
   "updates.release.0.2.0.change.backLinks": "El Lector d'històries i el Seguiment d'esdeveniments enllacen de tornada a les pàgines corresponents d'esdeveniments, cartes i personatges d'aquest lloc."
 }

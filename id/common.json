@@ -353,5 +353,8 @@
   "updates.release.0.6.0.change.sharedSettings": "Bahasa, tema, dan wilayah pilihan Anda kini terbawa di antara Sekai Viewer, Sekai Tools, dan Sekai Media Lab di browser yang sama. Perubahan di satu situs berlaku saat Anda membuka halaman di situs lain berikutnya.",
   "updates.release.0.6.0.summary": "Bahasa, tema, dan wilayah Anda kini mengikuti Anda di ketiga situs, dan ponsel mendapat tombol bahasa di bilah atas.",
   "updates.release.0.6.0.title": "Pengaturan dibagikan antarsitus",
+  "updates.release.0.6.1.change.analytics": "Sekai Viewer, Sekai Tools, dan Sekai Media Lab kini menghitung tampilan halaman dengan Cloudflare Web Analytics. Layanan ini tidak memasang cookie dan tidak mengidentifikasi Anda.",
+  "updates.release.0.6.1.summary": "Situs kini menghitung tampilan halaman tanpa cookie, agar kami tahu halaman mana yang paling sering digunakan.",
+  "updates.release.0.6.1.title": "Statistik kunjungan yang menjaga privasi",
   "updates.release.0.2.0.change.backLinks": "Pembaca Cerita dan Pelacak Event menautkan kembali ke halaman event, kartu, dan karakter yang sesuai di sini."
 }

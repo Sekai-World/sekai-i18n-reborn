@@ -353,5 +353,8 @@
   "updates.release.0.6.0.change.sharedSettings": "Váš jazyk, motiv a preferovaný region se nyní ve stejném prohlížeči přenášejí mezi weby Sekai Viewer, Sekai Tools a Sekai Media Lab. Změna na jednom webu se projeví při příštím otevření stránky na jiném.",
   "updates.release.0.6.0.summary": "Jazyk, motiv a region vás nyní provázejí na všech třech webech a telefony mají v horní liště tlačítko jazyka.",
   "updates.release.0.6.0.title": "Nastavení sdílené mezi weby",
+  "updates.release.0.6.1.change.analytics": "Weby Sekai Viewer, Sekai Tools a Sekai Media Lab nyní počítají zobrazení stránek pomocí Cloudflare Web Analytics. Neukládá žádné soubory cookie a neidentifikuje vás.",
+  "updates.release.0.6.1.summary": "Weby nyní počítají zobrazení stránek bez souborů cookie, abychom viděli, které stránky se používají nejvíce.",
+  "updates.release.0.6.1.title": "Statistiky návštěvnosti šetrné k soukromí",
   "updates.release.0.2.0.change.backLinks": "Čtečka příběhů a Sledování událostí odkazují zpět na odpovídající stránky událostí, karet a postav na tomto webu."
 }

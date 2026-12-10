@@ -353,5 +353,8 @@
   "updates.release.0.6.0.change.sharedSettings": "Diliniz, temanız ve tercih ettiğiniz bölge artık aynı tarayıcıda Sekai Viewer, Sekai Tools ve Sekai Media Lab arasında ortak. Bir sitede yaptığınız değişiklik, başka bir sitede bir sayfayı bir sonraki açışınızda uygulanır.",
   "updates.release.0.6.0.summary": "Diliniz, temanız ve bölgeniz artık üç sitede de sizinle, telefonlarda ise üst çubukta bir dil düğmesi var.",
   "updates.release.0.6.0.title": "Siteler arasında ortak ayarlar",
+  "updates.release.0.6.1.change.analytics": "Sekai Viewer, Sekai Tools ve Sekai Media Lab artık sayfa görüntülemelerini Cloudflare Web Analytics ile sayıyor. Çerez yerleştirmez ve kimliğinizi belirlemez.",
+  "updates.release.0.6.1.summary": "Siteler artık sayfa görüntülemelerini çerez kullanmadan sayıyor; böylece en çok hangi sayfaların kullanıldığını görebiliyoruz.",
+  "updates.release.0.6.1.title": "Gizliliğe saygılı ziyaret istatistikleri",
   "updates.release.0.2.0.change.backLinks": "Hikâye Okuyucu ve Etkinlik Takipçisi, buradaki ilgili etkinlik, kart ve karakter sayfalarına geri bağlantı veriyor."
 }

@@ -353,5 +353,8 @@
   "updates.release.0.6.0.change.sharedSettings": "Sprache, Design und bevorzugte Region gelten jetzt im selben Browser für Sekai Viewer, Sekai Tools und Sekai Media Lab. Eine Änderung auf einer Seite wirkt, sobald du auf einer anderen eine Seite öffnest.",
   "updates.release.0.6.0.summary": "Sprache, Design und Region gelten jetzt auf allen drei Seiten, und auf dem Handy gibt es eine Sprachtaste in der oberen Leiste.",
   "updates.release.0.6.0.title": "Einstellungen für alle Seiten",
+  "updates.release.0.6.1.change.analytics": "Sekai Viewer, Sekai Tools und Sekai Media Lab zählen Seitenaufrufe jetzt mit Cloudflare Web Analytics. Es werden keine Cookies gesetzt und du wirst nicht identifiziert.",
+  "updates.release.0.6.1.summary": "Die Seiten zählen Seitenaufrufe jetzt ohne Cookies, damit wir sehen, welche Seiten am meisten genutzt werden.",
+  "updates.release.0.6.1.title": "Datenschutzfreundliche Besuchsstatistik",
   "updates.release.0.2.0.change.backLinks": "Story-Reader und Event-Tracker verlinken zurück auf die passenden Event-, Karten- und Charakterseiten hier."
 }
