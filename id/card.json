@@ -1,5 +1,8 @@
 {
   "bonusSumLabel": "Total Bonus",
+  "card.count": "{count, plural, other {# kartu}}",
+  "cardArtEnlarge": "Perbesar ilustrasi kartu",
+  "cardArtVersion": "Versi ilustrasi kartu",
   "cardAssetTabs.normal": "Normal",
   "cardAssetTabs.trained": "Setelah Training",
   "cardGallery.button": "Galeri Kartu",

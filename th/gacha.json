@@ -90,6 +90,7 @@
   "gachaDescriptionShowMore": "แสดงเพิ่มเติม",
   "gachaDescriptionShowLess": "แสดงน้อยลง",
   "currentGachaLabel": "กาชาปัจจุบัน",
+  "gacha.count": "{count, plural, other {# กาชา}}",
   "simulatorTitle": "เครื่องจำลองกาชา",
   "simulatorPull1": "สุ่ม ×1",
   "simulatorPull10": "สุ่ม ×10",

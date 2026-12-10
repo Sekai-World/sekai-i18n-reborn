@@ -1,5 +1,8 @@
 {
   "bonusSumLabel": "Total bonusuri",
+  "card.count": "{count, plural, one {# card} few {# carduri} other {# de carduri}}",
+  "cardArtEnlarge": "Măriți ilustrația cardului",
+  "cardArtVersion": "Versiunea ilustrației cardului",
   "cardAssetTabs.normal": "Normală",
   "cardAssetTabs.trained": "Antrenată",
   "cardGallery.button": "Galeria cardului",

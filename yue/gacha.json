@@ -90,6 +90,7 @@
   "gachaDescriptionShowMore": "顯示更多",
   "gachaDescriptionShowLess": "顯示較少",
   "currentGachaLabel": "現正開放嘅抽卡",
+  "gacha.count": "{count, plural, other {# 個抽卡}}",
   "simulatorTitle": "抽卡模擬器",
   "simulatorPull1": "抽 ×1",
   "simulatorPull10": "抽 ×10",

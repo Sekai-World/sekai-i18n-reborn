@@ -1,6 +1,7 @@
 {
   "audioUnavailableLabel": "오디오 미리듣기를 사용할 수 없습니다",
   "failedToLoadMusicData": "곡 데이터를 불러오지 못했습니다.",
+  "music.count": "{count, plural, other {#곡}}",
   "musicDetailArrangerLabel": "편곡",
   "musicDetailCategoryLabel": "MV 유형",
   "musicDetailChartPreviewLabel": "채보 미리보기",

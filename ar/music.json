@@ -70,6 +70,7 @@
   "musicMvAudioUnavailable": "صوت هذا الفيديو غير متاح. جرّب نسخة صوتية أو فيديو أخرى، أو أعد المحاولة.",
   "audioUnavailableLabel": "لا تتوفر معاينة صوتية",
   "failedToLoadMusicData": "تعذّر تحميل بيانات الأغنية.",
+  "music.count": "{count, plural, zero {لا أغانٍ} one {أغنية واحدة} two {أغنيتان} few {# أغانٍ} many {# أغنية} other {# أغنية}}",
   "pageTitle.musicPrefix": "الموسيقى",
   "musicListRegionDataNotReady": "بيانات توفر المناطق غير جاهزة بعد. حاول مرة أخرى لاحقًا، أو أوقف فلتر الأغاني الحصرية للمنطقة.",
   "musicListRegionLimitedOnlyLabel": "الأغاني الحصرية للمنطقة فقط",

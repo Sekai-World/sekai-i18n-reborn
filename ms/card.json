@@ -1,5 +1,8 @@
 {
   "bonusSumLabel": "Jumlah Bonus",
+  "card.count": "{count, plural, other {# kad}}",
+  "cardArtEnlarge": "Besarkan ilustrasi kad",
+  "cardArtVersion": "Versi ilustrasi kad",
   "cardAssetTabs.normal": "Biasa",
   "cardAssetTabs.trained": "Telah Dilatih",
   "cardGallery.button": "Galeri Kad",

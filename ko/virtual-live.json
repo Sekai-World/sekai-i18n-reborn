@@ -1,6 +1,7 @@
 {
   "failedToLoadVirtualLiveData": "버추얼 라이브 데이터를 불러오지 못했습니다.",
   "pageTitle.virtualLivePrefix": "버추얼 라이브",
+  "virtualLive.count": "{count, plural, other {버추얼 라이브 #개}}",
   "virtualLiveAdditionalDataTitle": "추가 데이터",
   "virtualLiveBannerAltSuffix": "버추얼 라이브 배너",
   "virtualLiveCharactersTitle": "캐릭터",

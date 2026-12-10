@@ -90,6 +90,7 @@
   "gachaDescriptionShowMore": "Xem thêm",
   "gachaDescriptionShowLess": "Thu gọn",
   "currentGachaLabel": "Gacha hiện tại",
+  "gacha.count": "{count, plural, other {# gacha}}",
   "simulatorTitle": "Mô phỏng Gacha",
   "simulatorPull1": "Rút ×1",
   "simulatorPull10": "Rút ×10",

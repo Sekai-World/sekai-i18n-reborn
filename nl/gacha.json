@@ -90,6 +90,7 @@
   "gachaDescriptionShowMore": "Meer tonen",
   "gachaDescriptionShowLess": "Minder tonen",
   "currentGachaLabel": "Huidige gacha",
+  "gacha.count": "{count, plural, one {# gacha} other {# gacha's}}",
   "simulatorTitle": "Gacha-simulator",
   "simulatorPull1": "1× trekken",
   "simulatorPull10": "10× trekken",

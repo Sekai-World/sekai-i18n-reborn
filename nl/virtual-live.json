@@ -94,5 +94,6 @@
   "virtualLivePermanent": "Permanent",
   "virtualLiveTicketTitle": "Ticket",
   "virtualLiveTicketType.normal": "Standaard",
-  "pageTitle.virtualLivePrefix": "Virtuele liveshow"
+  "pageTitle.virtualLivePrefix": "Virtuele liveshow",
+  "virtualLive.count": "{count, plural, one {# virtuele liveshow} other {# virtuele liveshows}}"
 }

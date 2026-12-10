@@ -1,6 +1,7 @@
 {
   "failedToLoadVirtualLiveData": "バーチャルライブデータの読み込みに失敗しました。",
   "pageTitle.virtualLivePrefix": "バーチャルライブ",
+  "virtualLive.count": "{count, plural, other {# 件のバーチャルライブ}}",
   "virtualLiveAdditionalDataTitle": "追加データ",
   "virtualLiveBannerAltSuffix": "バーチャルライブバナー",
   "virtualLiveCharactersTitle": "キャラクター",

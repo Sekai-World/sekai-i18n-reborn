@@ -70,6 +70,7 @@
   "musicMvAudioUnavailable": "השמע של הסרטון הזה אינו זמין. נסו גרסת שירה או סרטון אחרים, או נסו שוב.",
   "audioUnavailableLabel": "אין תצוגה מקדימה של שמע זמינה",
   "failedToLoadMusicData": "טעינת נתוני השיר נכשלה.",
+  "music.count": "{count, plural, one {שיר אחד} two {שני שירים} other {# שירים}}",
   "pageTitle.musicPrefix": "מוזיקה",
   "musicListRegionDataNotReady": "נתוני הזמינות לפי אזור עדיין לא מוכנים. נסו שוב מאוחר יותר, או כבו את סינון השירים הבלעדיים לאזור.",
   "musicListRegionLimitedOnlyLabel": "רק שירים בלעדיים לאזור",

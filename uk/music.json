@@ -70,6 +70,7 @@
   "musicMvAudioUnavailable": "Аудіо цього відео недоступне. Спробуйте іншу вокальну або відеоверсію чи повторіть спробу.",
   "audioUnavailableLabel": "Попередній перегляд аудіо недоступний",
   "failedToLoadMusicData": "Не вдалося завантажити дані пісні.",
+  "music.count": "{count, plural, one {# пісня} few {# пісні} many {# пісень} other {# пісні}}",
   "pageTitle.musicPrefix": "Пісня",
   "musicListRegionDataNotReady": "Дані про доступність за регіонами ще не готові. Спробуйте пізніше або вимкніть фільтр регіональних ексклюзивів.",
   "musicListRegionLimitedOnlyLabel": "Лише регіональні ексклюзиви",

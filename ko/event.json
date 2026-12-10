@@ -2,6 +2,7 @@
   "audioUnavailableLabel": "이벤트 BGM 없음",
   "bannerCharacterLabel": "배너 캐릭터",
   "debugEventJsonTitle": "이벤트 JSON",
+  "event.count": "{count, plural, other {이벤트 #개}}",
   "eventAnyCharacterLabel": "임의 캐릭터",
   "eventAssetTabs.characters": "캐릭터",
   "eventAssetTabs.title": "제목",

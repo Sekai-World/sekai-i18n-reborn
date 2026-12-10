@@ -94,5 +94,6 @@
   "virtualLivePermanent": "Permanente",
   "virtualLiveTicketTitle": "Boleto",
   "virtualLiveTicketType.normal": "Estándar",
-  "pageTitle.virtualLivePrefix": "Concierto virtual"
+  "pageTitle.virtualLivePrefix": "Concierto virtual",
+  "virtualLive.count": "{count, plural, one {# concierto virtual} other {# conciertos virtuales}}"
 }

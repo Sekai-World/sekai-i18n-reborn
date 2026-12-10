@@ -2,6 +2,7 @@
   "audioUnavailableLabel": "Фонова музика події недоступна",
   "bannerCharacterLabel": "Персонаж банера",
   "debugEventJsonTitle": "JSON події",
+  "event.count": "{count, plural, one {# подія} few {# події} many {# подій} other {# події}}",
   "eventAssetTabs.characters": "Персонажі",
   "eventAssetTabs.title": "Назва",
   "eventBgmTitle": "Фонова музика події",

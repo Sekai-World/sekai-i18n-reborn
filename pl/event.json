@@ -2,6 +2,7 @@
   "audioUnavailableLabel": "Brak podkładu muzycznego wydarzenia (BGM)",
   "bannerCharacterLabel": "Postać z baneru",
   "debugEventJsonTitle": "JSON wydarzenia",
+  "event.count": "{count, plural, one {# wydarzenie} few {# wydarzenia} many {# wydarzeń} other {# wydarzenia}}",
   "eventAssetTabs.characters": "Postacie",
   "eventAssetTabs.title": "Tytuł",
   "eventBgmTitle": "Podkład muzyczny wydarzenia (BGM)",

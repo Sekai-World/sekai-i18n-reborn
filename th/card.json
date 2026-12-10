@@ -1,5 +1,8 @@
 {
   "bonusSumLabel": "โบนัสรวม",
+  "card.count": "{count, plural, other {# การ์ด}}",
+  "cardArtEnlarge": "ขยายภาพการ์ด",
+  "cardArtVersion": "เวอร์ชันภาพการ์ด",
   "cardAssetTabs.normal": "ปกติ",
   "cardAssetTabs.trained": "ผ่านการฝึก",
   "cardGallery.button": "แกลเลอรีการ์ด",

@@ -94,5 +94,6 @@
   "virtualLivePermanent": "Permanent",
   "virtualLiveTicketTitle": "Bilet",
   "virtualLiveTicketType.normal": "Standard",
-  "pageTitle.virtualLivePrefix": "Spectacol virtual în direct"
+  "pageTitle.virtualLivePrefix": "Spectacol virtual în direct",
+  "virtualLive.count": "{count, plural, one {# spectacol virtual în direct} few {# spectacole virtuale în direct} other {# de spectacole virtuale în direct}}"
 }

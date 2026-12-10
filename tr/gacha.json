@@ -90,6 +90,7 @@
   "gachaDescriptionShowMore": "Daha Fazla Göster",
   "gachaDescriptionShowLess": "Daha Az Göster",
   "currentGachaLabel": "Güncel Gacha",
+  "gacha.count": "{count, plural, one {# gacha} other {# gacha}}",
   "simulatorTitle": "Gacha Simülatörü",
   "simulatorPull1": "1 Kez Çek",
   "simulatorPull10": "10 Kez Çek",

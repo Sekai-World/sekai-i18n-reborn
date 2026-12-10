@@ -70,6 +70,7 @@
   "musicMvAudioUnavailable": "Audio untuk video ini tidak tersedia. Cuba versi vokal atau video yang lain, atau cuba semula.",
   "audioUnavailableLabel": "Tiada pratonton audio tersedia",
   "failedToLoadMusicData": "Data muzik gagal dimuatkan.",
+  "music.count": "{count, plural, other {# lagu}}",
   "pageTitle.musicPrefix": "Muzik",
   "musicListRegionDataNotReady": "Ketersediaan wilayah belum sedia. Cuba lagi nanti, atau matikan penapis lagu eksklusif wilayah.",
   "musicListRegionLimitedOnlyLabel": "Lagu eksklusif wilayah sahaja",

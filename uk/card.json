@@ -1,5 +1,8 @@
 {
   "bonusSumLabel": "Сумарний бонус",
+  "card.count": "{count, plural, one {# картка} few {# картки} many {# карток} other {# картки}}",
+  "cardArtEnlarge": "Збільшити ілюстрацію картки",
+  "cardArtVersion": "Версія ілюстрації картки",
   "cardAssetTabs.normal": "Звичайна",
   "cardAssetTabs.trained": "Після тренування",
   "cardGallery.button": "Галерея картки",

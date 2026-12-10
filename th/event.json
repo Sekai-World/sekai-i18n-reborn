@@ -2,6 +2,7 @@
   "audioUnavailableLabel": "ไม่มี BGM ของอีเวนต์",
   "bannerCharacterLabel": "ตัวละครบนแบนเนอร์",
   "debugEventJsonTitle": "JSON อีเวนต์",
+  "event.count": "{count, plural, other {# อีเวนต์}}",
   "eventAssetTabs.characters": "ตัวละคร",
   "eventAssetTabs.title": "ชื่ออีเวนต์",
   "eventBgmTitle": "BGM อีเวนต์",

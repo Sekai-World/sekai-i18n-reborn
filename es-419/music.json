@@ -70,6 +70,7 @@
   "musicMvAudioUnavailable": "El audio de este video no está disponible. Prueba otra versión vocal o de video, o vuelve a intentarlo.",
   "audioUnavailableLabel": "No hay vista previa de audio disponible",
   "failedToLoadMusicData": "No se pudieron cargar los datos de la canción.",
+  "music.count": "{count, plural, one {# canción} other {# canciones}}",
   "pageTitle.musicPrefix": "Música",
   "musicListRegionDataNotReady": "La disponibilidad por región aún no está lista. Intenta más tarde o desactiva el filtro de exclusivas de región.",
   "musicListRegionLimitedOnlyLabel": "Solo canciones exclusivas de región",

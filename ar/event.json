@@ -2,6 +2,7 @@
   "audioUnavailableLabel": "لا تتوفر موسيقى خلفية للفعالية",
   "bannerCharacterLabel": "شخصية الشعار",
   "debugEventJsonTitle": "بيانات الفعالية بتنسيق JSON",
+  "event.count": "{count, plural, zero {لا فعاليات} one {فعالية واحدة} two {فعاليتان} few {# فعاليات} many {# فعالية} other {# فعالية}}",
   "eventAssetTabs.characters": "الشخصيات",
   "eventAssetTabs.title": "العنوان",
   "eventBgmTitle": "موسيقى خلفية الفعالية",

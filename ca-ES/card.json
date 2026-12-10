@@ -1,5 +1,8 @@
 {
   "bonusSumLabel": "Total de bonificacions",
+  "card.count": "{count, plural, one {# carta} other {# cartes}}",
+  "cardArtEnlarge": "Amplia la il·lustració de la carta",
+  "cardArtVersion": "Versió de la il·lustració de la carta",
   "cardAssetTabs.normal": "Normal",
   "cardAssetTabs.trained": "Entrenada",
   "cardGallery.button": "Galeria de cartes",

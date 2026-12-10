@@ -2,6 +2,7 @@
   "audioUnavailableLabel": "Muzica de fundal a evenimentului nu este disponibilă",
   "bannerCharacterLabel": "Personajul de pe banner",
   "debugEventJsonTitle": "JSON-ul evenimentului",
+  "event.count": "{count, plural, one {# eveniment} few {# evenimente} other {# de evenimente}}",
   "eventAssetTabs.characters": "Personaje",
   "eventAssetTabs.title": "Titlu",
   "eventBgmTitle": "Muzica de fundal a evenimentului",

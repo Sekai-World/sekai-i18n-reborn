@@ -94,5 +94,6 @@
   "virtualLivePermanent": "常駐",
   "virtualLiveTicketTitle": "門票",
   "virtualLiveTicketType.normal": "一般",
-  "pageTitle.virtualLivePrefix": "虛擬演出"
+  "pageTitle.virtualLivePrefix": "虛擬演出",
+  "virtualLive.count": "{count, plural, other {# 場虛擬演出}}"
 }

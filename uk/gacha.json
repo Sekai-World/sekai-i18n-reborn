@@ -90,6 +90,7 @@
   "gachaDescriptionShowMore": "Показати більше",
   "gachaDescriptionShowLess": "Показати менше",
   "currentGachaLabel": "Поточна ґача",
+  "gacha.count": "{count, plural, one {# ґача} few {# ґачі} many {# ґач} other {# ґачі}}",
   "simulatorTitle": "Симулятор ґачі",
   "simulatorPull1": "Розіграш ×1",
   "simulatorPull10": "Розіграш ×10",

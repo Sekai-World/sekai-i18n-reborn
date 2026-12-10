@@ -94,5 +94,6 @@
   "virtualLivePermanent": "קבועה",
   "virtualLiveTicketTitle": "כרטיס",
   "virtualLiveTicketType.normal": "רגיל",
-  "pageTitle.virtualLivePrefix": "הופעה וירטואלית"
+  "pageTitle.virtualLivePrefix": "הופעה וירטואלית",
+  "virtualLive.count": "{count, plural, one {הופעה וירטואלית אחת} two {שתי הופעות וירטואליות} other {# הופעות וירטואליות}}"
 }

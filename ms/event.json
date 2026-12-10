@@ -2,6 +2,7 @@
   "audioUnavailableLabel": "Tiada BGM acara tersedia",
   "bannerCharacterLabel": "Watak Banner",
   "debugEventJsonTitle": "JSON Acara",
+  "event.count": "{count, plural, other {# acara}}",
   "eventAssetTabs.characters": "Watak",
   "eventAssetTabs.title": "Tajuk",
   "eventBgmTitle": "BGM Acara",

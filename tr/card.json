@@ -1,5 +1,8 @@
 {
   "bonusSumLabel": "Bonus Toplamı",
+  "card.count": "{count, plural, one {# kart} other {# kart}}",
+  "cardArtEnlarge": "Kart çizimini büyüt",
+  "cardArtVersion": "Kart çizimi sürümü",
   "cardAssetTabs.normal": "Normal",
   "cardAssetTabs.trained": "Eğitilmiş",
   "cardGallery.button": "Kart Galerisi",

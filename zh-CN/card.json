@@ -1,5 +1,8 @@
 {
   "bonusSumLabel": "加成合计",
+  "card.count": "{count, plural, other {# 张卡牌}}",
+  "cardArtEnlarge": "放大卡牌插图",
+  "cardArtVersion": "卡牌插图版本",
   "cardAssetTabs.normal": "通常",
   "cardAssetTabs.trained": "特训后",
   "cardEpisodeStoryReaderLink": "阅读剧情",

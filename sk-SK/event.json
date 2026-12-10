@@ -2,6 +2,7 @@
   "audioUnavailableLabel": "Hudba udalosti na pozadí nie je dostupná",
   "bannerCharacterLabel": "Postava z banneru",
   "debugEventJsonTitle": "JSON udalosti",
+  "event.count": "{count, plural, one {# udalosť} few {# udalosti} many {# udalosti} other {# udalostí}}",
   "eventAssetTabs.characters": "Postavy",
   "eventAssetTabs.title": "Názov",
   "eventBgmTitle": "Hudba udalosti na pozadí",

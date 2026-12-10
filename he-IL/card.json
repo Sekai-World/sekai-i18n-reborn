@@ -1,5 +1,8 @@
 {
   "bonusSumLabel": "סך הבונוסים",
+  "card.count": "{count, plural, one {קלף אחד} two {שני קלפים} other {# קלפים}}",
+  "cardArtEnlarge": "הגדלת איור הקלף",
+  "cardArtVersion": "גרסת איור הקלף",
   "cardAssetTabs.normal": "רגיל",
   "cardAssetTabs.trained": "מאומן",
   "cardGallery.button": "גלריית קלפים",

@@ -1,6 +1,7 @@
 {
   "audioUnavailableLabel": "沒有可用的音訊試聽",
   "failedToLoadMusicData": "無法載入歌曲資料。",
+  "music.count": "{count, plural, other {# 首歌曲}}",
   "musicDetailArrangerLabel": "編曲",
   "musicDetailCategoryLabel": "MV 類型",
   "musicDetailChartPreviewLabel": "譜面預覽",

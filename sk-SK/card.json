@@ -1,5 +1,8 @@
 {
   "bonusSumLabel": "Súčet bonusov",
+  "card.count": "{count, plural, one {# karta} few {# karty} many {# karty} other {# kariet}}",
+  "cardArtEnlarge": "Zväčšiť ilustráciu karty",
+  "cardArtVersion": "Verzia ilustrácie karty",
   "cardAssetTabs.normal": "Bežná",
   "cardAssetTabs.trained": "Po tréningu",
   "cardGallery.button": "Galéria karty",
