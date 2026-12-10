@@ -9,6 +9,7 @@
   "costResourceType.jewel": "Crystal",
   "costResourceType.paid_jewel": "Paid Crystal",
   "currentGachaLabel": "Current Gacha",
+  "gacha.count": "{count, plural, one {# gacha} other {# gachas}}",
   "gachaAssetTabs.logo": "Logo",
   "gachaBackgroundUnavailable": "No background image is available for this gacha.",
   "gachaBehaviorLimit": "Limit",

@@ -2,6 +2,7 @@
   "audioUnavailableLabel": "No event BGM available",
   "bannerCharacterLabel": "Banner Character",
   "debugEventJsonTitle": "Event JSON",
+  "event.count": "{count, plural, one {# event} other {# events}}",
   "eventAnyCharacterLabel": "Any Character",
   "eventAssetTabs.characters": "Characters",
   "eventAssetTabs.title": "Title",

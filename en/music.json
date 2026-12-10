@@ -1,6 +1,7 @@
 {
   "audioUnavailableLabel": "No audio preview available",
   "failedToLoadMusicData": "Failed to load music data.",
+  "music.count": "{count, plural, one {# song} other {# songs}}",
   "musicDetailArrangerLabel": "Arranger",
   "musicDetailCategoryLabel": "MV Type",
   "musicDetailChartPreviewLabel": "Chart preview",
