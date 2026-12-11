@@ -78,23 +78,23 @@ class ValidateLocalesTests(unittest.TestCase):
     def test_placeholder_name_and_occurrence_mismatch_is_rejected(self) -> None:
         translated = dict(ENGLISH)
         translated["url"] = "See https://example.test/users/{person}?q={query}"
-        self._write_dictionary(self.root / "fr" / "home.json", translated)
+        self._write_dictionary(self.root / "ja" / "home.json", translated)
 
         errors, _ = validate_locales(self.root, self.source_dir)
 
-        self.assertTrue(any("fr/home.json:url: placeholder mismatch" in error for error in errors))
+        self.assertTrue(any("ja/home.json:url: placeholder mismatch" in error for error in errors))
 
     def test_placeholder_occurrence_count_mismatch_is_rejected(self) -> None:
         translated = dict(ENGLISH)
         translated["url"] = "See https://example.test/users/{userId}/{userId}?q={query}"
-        self._write_dictionary(self.root / "fr" / "home.json", translated)
+        self._write_dictionary(self.root / "ja" / "home.json", translated)
 
         errors, _ = validate_locales(self.root, self.source_dir)
 
-        self.assertTrue(any("fr/home.json:url: placeholder mismatch" in error for error in errors))
+        self.assertTrue(any("ja/home.json:url: placeholder mismatch" in error for error in errors))
 
     def test_duplicate_json_key_is_rejected(self) -> None:
-        (self.root / "fr" / "home.json").write_text(
+        (self.root / "ja" / "home.json").write_text(
             '{"plain":"Ready","plain":"Again"}', encoding="utf-8"
         )
 
@@ -103,37 +103,37 @@ class ValidateLocalesTests(unittest.TestCase):
         self.assertTrue(any("duplicate JSON key 'plain'" in error for error in errors))
 
     def test_non_flat_or_empty_translation_is_rejected(self) -> None:
-        self._write_dictionary(self.root / "de" / "home.json", {"plain": "  "})
+        self._write_dictionary(self.root / "ko" / "home.json", {"plain": "  "})
 
         errors, _ = validate_locales(self.root, self.source_dir)
 
         self.assertTrue(any("must be a non-empty string" in error for error in errors))
 
-        self._write_dictionary(self.root / "de" / "home.json", {"plain": {"nested": "no"}})
+        self._write_dictionary(self.root / "ko" / "home.json", {"plain": {"nested": "no"}})
         errors, _ = validate_locales(self.root, self.source_dir)
         self.assertTrue(any("must be a string (flat dictionary)" in error for error in errors))
 
     def test_missing_and_unexpected_keys_and_namespaces_are_rejected(self) -> None:
-        self._write_dictionary(self.root / "ar" / "home.json", {"plain": "Ready"})
-        self._write_dictionary(self.root / "ca-ES" / "home.json", {**ENGLISH, "extra": "Unexpected"})
-        (self.root / "cs" / "home.json").unlink()
-        self._write_dictionary(self.root / "cs" / "extra.json", {"extra": "Unexpected"})
+        self._write_dictionary(self.root / "zh-TW" / "home.json", {"plain": "Ready"})
+        self._write_dictionary(self.root / "zh-CN" / "home.json", {**ENGLISH, "extra": "Unexpected"})
+        (self.root / "ko" / "home.json").unlink()
+        self._write_dictionary(self.root / "ko" / "extra.json", {"extra": "Unexpected"})
 
         errors, _ = validate_locales(self.root, self.source_dir)
 
-        self.assertTrue(any("ar/home.json" in error and "missing keys" in error for error in errors))
-        self.assertTrue(any("ca-ES/home.json" in error and "unexpected keys" in error for error in errors))
-        self.assertTrue(any("cs: missing namespace files" in error for error in errors))
-        self.assertTrue(any("cs: unexpected namespace files" in error for error in errors))
+        self.assertTrue(any("zh-TW/home.json" in error and "missing keys" in error for error in errors))
+        self.assertTrue(any("zh-CN/home.json" in error and "unexpected keys" in error for error in errors))
+        self.assertTrue(any("ko: missing namespace files" in error for error in errors))
+        self.assertTrue(any("ko: unexpected namespace files" in error for error in errors))
 
     def test_fixed_locale_set_rejects_missing_and_unexpected_directories(self) -> None:
-        (self.root / "tr" / "home.json").unlink()
-        (self.root / "tr").rmdir()
+        (self.root / "ko" / "home.json").unlink()
+        (self.root / "ko").rmdir()
         (self.root / "xx").mkdir()
 
         errors, _ = validate_locales(self.root, self.source_dir)
 
-        self.assertTrue(any("missing locale directories: tr" in error for error in errors))
+        self.assertTrue(any("missing locale directories: ko" in error for error in errors))
         self.assertTrue(any("unexpected locale directories: xx" in error for error in errors))
 
     def _add_site(self, site: str, dictionary: dict[str, object]) -> Path:
