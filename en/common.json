@@ -355,6 +355,15 @@
   "updates.release.0.6.1.change.analytics": "Sekai Viewer, Sekai Tools, and Sekai Media Lab now count page views with Cloudflare Web Analytics. It sets no cookies and does not identify you.",
   "updates.release.0.6.1.summary": "The sites now count page views without cookies, so we can see which pages are used most.",
   "updates.release.0.6.1.title": "Privacy-friendly visit statistics",
+  "updates.release.0.7.0.change.cardPages": "Card pages opened directly now show the card and start loading its art right away, without waiting for the rest of the page.",
+  "updates.release.0.7.0.change.timeDateFormat": "Settings on Sekai Viewer, Sekai Tools, and Sekai Media Lab now have \"Time format\" (Auto, 12-hour, or 24-hour) and \"Date format\". Auto keeps following your interface language, and your choice carries over between the three sites in the same browser.",
+  "updates.release.0.7.0.summary": "You can now choose how times and dates are shown, and card pages appear sooner.",
+  "updates.release.0.7.0.title": "Time and date format",
+  "updates.release.0.8.0.change.languages": "The interface now comes in five languages: English, Japanese, Korean, Simplified Chinese, and Traditional Chinese. The language menu lists all five directly. If you had chosen another language, the site follows your browser language when it is one of these five.",
+  "updates.release.0.8.0.change.phoneSettings": "On phones, the settings menu is wider and shows one setting per row, so everything fits on one screen.",
+  "updates.release.0.8.0.change.themes": "Six theme colors named after the Virtual Singers replace the old three: Hatsune Miku (the new default), Kagamine Rin, Kagamine Len, Megurine Luka, MEIKO, and KAITO. If you had chosen Default or Mint you now see Hatsune Miku, and Sakura becomes Megurine Luka.",
+  "updates.release.0.8.0.summary": "Pick a theme color after a Virtual Singer, use a simpler settings menu on phones, and choose from five interface languages.",
+  "updates.release.0.8.0.title": "Virtual Singer themes",
   "updates.title": "Update log",
   "updates.versionLabel": "Version"
 }
