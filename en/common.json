@@ -364,6 +364,15 @@
   "updates.release.0.8.0.change.themes": "Six theme colors named after the Virtual Singers replace the old three: Hatsune Miku (the new default), Kagamine Rin, Kagamine Len, Megurine Luka, MEIKO, and KAITO. If you had chosen Default or Mint you now see Hatsune Miku, and Sakura becomes Megurine Luka.",
   "updates.release.0.8.0.summary": "Pick a theme color after a Virtual Singer, use a simpler settings menu on phones, and choose from five interface languages.",
   "updates.release.0.8.0.title": "Virtual Singer themes",
+  "updates.release.0.8.1.change.characterCards": "Character pages no longer show unreleased cards while spoilers are off.",
+  "updates.release.0.8.1.change.spoilerPages": "Song and virtual live pages now show a song's upcoming vocals, such as an Another Vocal announced before its release, only when \"Show Spoiler Content\" is on. The same goes for a character's latest cards, a unit's songs, the 3D costume and stamp lists, costume pages, and the latest cards, songs, and gachas on the home page.",
+  "updates.release.0.8.1.summary": "More pages follow the \"Show Spoiler Content\" setting, so content that is not out yet stays hidden until you turn it on.",
+  "updates.release.0.8.1.title": "Spoiler setting on more pages",
+  "updates.release.0.9.0.change.fresherTranslations": "New and corrected translations now show up within minutes of being published, without waiting for a site update.",
+  "updates.release.0.9.0.change.languageInBrowser": "Your browser now picks the interface language and fills in the text. For a language other than English, the interface text appears a moment after the page, while card, song, and event names show right away.",
+  "updates.release.0.9.0.change.languageSwitch": "Changing the language only swaps the interface text; the page keeps its place and does not load its data again.",
+  "updates.release.0.9.0.summary": "The interface language is now applied in your browser, so translations stay up to date and changing the language is instant.",
+  "updates.release.0.9.0.title": "Interface language applied in your browser",
   "updates.title": "Update log",
   "updates.versionLabel": "Version"
 }
