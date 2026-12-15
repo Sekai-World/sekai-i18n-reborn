@@ -44,16 +44,16 @@ python3 scripts/validate_dictionaries.py \
 python3 -B -m unittest discover -s tests -v
 ```
 
-The expected locale set has 29 entries. The source snapshot used for this
-expansion is viewer commit `080d907d`: 15 namespaces and 978 keys per locale.
-The validator reads the source files rather than hard-coding that key count.
+The expected locale set has 5 entries: `en`, `ja`, `ko`, `zh-CN`, and `zh-TW`.
+The viewer supported 29 locales until December 2026; the other 24 were retired
+and their directories removed. The validator reads the source files rather than
+hard-coding a key count.
 Without `--source-dir` it compares every locale with `en/`, site subdirectories
 included. A site subdirectory must exist in every locale once it exists in one.
 
 Deploy coordinated dictionary changes before enabling new locales in the viewer.
 The viewer maps UI codes `ja-JP` and `ko-KR` to repository directories `ja` and `ko`.
-Regional directory names use hyphens, including `ca-ES`, `es-419`, `es-MX`,
-`he-IL`, `sk-SK`, and `vi-VN`.
+Regional directory names use hyphens: `zh-CN` and `zh-TW`.
 
 ## 中文说明
 
