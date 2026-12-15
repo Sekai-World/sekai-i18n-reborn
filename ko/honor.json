@@ -38,5 +38,14 @@
   "honor.bonds.word": "단어",
   "honor.bonds.outfit": "버추얼 싱어 의상",
   "honor.bonds.swapSides": "좌우 바꾸기",
-  "honor.page": "전체 {total}페이지 중 {page}페이지"
+  "honor.page": "전체 {total}페이지 중 {page}페이지",
+  "honor.preview.level": "칭호 레벨",
+  "honor.preview.lowerLevel": "이전 레벨",
+  "honor.preview.main": "메인 칭호",
+  "honor.preview.raiseLevel": "다음 레벨",
+  "honor.preview.sub": "서브 칭호",
+  "honor.style.background": "배경",
+  "honor.style.fan": "팬",
+  "honor.style.number": "스타일 {number}",
+  "honor.style.oshi": "최애"
 }

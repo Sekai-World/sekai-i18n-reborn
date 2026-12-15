@@ -72,5 +72,8 @@
   "shared.time.day": "天",
   "shared.time.hour": "小时",
   "shared.time.minute": "分钟",
-  "shared.time.second": "秒"
+  "shared.time.second": "秒",
+  "shared.shell.skinClassic": "经典",
+  "shared.shell.skinLabel": "网站外观",
+  "shared.shell.skinReborn": "Reborn"
 }
