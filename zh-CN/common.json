@@ -374,5 +374,16 @@
   "updates.release.0.6.1.change.analytics": "Sekai Viewer、Sekai Tools 和 Sekai Media Lab 现在使用 Cloudflare Web Analytics 统计页面浏览量。它不会设置 Cookie，也不会识别你的身份。",
   "updates.release.0.6.1.summary": "站点现在会在不使用 Cookie 的情况下统计页面浏览量，以便了解哪些页面最常用。",
   "updates.release.0.6.1.title": "注重隐私的访问统计",
-  "updates.release.0.2.0.change.backLinks": "剧情阅读器和活动追踪器可跳转回本站对应的活动、卡牌和角色页面。"
+  "updates.release.0.2.0.change.backLinks": "剧情阅读器和活动追踪器可跳转回本站对应的活动、卡牌和角色页面。",
+  "listPagerLabel": "分页",
+  "listPagerNext": "下一页",
+  "listPagerPage": "第 {page} 页",
+  "listPagerPosition": "第 {page} 页，共 {total} 页",
+  "listPagerPrevious": "上一页",
+  "listPagingPages": "分页显示",
+  "updates.release.0.10.0.change.homeRegion": "首页的地址中会显示地区，例如 ?region=en。打开首页会进入你保存的地区；带有地区的链接会显示该地区，但不会改变你保存的地区。",
+  "updates.release.0.10.0.change.samePage": "页面、在页面之间跳转时加载的数据以及列表结果，现在都可以保存在离你更近的位置。游戏数据刚更新后，页面内容可能会滞后几分钟。",
+  "updates.release.0.10.0.change.settingsInBrowser": "导航的收起状态、日期和时间格式以及网站通知，现在由浏览器在页面加载时应用。",
+  "updates.release.0.10.0.summary": "现在每个地址对所有访问者都显示相同的页面，因此页面可以保存在离你更近的服务器上，打开更快。",
+  "updates.release.0.10.0.title": "从离你更近的位置提供页面"
 }

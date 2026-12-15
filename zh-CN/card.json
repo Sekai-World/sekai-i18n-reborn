@@ -66,5 +66,17 @@
   "staminaLabel": "体力",
   "supportUnitLabel": "支援组合",
   "techniqueLabel": "技巧",
-  "totalLabel": "合计"
+  "totalLabel": "合计",
+  "cardSkillType.judgment_up": "判定强化",
+  "cardSkillType.life_recovery": "生命值恢复",
+  "cardSkillType.life_score_up": "生命值条件得分提升",
+  "cardSkillType.perfect_score_up": "PERFECT 得分提升",
+  "cardSkillType.score_up": "得分提升",
+  "cardSupplyType.birthday": "生日",
+  "cardSupplyType.bloom_festival_limited": "绚烂节日",
+  "cardSupplyType.collaboration_limited": "联动",
+  "cardSupplyType.colorful_festival_limited": "缤纷节日",
+  "cardSupplyType.normal": "常驻",
+  "cardSupplyType.term_limited": "期间限定",
+  "cardSupplyType.unit_event_limited": "组合活动限定"
 }

@@ -38,5 +38,14 @@
   "honor.bonds.word": "文字",
   "honor.bonds.outfit": "虚拟歌手服装",
   "honor.bonds.swapSides": "交换两侧",
-  "honor.page": "第 {page} 页，共 {total} 页"
+  "honor.page": "第 {page} 页，共 {total} 页",
+  "honor.preview.level": "称号等级",
+  "honor.preview.lowerLevel": "上一级",
+  "honor.preview.main": "主称号",
+  "honor.preview.raiseLevel": "下一级",
+  "honor.preview.sub": "副称号",
+  "honor.style.background": "背景",
+  "honor.style.fan": "粉丝",
+  "honor.style.number": "样式 {number}",
+  "honor.style.oshi": "推"
 }

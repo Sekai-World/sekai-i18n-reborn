@@ -72,5 +72,8 @@
   "shared.time.day": "日",
   "shared.time.hour": "時間",
   "shared.time.minute": "分",
-  "shared.time.second": "秒"
+  "shared.time.second": "秒",
+  "shared.shell.skinClassic": "クラシック",
+  "shared.shell.skinLabel": "サイトの外観",
+  "shared.shell.skinReborn": "Reborn"
 }

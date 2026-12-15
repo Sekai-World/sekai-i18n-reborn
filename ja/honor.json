@@ -38,5 +38,14 @@
   "honor.bonds.word": "ワード",
   "honor.bonds.outfit": "バーチャル・シンガーの衣装",
   "honor.bonds.swapSides": "表示するキャラクターを入れ替え",
-  "honor.page": "{total}ページ中{page}ページ"
+  "honor.page": "{total}ページ中{page}ページ",
+  "honor.preview.level": "称号レベル",
+  "honor.preview.lowerLevel": "前のレベル",
+  "honor.preview.main": "メイン称号",
+  "honor.preview.raiseLevel": "次のレベル",
+  "honor.preview.sub": "サブ称号",
+  "honor.style.background": "背景",
+  "honor.style.fan": "ファン",
+  "honor.style.number": "スタイル{number}",
+  "honor.style.oshi": "推し"
 }

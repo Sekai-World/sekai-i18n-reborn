@@ -66,5 +66,17 @@
   "supportUnitLabel": "支援隊伍",
   "techniqueLabel": "技巧",
   "totalLabel": "合計",
-  "cardEpisodeStoryReaderLink": "閱讀劇情"
+  "cardEpisodeStoryReaderLink": "閱讀劇情",
+  "cardSkillType.judgment_up": "判定強化",
+  "cardSkillType.life_recovery": "體力恢復",
+  "cardSkillType.life_score_up": "體力條件分數提升",
+  "cardSkillType.perfect_score_up": "PERFECT 分數提升",
+  "cardSkillType.score_up": "分數提升",
+  "cardSupplyType.birthday": "生日",
+  "cardSupplyType.bloom_festival_limited": "絢爛慶典",
+  "cardSupplyType.collaboration_limited": "聯動",
+  "cardSupplyType.colorful_festival_limited": "七彩慶典",
+  "cardSupplyType.normal": "常駐",
+  "cardSupplyType.term_limited": "期間限定",
+  "cardSupplyType.unit_event_limited": "團體活動限定"
 }

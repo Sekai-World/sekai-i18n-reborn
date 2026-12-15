@@ -66,5 +66,17 @@
   "staminaLabel": "スタミナ",
   "supportUnitLabel": "サポートユニット",
   "techniqueLabel": "テクニック",
-  "totalLabel": "合計"
+  "totalLabel": "合計",
+  "cardSkillType.judgment_up": "判定強化",
+  "cardSkillType.life_recovery": "ライフ回復",
+  "cardSkillType.life_score_up": "ライフ条件スコアアップ",
+  "cardSkillType.perfect_score_up": "PERFECT時スコアアップ",
+  "cardSkillType.score_up": "スコアアップ",
+  "cardSupplyType.birthday": "バースデー",
+  "cardSupplyType.bloom_festival_limited": "ブルームフェスティバル",
+  "cardSupplyType.collaboration_limited": "コラボ",
+  "cardSupplyType.colorful_festival_limited": "カラフルフェスティバル",
+  "cardSupplyType.normal": "恒常",
+  "cardSupplyType.term_limited": "期間限定",
+  "cardSupplyType.unit_event_limited": "ユニットイベント限定"
 }

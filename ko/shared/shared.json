@@ -72,5 +72,8 @@
   "shared.time.day": "일",
   "shared.time.hour": "시간",
   "shared.time.minute": "분",
-  "shared.time.second": "초"
+  "shared.time.second": "초",
+  "shared.shell.skinClassic": "클래식",
+  "shared.shell.skinLabel": "사이트 외관",
+  "shared.shell.skinReborn": "Reborn"
 }

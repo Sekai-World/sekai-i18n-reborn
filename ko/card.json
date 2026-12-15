@@ -66,5 +66,17 @@
   "cardGallery.loading": "일러스트를 불러오는 중...",
   "cardGallery.title": "카드 갤러리",
   "cardGallery.unavailable": "이용 불가",
-  "cardEpisodeStoryReaderLink": "스토리 읽기"
+  "cardEpisodeStoryReaderLink": "스토리 읽기",
+  "cardSkillType.judgment_up": "판정 강화",
+  "cardSkillType.life_recovery": "라이프 회복",
+  "cardSkillType.life_score_up": "라이프 조건 스코어 업",
+  "cardSkillType.perfect_score_up": "PERFECT 스코어 업",
+  "cardSkillType.score_up": "스코어 업",
+  "cardSupplyType.birthday": "버스데이",
+  "cardSupplyType.bloom_festival_limited": "블룸 페스티벌",
+  "cardSupplyType.collaboration_limited": "콜라보",
+  "cardSupplyType.colorful_festival_limited": "컬러풀 페스티벌",
+  "cardSupplyType.normal": "상시",
+  "cardSupplyType.term_limited": "기간 한정",
+  "cardSupplyType.unit_event_limited": "유닛 이벤트 한정"
 }

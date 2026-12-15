@@ -374,5 +374,16 @@
   "updates.release.0.6.1.change.analytics": "Sekai Viewer、Sekai Tools、Sekai Media Lab で、Cloudflare Web Analytics によるページ閲覧数の集計を始めました。Cookie は使用せず、個人を特定することもありません。",
   "updates.release.0.6.1.summary": "Cookie を使わずにページの閲覧数を集計するようになりました。よく使われているページの把握に役立てます。",
   "updates.release.0.6.1.title": "プライバシーに配慮したアクセス統計",
-  "updates.release.0.2.0.change.backLinks": "ストーリーリーダーとイベントトラッカーから、このサイトの該当するイベント、カード、キャラクターのページに戻れます。"
+  "updates.release.0.2.0.change.backLinks": "ストーリーリーダーとイベントトラッカーから、このサイトの該当するイベント、カード、キャラクターのページに戻れます。",
+  "listPagerLabel": "ページ送り",
+  "listPagerNext": "次へ",
+  "listPagerPage": "{page}ページ",
+  "listPagerPosition": "{total}ページ中{page}ページ",
+  "listPagerPrevious": "前へ",
+  "listPagingPages": "ページで表示",
+  "updates.release.0.10.0.change.homeRegion": "ホームのアドレスに ?region=en のように地域が表示されるようになりました。ホームを開くと保存した地域に移動し、地域を指定したリンクは、保存した地域を変えずにその地域を表示します。",
+  "updates.release.0.10.0.change.samePage": "ページ、ページ間を移動するときに読み込まれるデータ、一覧の結果が、近くのサーバーに保存されるようになりました。ゲームデータの更新直後は、ページの内容が数分遅れることがあります。",
+  "updates.release.0.10.0.change.settingsInBrowser": "サイドバーの折りたたみ、日付と時刻の表示形式、サイトからのお知らせは、ページの読み込み時にブラウザーが適用するようになりました。",
+  "updates.release.0.10.0.summary": "どのアドレスでもすべての人に同じページが表示されるようになったため、ページを近くのサーバーに保存して、より速く表示できるようになりました。",
+  "updates.release.0.10.0.title": "近くのサーバーからページを配信"
 }
