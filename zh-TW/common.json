@@ -385,5 +385,11 @@
   "updates.release.0.10.0.change.samePage": "頁面、在頁面之間切換時載入的資料以及列表結果，現在都可以儲存在離你更近的位置。遊戲資料剛更新後，頁面內容可能會延遲幾分鐘。",
   "updates.release.0.10.0.change.settingsInBrowser": "導航的收合狀態、日期和時間格式以及網站通知，現在由瀏覽器在頁面載入時套用。",
   "updates.release.0.10.0.summary": "現在每個網址對所有訪客都顯示相同的頁面，因此頁面可以保存在離你更近的伺服器上，開啟更快。",
-  "updates.release.0.10.0.title": "從離你更近的位置提供頁面"
+  "updates.release.0.10.0.title": "從離你更近的位置提供頁面",
+  "updates.release.0.12.0.change.cardFilters": "卡牌篩選會以你使用的語言顯示角色名稱以及技能與卡牌類型標籤。",
+  "updates.release.0.12.0.change.frame": "頂部欄緊貼頁面頂端，並與側邊欄使用同一底色，兩者看起來就是一個整體框架。圓角更小且一致，頁面背景在所有配色下都維持中性灰，只有強調色會跟隨你選擇的虛擬歌手變化。",
+  "updates.release.0.12.0.change.honors": "稱號圖鑑可以預覽稱號等級以及主稱號、副稱號的樣式，包括日服的角色稱號樣式；活動追蹤器也會顯示每位玩家裝備的角色稱號。",
+  "updates.release.0.12.0.change.paging": "卡牌列表除了捲動載入更多之外，也可以改為帶分頁器的分頁顯示。",
+  "updates.release.0.12.0.summary": "頂部欄和側邊欄現在組成一個整體框架，卡牌列表可以分頁瀏覽，稱號圖鑑也能預覽更多稱號樣式。",
+  "updates.release.0.12.0.title": "全新頁面框架、卡牌列表分頁顯示與稱號預覽"
 }
