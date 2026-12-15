@@ -25,6 +25,11 @@
   "honor.memberCount": "Titles: {count}",
   "honor.next": "Next",
   "honor.page": "Page {page} of {total}",
+  "honor.preview.level": "Title level",
+  "honor.preview.lowerLevel": "Previous level",
+  "honor.preview.main": "Main title",
+  "honor.preview.raiseLevel": "Next level",
+  "honor.preview.sub": "Sub title",
   "honor.previous": "Previous",
   "honor.rarity.high": "High",
   "honor.rarity.highest": "Highest",
@@ -37,6 +42,10 @@
   "honor.sortAscending": "Ascending",
   "honor.sortDescending": "Descending",
   "honor.sortOrder": "Title ID order",
+  "honor.style.background": "Background",
+  "honor.style.fan": "Fan",
+  "honor.style.number": "Style {number}",
+  "honor.style.oshi": "Oshi",
   "honor.titleCount": "{count, plural, one {# title} other {# titles}}",
   "honor.unnamed": "Title"
 }
