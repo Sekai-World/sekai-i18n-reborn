@@ -396,5 +396,8 @@
   "updates.release.0.13.0.change.honors": "稱號會像遊戲中一樣把徽章畫在稱號等級的星星下方，羈絆稱號的等級星星也改為與遊戲一致的大小。",
   "updates.release.0.13.0.change.lateLanguage": "網路較慢時，介面文字可能先以英文顯示；你的語言下載完成後，頁面會切換到該語言，無需重新載入。",
   "updates.release.0.13.0.summary": "卡牌磚塊和稱號更貼近遊戲內的版面，網路較慢時介面語言也能正常顯示。",
-  "updates.release.0.13.0.title": "更貼近遊戲的卡牌與稱號"
+  "updates.release.0.13.0.title": "更貼近遊戲的卡牌與稱號",
+  "updates.release.0.13.1.change.levelText": "顯示等級的卡牌縮圖（例如作為獎勵的卡牌）會在不透明的底條上用遊戲內的字型繪製等級，取代先前的半透明底條。",
+  "updates.release.0.13.1.summary": "卡牌縮圖上的等級現在與遊戲中的樣子一致。",
+  "updates.release.0.13.1.title": "卡牌等級改用遊戲內的字型"
 }

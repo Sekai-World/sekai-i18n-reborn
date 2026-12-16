@@ -396,5 +396,8 @@
   "updates.release.0.13.0.change.honors": "称号会像游戏中一样把徽章画在称号等级的星星下方，羁绊称号的等级星星也改为与游戏一致的大小。",
   "updates.release.0.13.0.change.lateLanguage": "网络较慢时，界面文字可能先以英语显示；你的语言下载完成后，页面会切换到该语言，无需重新加载。",
   "updates.release.0.13.0.summary": "卡牌磁贴和称号更贴近游戏内的布局，网络较慢时界面语言也能正常显示。",
-  "updates.release.0.13.0.title": "更贴近游戏的卡牌与称号"
+  "updates.release.0.13.0.title": "更贴近游戏的卡牌与称号",
+  "updates.release.0.13.1.change.levelText": "显示等级的卡牌缩略图（例如作为奖励的卡牌）会在不透明的底条上用游戏内的字体绘制等级，取代之前的半透明底条。",
+  "updates.release.0.13.1.summary": "卡牌缩略图上的等级现在与游戏中的样子一致。",
+  "updates.release.0.13.1.title": "卡牌等级改用游戏内的字体"
 }
