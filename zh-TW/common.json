@@ -391,5 +391,10 @@
   "updates.release.0.12.0.change.honors": "稱號圖鑑可以預覽稱號等級以及主稱號、副稱號的樣式，包括日服的角色稱號樣式；活動追蹤器也會顯示每位玩家裝備的角色稱號。",
   "updates.release.0.12.0.change.paging": "卡牌列表除了捲動載入更多之外，也可以改為帶分頁器的分頁顯示。",
   "updates.release.0.12.0.summary": "頂部欄和側邊欄現在組成一個整體框架，卡牌列表可以分頁瀏覽，稱號圖鑑也能預覽更多稱號樣式。",
-  "updates.release.0.12.0.title": "全新頁面框架、卡牌列表分頁顯示與稱號預覽"
+  "updates.release.0.12.0.title": "全新頁面框架、卡牌列表分頁顯示與稱號預覽",
+  "updates.release.0.13.0.change.cardIcons": "卡牌列表和首頁最新卡牌中的卡牌磚塊會把屬性圖示顯示在右上角，大小與遊戲中一致。",
+  "updates.release.0.13.0.change.honors": "稱號會像遊戲中一樣把徽章畫在稱號等級的星星下方，羈絆稱號的等級星星也改為與遊戲一致的大小。",
+  "updates.release.0.13.0.change.lateLanguage": "網路較慢時，介面文字可能先以英文顯示；你的語言下載完成後，頁面會切換到該語言，無需重新載入。",
+  "updates.release.0.13.0.summary": "卡牌磚塊和稱號更貼近遊戲內的版面，網路較慢時介面語言也能正常顯示。",
+  "updates.release.0.13.0.title": "更貼近遊戲的卡牌與稱號"
 }
