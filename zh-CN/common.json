@@ -400,7 +400,7 @@
   "updates.release.0.13.1.change.levelText": "显示等级的卡牌缩略图（例如作为奖励的卡牌）会在不透明的底条上用游戏内的字体绘制等级，取代之前的半透明底条。",
   "updates.release.0.13.1.summary": "卡牌缩略图上的等级现在与游戏中的样子一致。",
   "updates.release.0.13.1.title": "卡牌等级改用游戏内的字体",
-  "updates.release.0.13.2.change.fasterPictures": "还没有人打开过的卡牌缩略图，准备所需的时间变短了，满是新缩略图的页面会更快显示完整。",
-  "updates.release.0.13.2.summary": "卡牌缩略图在第一次显示时出现得更快。",
-  "updates.release.0.13.2.title": "卡牌缩略图更快了"
+  "updates.release.0.13.2.change.fasterPictures": "还没有人打开过的卡牌缩略图加载更快，有很多新缩略图的页面也能更快显示完整。",
+  "updates.release.0.13.2.summary": "卡牌缩略图首次加载更快了。",
+  "updates.release.0.13.2.title": "卡牌缩略图加载提速"
 }

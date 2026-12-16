@@ -400,7 +400,7 @@
   "updates.release.0.13.1.change.levelText": "報酬のカードなど、レベルを表示するカードサムネイルでは、これまでの半透明の帯に代わって不透明の帯が使われ、レベルがゲームと同じ書体で描かれます。",
   "updates.release.0.13.1.summary": "カードサムネイルのレベル表示が、ゲームと同じ見た目になりました。",
   "updates.release.0.13.1.title": "ゲームと同じ書体のカードレベル",
-  "updates.release.0.13.2.change.fasterPictures": "まだ誰も開いていないカードサムネイルの準備にかかる時間が短くなり、新しいサムネイルが並ぶページがより早く表示されます。",
-  "updates.release.0.13.2.summary": "カードサムネイルが、初めて表示されるときにより早く現れます。",
-  "updates.release.0.13.2.title": "カードサムネイルの高速化"
+  "updates.release.0.13.2.change.fasterPictures": "まだ誰も開いていないカードサムネイルの読み込みが速くなり、新しいサムネイルが並ぶページも早く表示されます。",
+  "updates.release.0.13.2.summary": "カードサムネイルの初回の読み込みが速くなりました。",
+  "updates.release.0.13.2.title": "カードサムネイルの読み込みを高速化"
 }
