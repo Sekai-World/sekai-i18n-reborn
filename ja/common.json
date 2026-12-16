@@ -399,5 +399,8 @@
   "updates.release.0.13.0.title": "ゲームにより近いカードと称号",
   "updates.release.0.13.1.change.levelText": "報酬のカードなど、レベルを表示するカードサムネイルでは、これまでの半透明の帯に代わって不透明の帯が使われ、レベルがゲームと同じ書体で描かれます。",
   "updates.release.0.13.1.summary": "カードサムネイルのレベル表示が、ゲームと同じ見た目になりました。",
-  "updates.release.0.13.1.title": "ゲームと同じ書体のカードレベル"
+  "updates.release.0.13.1.title": "ゲームと同じ書体のカードレベル",
+  "updates.release.0.13.2.change.fasterPictures": "まだ誰も開いていないカードサムネイルの読み込みが速くなり、新しいサムネイルが並ぶページも早く表示されます。",
+  "updates.release.0.13.2.summary": "カードサムネイルの初回の読み込みが速くなりました。",
+  "updates.release.0.13.2.title": "カードサムネイルの読み込みを高速化"
 }
