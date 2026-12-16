@@ -396,5 +396,8 @@
   "updates.release.0.13.0.change.honors": "칭호는 게임처럼 메달을 칭호 레벨 별 아래에 그리고, 키즈나 칭호의 레벨 별도 게임과 같은 크기로 표시됩니다.",
   "updates.release.0.13.0.change.lateLanguage": "연결이 느리면 화면 글자가 먼저 영어로 표시될 수 있지만, 사용 중인 언어의 다운로드가 끝나면 페이지를 새로 고치지 않고 그 언어로 바뀝니다.",
   "updates.release.0.13.0.summary": "카드 타일과 칭호가 게임 안의 레이아웃에 더 가까워졌고, 연결이 느려도 화면 언어가 표시됩니다.",
-  "updates.release.0.13.0.title": "게임에 더 가까워진 카드와 칭호"
+  "updates.release.0.13.0.title": "게임에 더 가까워진 카드와 칭호",
+  "updates.release.0.13.1.change.levelText": "보상으로 주어지는 카드처럼 레벨을 표시하는 카드 썸네일에서는 이전의 반투명 띠 대신 불투명한 띠 위에 게임과 같은 글씨체로 레벨이 그려집니다.",
+  "updates.release.0.13.1.summary": "카드 썸네일의 레벨이 게임과 같은 모습으로 표시됩니다.",
+  "updates.release.0.13.1.title": "게임과 같은 글씨체의 카드 레벨"
 }
