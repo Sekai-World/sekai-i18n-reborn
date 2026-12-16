@@ -399,5 +399,8 @@
   "updates.release.0.13.0.title": "更貼近遊戲的卡牌與稱號",
   "updates.release.0.13.1.change.levelText": "顯示等級的卡牌縮圖（例如作為獎勵的卡牌）會在不透明的底條上用遊戲內的字型繪製等級，取代先前的半透明底條。",
   "updates.release.0.13.1.summary": "卡牌縮圖上的等級現在與遊戲中的樣子一致。",
-  "updates.release.0.13.1.title": "卡牌等級改用遊戲內的字型"
+  "updates.release.0.13.1.title": "卡牌等級改用遊戲內的字型",
+  "updates.release.0.13.2.change.fasterPictures": "還沒有人開啟過的卡牌縮圖，準備所需的時間變短了，滿是新縮圖的頁面會更快顯示完整。",
+  "updates.release.0.13.2.summary": "卡牌縮圖在第一次顯示時出現得更快。",
+  "updates.release.0.13.2.title": "卡牌縮圖更快了"
 }
