@@ -391,5 +391,10 @@
   "updates.release.0.12.0.change.honors": "称号图鉴可以预览称号等级以及主称号、副称号的样式，包括日服的角色称号样式；活动追踪器也会显示每位玩家装备的角色称号。",
   "updates.release.0.12.0.change.paging": "卡牌列表除了滚动加载更多之外，也可以改为带分页器的分页显示。",
   "updates.release.0.12.0.summary": "顶部栏和侧边栏现在组成一个整体框架，卡牌列表可以分页浏览，称号图鉴也能预览更多称号样式。",
-  "updates.release.0.12.0.title": "全新页面框架、卡牌列表分页显示与称号预览"
+  "updates.release.0.12.0.title": "全新页面框架、卡牌列表分页显示与称号预览",
+  "updates.release.0.13.0.change.cardIcons": "卡牌列表和首页最新卡牌中的卡牌磁贴会把属性图标显示在右上角，大小与游戏中一致。",
+  "updates.release.0.13.0.change.honors": "称号会像游戏中一样把徽章画在称号等级的星星下方，羁绊称号的等级星星也改为与游戏一致的大小。",
+  "updates.release.0.13.0.change.lateLanguage": "网络较慢时，界面文字可能先以英语显示；你的语言下载完成后，页面会切换到该语言，无需重新加载。",
+  "updates.release.0.13.0.summary": "卡牌磁贴和称号更贴近游戏内的布局，网络较慢时界面语言也能正常显示。",
+  "updates.release.0.13.0.title": "更贴近游戏的卡牌与称号"
 }
