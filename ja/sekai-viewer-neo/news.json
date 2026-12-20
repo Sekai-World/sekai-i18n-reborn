@@ -1,0 +1,14 @@
+{
+  "news.cat": "お知らせ",
+  "news.count": "{count, plural, one {#件のお知らせ} other {#件のお知らせ}}",
+  "news.opensNewTab": "（新しいタブで開きます）",
+  "news.tag.all": "すべて",
+  "news.tag.bug": "不具合",
+  "news.tag.campaign": "キャンペーン",
+  "news.tag.event": "イベント",
+  "news.tag.gacha": "ガチャ",
+  "news.tag.information": "お知らせ",
+  "news.tag.music": "楽曲",
+  "news.tag.update": "アップデート",
+  "news.tags": "お知らせの種類"
+}

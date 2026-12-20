@@ -1,0 +1,18 @@
+{
+  "missions.cat": "任务",
+  "missions.character": "角色",
+  "missions.count": "{count, plural, one {# 个任务} other {# 个任务}}",
+  "missions.family": "任务类型",
+  "missions.family.character": "角色",
+  "missions.family.normal": "普通",
+  "missions.family.story": "剧情",
+  "missions.levels": "{count, plural, one {# 个等级} other {# 个等级}} · {first} → {last}",
+  "missions.reward.coin": "金币",
+  "missions.reward.item": "道具",
+  "missions.reward.jewel": "水晶",
+  "missions.reward.live_point": "Live 加成",
+  "missions.reward.virtual_coin": "虚拟硬币",
+  "missions.rewards": "奖励",
+  "missions.story.target": "{count, plural, one {阅读 # 话} other {阅读 # 话}}",
+  "missions.unnamed": "任务 #{id}"
+}

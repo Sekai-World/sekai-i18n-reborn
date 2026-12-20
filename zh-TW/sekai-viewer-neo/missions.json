@@ -1,0 +1,18 @@
+{
+  "missions.cat": "任務",
+  "missions.character": "角色",
+  "missions.count": "{count, plural, one {# 個任務} other {# 個任務}}",
+  "missions.family": "任務類型",
+  "missions.family.character": "角色",
+  "missions.family.normal": "一般",
+  "missions.family.story": "劇情",
+  "missions.levels": "{count, plural, one {# 個等級} other {# 個等級}} · {first} → {last}",
+  "missions.reward.coin": "金幣",
+  "missions.reward.item": "道具",
+  "missions.reward.jewel": "水晶",
+  "missions.reward.live_point": "LIVE BONUS",
+  "missions.reward.virtual_coin": "虛擬硬幣",
+  "missions.rewards": "獎勵",
+  "missions.story.target": "{count, plural, one {閱讀 # 話} other {閱讀 # 話}}",
+  "missions.unnamed": "任務 #{id}"
+}

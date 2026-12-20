@@ -1,0 +1,21 @@
+{
+  "support.code": "GitHub에서 기여하기",
+  "support.donate": "후원하기",
+  "support.followX": "X 팔로우",
+  "support.newWindow": "새 창에서 열림",
+  "support.other": "팔로우 및 기여",
+  "support.supporters": "후원자",
+  "support.tips": "일회성 후원",
+  "support.title": "Sekai Viewer 후원하기",
+  "updates.0.0.1.change.content": "카드, 이벤트, 곡, 가챠, 버추얼 라이브가 갤러리와 함께 페이지 위에 열립니다",
+  "updates.0.0.1.change.library": "검색과 모든 콘텐츠를 모은 하나의 라이브러리(마이세카이, 미션, 소식 포함)",
+  "updates.0.0.1.change.me": "최애, 즐겨찾기, 보유 카드, 읽기 진행 상황을 기기에 저장",
+  "updates.0.0.1.change.player": "전체 곡 재생과 페이지를 이동해도 계속 재생되는 대기열",
+  "updates.0.0.1.change.rankings": "보더, 그래프, 예측이 포함된 이벤트 랭킹",
+  "updates.0.0.1.change.stories": "리더에서 읽는 스토리와 버추얼 라이브 MC, 3D 및 SD 모델",
+  "updates.0.0.1.summary": "새 Sekai Viewer의 첫 번째 미리보기입니다.",
+  "updates.0.0.1.title": "Sekai Viewer Neo",
+  "updates.current": "현재",
+  "updates.title": "업데이트 기록",
+  "updates.version": "버전"
+}

@@ -1,0 +1,18 @@
+{
+  "missions.cat": "ミッション",
+  "missions.character": "キャラクター",
+  "missions.count": "{count, plural, one {#件のミッション} other {#件のミッション}}",
+  "missions.family": "ミッションの種類",
+  "missions.family.character": "キャラクター",
+  "missions.family.normal": "通常",
+  "missions.family.story": "ストーリー",
+  "missions.levels": "{count, plural, one {全#レベル} other {全#レベル}} · {first} → {last}",
+  "missions.reward.coin": "コイン",
+  "missions.reward.item": "アイテム",
+  "missions.reward.jewel": "クリスタル",
+  "missions.reward.live_point": "ライブボーナス",
+  "missions.reward.virtual_coin": "バーチャルコイン",
+  "missions.rewards": "報酬",
+  "missions.story.target": "{count, plural, one {エピソードを#話読む} other {エピソードを#話読む}}",
+  "missions.unnamed": "ミッション #{id}"
+}

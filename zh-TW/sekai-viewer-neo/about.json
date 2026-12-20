@@ -1,0 +1,21 @@
+{
+  "support.code": "在 GitHub 上貢獻",
+  "support.donate": "捐款",
+  "support.followX": "在 X 上追蹤",
+  "support.newWindow": "在新視窗中開啟",
+  "support.other": "追蹤與貢獻",
+  "support.supporters": "支持者",
+  "support.tips": "單次支持",
+  "support.title": "支持 Sekai Viewer",
+  "updates.0.0.1.change.content": "卡片、活動、歌曲、轉蛋與虛擬演唱會會在頁面上層開啟，並附有圖庫",
+  "updates.0.0.1.change.library": "一個收藏庫即可搜尋各類內容，包含 MySekai、任務與新聞",
+  "updates.0.0.1.change.me": "我推、收藏、持有卡片與閱讀進度都保存在你的裝置上",
+  "updates.0.0.1.change.player": "完整歌曲，以及換頁也不中斷的播放佇列",
+  "updates.0.0.1.change.rankings": "活動排名，包含分數線、圖表與預測",
+  "updates.0.0.1.change.stories": "閱讀器支援劇情與虛擬演唱會 MC，另有 3D 與 Q 版模型",
+  "updates.0.0.1.summary": "新版 Sekai Viewer 的首個預覽版。",
+  "updates.0.0.1.title": "Sekai Viewer Neo",
+  "updates.current": "目前版本",
+  "updates.title": "更新紀錄",
+  "updates.version": "版本"
+}

@@ -1,0 +1,18 @@
+{
+  "missions.cat": "미션",
+  "missions.character": "캐릭터",
+  "missions.count": "{count, plural, one {미션 #개} other {미션 #개}}",
+  "missions.family": "미션 유형",
+  "missions.family.character": "캐릭터",
+  "missions.family.normal": "일반",
+  "missions.family.story": "스토리",
+  "missions.levels": "{count, plural, one {#레벨} other {#레벨}} · {first} → {last}",
+  "missions.reward.coin": "코인",
+  "missions.reward.item": "아이템",
+  "missions.reward.jewel": "크리스탈",
+  "missions.reward.live_point": "라이브 보너스",
+  "missions.reward.virtual_coin": "버추얼 코인",
+  "missions.rewards": "보상",
+  "missions.story.target": "{count, plural, one {에피소드 #개 읽기} other {에피소드 #개 읽기}}",
+  "missions.unnamed": "미션 #{id}"
+}
