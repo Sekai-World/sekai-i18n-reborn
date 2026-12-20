@@ -1,0 +1,18 @@
+{
+  "missions.cat": "Missions",
+  "missions.character": "Character",
+  "missions.count": "{count, plural, one {# mission} other {# missions}}",
+  "missions.family": "Mission type",
+  "missions.family.character": "Character",
+  "missions.family.normal": "Normal",
+  "missions.family.story": "Story",
+  "missions.levels": "{count, plural, one {# level} other {# levels}} · {first} → {last}",
+  "missions.reward.coin": "Coins",
+  "missions.reward.item": "Item",
+  "missions.reward.jewel": "Crystals",
+  "missions.reward.live_point": "Live bonus",
+  "missions.reward.virtual_coin": "Virtual coins",
+  "missions.rewards": "Rewards",
+  "missions.story.target": "{count, plural, one {Read # episode} other {Read # episodes}}",
+  "missions.unnamed": "Mission #{id}"
+}
