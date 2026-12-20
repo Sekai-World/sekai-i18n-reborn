@@ -36,6 +36,7 @@
   "song.clear.mark2": "풀 콤보",
   "song.clear.mark3": "올 퍼펙트",
   "song.clear.none": "미클리어",
+  "song.clear.tip": "탭할 때마다 클리어 → FC → AP로 표시됩니다. 서버별로 이 기기에 저장됩니다.",
   "song.clear.title": "내 클리어 기록",
   "song.composer": "작곡 {name}",
   "song.difficulty": "난이도",
