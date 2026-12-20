@@ -1,0 +1,14 @@
+{
+  "news.cat": "News",
+  "news.count": "{count, plural, one {# notice} other {# notices}}",
+  "news.opensNewTab": "(opens in a new tab)",
+  "news.tag.all": "All",
+  "news.tag.bug": "Issues",
+  "news.tag.campaign": "Campaigns",
+  "news.tag.event": "Events",
+  "news.tag.gacha": "Gacha",
+  "news.tag.information": "Notices",
+  "news.tag.music": "Songs",
+  "news.tag.update": "Updates",
+  "news.tags": "Notice type"
+}
