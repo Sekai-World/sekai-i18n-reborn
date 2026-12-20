@@ -13,7 +13,7 @@
   "event.bonus.title": "加成角色 · 屬性",
   "event.bonus.yours": "你的卡片 · {count, plural, one {# 張} other {# 張}}",
   "event.endedOn": "{date} 結束",
-  "event.now": "現在",
+  "event.now": "NOW",
   "event.overview.bonusAttr": "屬性 {attr}",
   "event.overview.day": "第 {day} 天／共 {days} 天",
   "event.overview.gacha": "轉蛋",
