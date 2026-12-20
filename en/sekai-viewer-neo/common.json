@@ -90,6 +90,7 @@
   "layer.servers": "Your servers",
   "layer.song": "Song",
   "layer.virtualLive": "Virtual Live",
+  "layer.welcome": "Welcome",
   "nav.characters": "Characters",
   "nav.label": "Main",
   "nav.library": "Library",
@@ -110,6 +111,9 @@
   "search.label": "Search",
   "search.placeholder": "Find cards, songs, events, costumes…",
   "search.suggestions": "Suggestions",
+  "servers.add.confirm": "Add",
+  "servers.add.decline": "Not now",
+  "servers.add.question": "Add {server} to your servers?",
   "settings.about": "About",
   "settings.about.credits": "Data sources and credits",
   "settings.about.creditsText": "Game data and assets © SEGA, Colorful Palette and Crypton Future Media. Data is read from the game by the Sekai Viewer project; translations come from the community.",
@@ -255,5 +259,8 @@
   "unit.n25": "25-ji, Nightcord de.",
   "unit.piapro": "Virtual Singers",
   "unit.vbs": "Vivid BAD SQUAD",
-  "unit.wxs": "Wonderlands×Showtime"
+  "unit.wxs": "Wonderlands×Showtime",
+  "welcome.back": "Back",
+  "welcome.next": "Next",
+  "welcome.skip": "Skip"
 }
