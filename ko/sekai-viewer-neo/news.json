@@ -1,0 +1,14 @@
+{
+  "news.cat": "소식",
+  "news.count": "{count, plural, one {공지 #개} other {공지 #개}}",
+  "news.opensNewTab": "(새 탭에서 열림)",
+  "news.tag.all": "전체",
+  "news.tag.bug": "오류",
+  "news.tag.campaign": "캠페인",
+  "news.tag.event": "이벤트",
+  "news.tag.gacha": "가챠",
+  "news.tag.information": "공지",
+  "news.tag.music": "곡",
+  "news.tag.update": "업데이트",
+  "news.tags": "공지 유형"
+}

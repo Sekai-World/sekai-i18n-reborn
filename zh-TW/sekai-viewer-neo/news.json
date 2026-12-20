@@ -1,0 +1,14 @@
+{
+  "news.cat": "新聞",
+  "news.count": "{count, plural, one {# 則公告} other {# 則公告}}",
+  "news.opensNewTab": "（在新分頁中開啟）",
+  "news.tag.all": "全部",
+  "news.tag.bug": "問題",
+  "news.tag.campaign": "活動企劃",
+  "news.tag.event": "活動",
+  "news.tag.gacha": "轉蛋",
+  "news.tag.information": "公告",
+  "news.tag.music": "歌曲",
+  "news.tag.update": "更新",
+  "news.tags": "公告類型"
+}
