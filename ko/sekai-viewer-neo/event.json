@@ -29,7 +29,7 @@
   "event.pick.bonus": "보너스 %",
   "event.pick.boostOption": "{cost} · ×{rate}",
   "event.pick.change": "변경",
-  "event.pick.current": "현재",
+  "event.pick.current": "내 포인트",
   "event.pick.difficulty": "난이도",
   "event.pick.enterGoal": "현재 포인트와 목표를 입력하면 플레이 계획을 세웁니다.",
   "event.pick.fewest": "최소 플레이 횟수",

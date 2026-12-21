@@ -37,7 +37,7 @@
   "song.clear.mark3": "ALL PERFECT",
   "song.clear.none": "未クリア",
   "song.clear.tip": "タップするたびにクリア → FC → AP と記録できます。サーバーごとにこの端末へ保存されます。",
-  "song.clear.title": "クリア状況",
+  "song.clear.title": "自分のクリア状況",
   "song.composer": "作曲 {name}",
   "song.difficulty": "難易度",
   "song.difficulty.append": "APPEND",

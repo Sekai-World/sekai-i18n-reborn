@@ -80,7 +80,7 @@
   "me.tab.history": "History",
   "me.tab.owned": "Owned",
   "me.tab.wishlist": "Want",
-  "me.wishlist.anyOf": "At least one you want",
+  "me.wishlist.anyOf": "At least one I want",
   "me.wishlist.crystals": "Crystals",
   "me.wishlist.empty": "Nothing wanted yet. Use \"Want\" on a card.",
   "me.wishlist.endsIn": "Recruiting · {days, plural, =0 {{clock}} other {#d {clock}}} left",

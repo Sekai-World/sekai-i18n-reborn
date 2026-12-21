@@ -31,8 +31,8 @@
   "now.oshi.missingFour": "未拥有的 4★",
   "now.oshi.noCard": "还没有卡牌",
   "now.oshi.pick": "选择推",
-  "now.oshi.title": "你的推",
-  "now.oshi.titleNamed": "你的推 · {name}",
+  "now.oshi.title": "我的推",
+  "now.oshi.titleNamed": "我的推 · {name}",
   "now.oshi.unread": "未读的卡牌剧情",
   "now.oshi.want": "想要{name}",
   "now.same.gacha": "扭蛋 · {days, plural, =0 {{clock}} other {# 天 {clock}}}后结束",
@@ -42,7 +42,7 @@
   "now.same.title": "同时进行中",
   "now.tile.bonus": "加成",
   "now.tile.bonusCharacters": "{count, plural, one {# 名角色} other {# 名角色}}",
-  "now.tile.bonusOwned": "你有 {count} 张",
+  "now.tile.bonusOwned": "我有 {count} 张",
   "now.tile.label": "活动分区",
   "now.tile.pick": "选歌",
   "now.tile.pickSub": "PT/小时最高",
@@ -74,5 +74,5 @@
   "now.wanted.chance": "{count, plural, one {# 抽} other {# 抽}} → {chance}",
   "now.wanted.left": "剩余 {days, plural, =0 {{clock}} other {# 天 {clock}}}",
   "now.wanted.setCrystals": "在“我的”中输入你的水晶数",
-  "now.wanted.title": "{gacha} 中有{count, plural, one {一张你想要的卡牌} other {# 张你想要的卡牌}}"
+  "now.wanted.title": "{gacha} 中有{count, plural, one {一张我想要的卡牌} other {# 张我想要的卡牌}}"
 }

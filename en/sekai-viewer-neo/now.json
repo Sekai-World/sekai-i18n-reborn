@@ -31,8 +31,8 @@
   "now.oshi.missingFour": "4★ not owned",
   "now.oshi.noCard": "No cards yet",
   "now.oshi.pick": "Choose oshi",
-  "now.oshi.title": "Your oshi",
-  "now.oshi.titleNamed": "Your oshi · {name}",
+  "now.oshi.title": "My oshi",
+  "now.oshi.titleNamed": "My oshi · {name}",
   "now.oshi.unread": "Card stories not read",
   "now.oshi.want": "Want {name}",
   "now.same.gacha": "Gacha · ends in {days, plural, =0 {{clock}} other {#d {clock}}}",
@@ -42,7 +42,7 @@
   "now.same.title": "Happening at the same time",
   "now.tile.bonus": "Bonus",
   "now.tile.bonusCharacters": "{count, plural, one {# character} other {# characters}}",
-  "now.tile.bonusOwned": "You have {count}",
+  "now.tile.bonusOwned": "I have {count}",
   "now.tile.label": "Event sections",
   "now.tile.pick": "Song pick",
   "now.tile.pickSub": "Most PT/hour",
@@ -74,5 +74,5 @@
   "now.wanted.chance": "{count, plural, one {# pull} other {# pulls}} → {chance}",
   "now.wanted.left": "{days, plural, =0 {{clock}} other {#d {clock}}} left",
   "now.wanted.setCrystals": "Enter your crystals in Me",
-  "now.wanted.title": "{count, plural, one {A card you want is} other {# cards you want are}} in {gacha}"
+  "now.wanted.title": "{count, plural, one {A card I want is} other {# cards I want are}} in {gacha}"
 }
