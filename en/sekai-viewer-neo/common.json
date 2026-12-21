@@ -1,4 +1,6 @@
 {
+  "ads.label": "Ad",
+  "ads.remove": "Remove ads",
   "character.1": "Ichika Hoshino",
   "character.10": "An Shiraishi",
   "character.11": "Akito Shinonome",
@@ -85,6 +87,7 @@
   "layer.gachaPool": "All cards",
   "layer.import": "Bulk add",
   "layer.model": "Model",
+  "layer.news": "Notice",
   "layer.oshi": "Choose oshi",
   "layer.reader": "Story",
   "layer.servers": "My servers",
@@ -208,6 +211,7 @@
   "settings.reminders.homeScreen": "This browser can't receive reminders. On iPhone or iPad, add this site to the Home Screen first.",
   "settings.reminders.live": "Virtual live starting",
   "settings.reminders.live.hint": "Shows you tapped “Remind me” on",
+  "settings.reminders.needAllow": "Reminders need notifications from this site.",
   "settings.reminders.notAllowed": "Notifications aren't allowed yet.",
   "settings.reminders.note": "While reminders are on, Sekai Viewer stores these choices, My servers, your oshi and your time zone to send them.",
   "settings.reminders.oshiCard": "My oshi's new card",
@@ -241,6 +245,7 @@
   "settings.time.server": "Server time",
   "settings.time.showIn": "Show times in",
   "settings.title": "Settings",
+  "settings.welcomeAgain": "Welcome guide",
   "share.copied": "✓ Copied",
   "share.copy": "Copy",
   "share.copyFailed": "Couldn't copy",
@@ -267,6 +272,14 @@
   "unit.vbs": "Vivid BAD SQUAD",
   "unit.wxs": "Wonderlands×Showtime",
   "welcome.back": "Back",
+  "welcome.language": "Which language?",
+  "welcome.lead": "Project Sekai's cards, events, songs and more, on every server.",
   "welcome.next": "Next",
-  "welcome.skip": "Skip"
+  "welcome.oshi": "Who is your oshi?",
+  "welcome.oshiColor": "Use my oshi's color",
+  "welcome.oshiLine": "Now shows their newest cards and birthdays.",
+  "welcome.reminders": "Which reminders do you want?",
+  "welcome.servers": "Which servers do you play?",
+  "welcome.skip": "Skip",
+  "welcome.start": "Start"
 }

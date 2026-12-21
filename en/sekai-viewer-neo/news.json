@@ -1,6 +1,7 @@
 {
   "news.cat": "News",
   "news.count": "{count, plural, one {# notice} other {# notices}}",
+  "news.openOriginal": "Open in a new tab",
   "news.opensNewTab": "(opens in a new tab)",
   "news.tag.all": "All",
   "news.tag.bug": "Issues",

@@ -21,7 +21,7 @@
   "card.ofMax": "Max {value}",
   "card.otherGachas": "Also in {count, plural, one {# gacha} other {# gachas}}",
   "card.own.add": "Add to owned",
-  "card.own.adjust": "Adjust My copy",
+  "card.own.adjust": "Edit",
   "card.own.cancel": "Cancel",
   "card.own.remove": "Remove from owned",
   "card.own.save": "Save",
