@@ -39,7 +39,7 @@
   "now.same.live": "Virtual Live · next {time}",
   "now.same.song": "New song · {date}",
   "now.same.swipe": "Swipe ›",
-  "now.same.title": "Happening at the same time",
+  "now.same.title": "Also running",
   "now.tile.bonus": "Bonus",
   "now.tile.bonusCharacters": "{count, plural, one {# character} other {# characters}}",
   "now.tile.bonusOwned": "I have {count}",
