@@ -21,7 +21,7 @@
   "card.ofMax": "최대 {value}",
   "card.otherGachas": "{count, plural, one {가챠 #개} other {가챠 #개}}에도 등장",
   "card.own.add": "보유에 추가",
-  "card.own.adjust": "내 카드 조정",
+  "card.own.adjust": "편집",
   "card.own.cancel": "취소",
   "card.own.remove": "보유에서 제거",
   "card.own.save": "저장",

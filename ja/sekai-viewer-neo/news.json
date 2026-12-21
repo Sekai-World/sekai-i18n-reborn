@@ -1,6 +1,7 @@
 {
   "news.cat": "お知らせ",
   "news.count": "{count, plural, one {#件のお知らせ} other {#件のお知らせ}}",
+  "news.openOriginal": "新しいタブで開く",
   "news.opensNewTab": "（新しいタブで開きます）",
   "news.tag.all": "すべて",
   "news.tag.bug": "不具合",

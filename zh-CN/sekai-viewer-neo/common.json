@@ -1,4 +1,6 @@
 {
+  "ads.label": "广告",
+  "ads.remove": "去除广告",
   "character.1": "星乃一歌",
   "character.10": "白石杏",
   "character.11": "东云彰人",
@@ -85,6 +87,7 @@
   "layer.gachaPool": "全部卡牌",
   "layer.import": "批量添加",
   "layer.model": "模型",
+  "layer.news": "公告",
   "layer.oshi": "选择推",
   "layer.reader": "剧情",
   "layer.servers": "我的服务器",
@@ -208,6 +211,7 @@
   "settings.reminders.homeScreen": "此浏览器无法接收提醒。在 iPhone 或 iPad 上，请先将本站添加到主屏幕。",
   "settings.reminders.live": "虚拟演唱会开始",
   "settings.reminders.live.hint": "你点过“提醒我”的场次",
+  "settings.reminders.needAllow": "提醒需要允许本站发送通知。",
   "settings.reminders.notAllowed": "尚未允许通知。",
   "settings.reminders.note": "提醒开启期间，Sekai Viewer 会保存这些选项、我的服务器、你的推和你的时区，用于发送提醒。",
   "settings.reminders.oshiCard": "我的推的新卡牌",
@@ -241,6 +245,7 @@
   "settings.time.server": "服务器时间",
   "settings.time.showIn": "时间显示为",
   "settings.title": "设置",
+  "settings.welcomeAgain": "新手引导",
   "share.copied": "✓ 已复制",
   "share.copy": "复制",
   "share.copyFailed": "复制失败",
@@ -267,6 +272,14 @@
   "unit.vbs": "Vivid BAD SQUAD",
   "unit.wxs": "Wonderlands×Showtime",
   "welcome.back": "上一步",
+  "welcome.language": "使用哪种语言？",
+  "welcome.lead": "《世界计划》的卡牌、活动、歌曲等资料，涵盖所有服务器。",
   "welcome.next": "下一步",
-  "welcome.skip": "跳过"
+  "welcome.oshi": "你的推是谁？",
+  "welcome.oshiColor": "使用我推的颜色",
+  "welcome.oshiLine": "“现在”会显示推的最新卡牌和生日。",
+  "welcome.reminders": "想收到哪些提醒？",
+  "welcome.servers": "你玩哪些服务器？",
+  "welcome.skip": "跳过",
+  "welcome.start": "开始"
 }

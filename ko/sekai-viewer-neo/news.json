@@ -1,6 +1,7 @@
 {
   "news.cat": "소식",
   "news.count": "{count, plural, one {공지 #개} other {공지 #개}}",
+  "news.openOriginal": "새 탭에서 열기",
   "news.opensNewTab": "(새 탭에서 열림)",
   "news.tag.all": "전체",
   "news.tag.bug": "오류",

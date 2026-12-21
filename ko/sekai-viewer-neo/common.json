@@ -1,4 +1,6 @@
 {
+  "ads.label": "광고",
+  "ads.remove": "광고 제거",
   "character.1": "호시노 이치카",
   "character.10": "시라이시 안",
   "character.11": "시노노메 아키토",
@@ -85,6 +87,7 @@
   "layer.gachaPool": "전체 카드",
   "layer.import": "일괄 추가",
   "layer.model": "모델",
+  "layer.news": "공지",
   "layer.oshi": "최애 선택",
   "layer.reader": "스토리",
   "layer.servers": "내 서버",
@@ -208,6 +211,7 @@
   "settings.reminders.homeScreen": "이 브라우저에서는 알림을 받을 수 없습니다. iPhone이나 iPad에서는 먼저 이 사이트를 홈 화면에 추가하세요.",
   "settings.reminders.live": "버추얼 라이브 시작",
   "settings.reminders.live.hint": "“시작 전에 알림”을 누른 공연",
+  "settings.reminders.needAllow": "알림을 받으려면 이 사이트의 알림을 허용해야 합니다.",
   "settings.reminders.notAllowed": "아직 알림이 허용되지 않았습니다.",
   "settings.reminders.note": "알림이 켜져 있는 동안 Sekai Viewer는 알림을 보내기 위해 이 설정, 내 서버, 최애, 시간대를 저장합니다.",
   "settings.reminders.oshiCard": "최애의 새 카드",
@@ -241,6 +245,7 @@
   "settings.time.server": "서버 시간",
   "settings.time.showIn": "시간 표시 기준",
   "settings.title": "설정",
+  "settings.welcomeAgain": "시작 안내",
   "share.copied": "✓ 복사됨",
   "share.copy": "복사",
   "share.copyFailed": "복사하지 못했습니다",
@@ -267,6 +272,14 @@
   "unit.vbs": "Vivid BAD SQUAD",
   "unit.wxs": "원더랜즈×쇼타임",
   "welcome.back": "이전",
+  "welcome.language": "어떤 언어로 볼까요?",
+  "welcome.lead": "프로젝트 세카이의 카드, 이벤트, 악곡 등을 모든 서버에서.",
   "welcome.next": "다음",
-  "welcome.skip": "건너뛰기"
+  "welcome.oshi": "최애는 누구인가요?",
+  "welcome.oshiColor": "최애 색상 사용",
+  "welcome.oshiLine": "'지금'에 최애의 새 카드와 생일이 표시됩니다.",
+  "welcome.reminders": "어떤 알림을 받을까요?",
+  "welcome.servers": "어느 서버에서 플레이하나요?",
+  "welcome.skip": "건너뛰기",
+  "welcome.start": "시작하기"
 }
