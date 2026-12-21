@@ -21,7 +21,7 @@
   "card.ofMax": "最大 {value}",
   "card.otherGachas": "{count, plural, one {ほか#件のガチャにも登場} other {ほか#件のガチャにも登場}}",
   "card.own.add": "所持に追加",
-  "card.own.adjust": "自分のカードを調整",
+  "card.own.adjust": "編集",
   "card.own.cancel": "キャンセル",
   "card.own.remove": "所持から外す",
   "card.own.save": "保存",

@@ -1,4 +1,6 @@
 {
+  "ads.label": "広告",
+  "ads.remove": "広告を非表示にする",
   "character.1": "星乃一歌",
   "character.10": "白石杏",
   "character.11": "東雲彰人",
@@ -85,6 +87,7 @@
   "layer.gachaPool": "全カード",
   "layer.import": "一括追加",
   "layer.model": "モデル",
+  "layer.news": "お知らせ",
   "layer.oshi": "推しを選ぶ",
   "layer.reader": "ストーリー",
   "layer.servers": "利用サーバー",
@@ -208,6 +211,7 @@
   "settings.reminders.homeScreen": "このブラウザではリマインダーを受け取れません。iPhone・iPadでは、先にこのサイトをホーム画面に追加してください。",
   "settings.reminders.live": "バーチャルライブの開始",
   "settings.reminders.live.hint": "「リマインド」をタップした公演",
+  "settings.reminders.needAllow": "リマインダーを使うには、このサイトの通知を許可してください。",
   "settings.reminders.notAllowed": "通知はまだ許可されていません。",
   "settings.reminders.note": "リマインダーがオンの間、送信のためにSekai Viewerはこれらの設定、利用サーバー、推し、タイムゾーンを保存します。",
   "settings.reminders.oshiCard": "推しの新カード",
@@ -241,6 +245,7 @@
   "settings.time.server": "サーバー時間",
   "settings.time.showIn": "表示する時刻",
   "settings.title": "設定",
+  "settings.welcomeAgain": "ようこそガイド",
   "share.copied": "✓ コピーしました",
   "share.copy": "コピー",
   "share.copyFailed": "コピーできませんでした",
@@ -267,6 +272,14 @@
   "unit.vbs": "Vivid BAD SQUAD",
   "unit.wxs": "ワンダーランズ×ショウタイム",
   "welcome.back": "戻る",
+  "welcome.language": "どの言語で表示しますか？",
+  "welcome.lead": "プロセカのカード、イベント、楽曲などを、全サーバー分まとめて。",
   "welcome.next": "次へ",
-  "welcome.skip": "スキップ"
+  "welcome.oshi": "推しは誰ですか？",
+  "welcome.oshiColor": "推しの色を使う",
+  "welcome.oshiLine": "「いま」に推しの新カードと誕生日が表示されます。",
+  "welcome.reminders": "どのリマインダーを受け取りますか？",
+  "welcome.servers": "どのサーバーで遊んでいますか？",
+  "welcome.skip": "スキップ",
+  "welcome.start": "はじめる"
 }

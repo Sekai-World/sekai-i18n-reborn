@@ -1,6 +1,7 @@
 {
   "news.cat": "新聞",
   "news.count": "{count, plural, one {# 則公告} other {# 則公告}}",
+  "news.openOriginal": "在新分頁中開啟",
   "news.opensNewTab": "（在新分頁中開啟）",
   "news.tag.all": "全部",
   "news.tag.bug": "問題",

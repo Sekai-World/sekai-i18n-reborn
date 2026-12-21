@@ -21,7 +21,7 @@
   "card.ofMax": "最高 {value}",
   "card.otherGachas": "也出現在 {count, plural, one {# 個轉蛋} other {# 個轉蛋}}",
   "card.own.add": "加入已持有",
-  "card.own.adjust": "調整我的卡片",
+  "card.own.adjust": "編輯",
   "card.own.cancel": "取消",
   "card.own.remove": "移出已持有",
   "card.own.save": "儲存",
