@@ -49,8 +49,8 @@
   "live.type.virtual_message": "Virtual message",
   "live.venueWide": "Whole venue",
   "live.weekly": "every week",
-  "live.zone.local": "your time · {offset}",
-  "live.zone.localOption": "Your time",
+  "live.zone.local": "my time · {offset}",
+  "live.zone.localOption": "My time",
   "live.zone.server": "server time · {offset}",
   "live.zone.serverOption": "Server time",
   "live.zoneLabel": "Time zone"
