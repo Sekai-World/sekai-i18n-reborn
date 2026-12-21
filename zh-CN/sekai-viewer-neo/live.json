@@ -49,8 +49,8 @@
   "live.type.virtual_message": "虚拟留言",
   "live.venueWide": "全场",
   "live.weekly": "每周",
-  "live.zone.local": "你的时间 · {offset}",
-  "live.zone.localOption": "你的时间",
+  "live.zone.local": "我的时间 · {offset}",
+  "live.zone.localOption": "我的时间",
   "live.zone.server": "服务器时间 · {offset}",
   "live.zone.serverOption": "服务器时间",
   "live.zoneLabel": "时区"

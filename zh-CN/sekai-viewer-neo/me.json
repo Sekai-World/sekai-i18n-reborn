@@ -80,7 +80,7 @@
   "me.tab.history": "记录",
   "me.tab.owned": "已拥有",
   "me.tab.wishlist": "想要",
-  "me.wishlist.anyOf": "至少获得一张想要的卡牌",
+  "me.wishlist.anyOf": "至少一张我想要的卡牌",
   "me.wishlist.crystals": "水晶",
   "me.wishlist.empty": "还没有想要的卡牌。在卡牌上使用“想要”。",
   "me.wishlist.endsIn": "招募中 · 剩余 {days, plural, =0 {{clock}} other {# 天 {clock}}}",

@@ -42,7 +42,7 @@
   "now.same.title": "同時進行中",
   "now.tile.bonus": "加成",
   "now.tile.bonusCharacters": "{count, plural, one {# 位角色} other {# 位角色}}",
-  "now.tile.bonusOwned": "你持有 {count} 張",
+  "now.tile.bonusOwned": "我持有 {count} 張",
   "now.tile.label": "活動區塊",
   "now.tile.pick": "選歌",
   "now.tile.pickSub": "PT/小時最高",
@@ -74,5 +74,5 @@
   "now.wanted.chance": "{count, plural, one {# 抽} other {# 抽}} → {chance}",
   "now.wanted.left": "剩餘 {days, plural, =0 {{clock}} other {# 天 {clock}}}",
   "now.wanted.setCrystals": "在「我的」中輸入水晶數量",
-  "now.wanted.title": "{gacha}中有{count, plural, one {你想要的卡片} other {# 張你想要的卡片}}"
+  "now.wanted.title": "{gacha}中有{count, plural, one {我想要的卡片} other {# 張我想要的卡片}}"
 }
