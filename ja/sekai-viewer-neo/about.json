@@ -73,7 +73,7 @@
   "support.link.problem.email": "メールアドレスの形式が正しくありません",
   "support.link.problem.order": "注文番号の形式が正しくありません",
   "support.link.problem.other": "連携できませんでした",
-  "support.link.problem.tooMany": "コードの送信回数が多すぎます。1時間後にもう一度お試しください",
+  "support.link.problem.tooMany": "試行回数が多すぎます。1時間後にもう一度お試しください",
   "support.link.problem.unlink": "連携を解除できませんでした",
   "support.link.retry": "読み込めませんでした · 再試行",
   "support.link.send": "コードを送信",

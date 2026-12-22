@@ -35,7 +35,7 @@
   "admin.poll.title": "問題",
   "admin.polls": "投票",
   "admin.problem.gone": "內容已有變更，請重新尋找",
-  "admin.records": "記錄",
+  "admin.records": "紀錄",
   "admin.records.none": "尚無變更",
   "admin.revoke": "收回",
   "admin.revokeAsk": "收回這張票券嗎？它帶來的權益會隨之結束。",
@@ -69,11 +69,11 @@
   "support.link.email": "我的 Ko-fi 電子郵件",
   "support.link.linked": "已連結",
   "support.link.order": "我的爱发电訂單編號",
-  "support.link.problem.code": "驗證碼無效",
+  "support.link.problem.code": "此代碼無效",
   "support.link.problem.email": "這不是有效的電子郵件地址",
   "support.link.problem.order": "這不是有效的訂單編號",
   "support.link.problem.other": "連結失敗",
-  "support.link.problem.tooMany": "驗證碼請求過多，請一小時後再試",
+  "support.link.problem.tooMany": "嘗試次數過多，請一小時後再試",
   "support.link.problem.unlink": "取消連結失敗",
   "support.link.retry": "載入失敗 · 重試",
   "support.link.send": "傳送驗證碼",
@@ -145,5 +145,5 @@
   "vote.send": "送出我的投票",
   "vote.support": "支持 Sekai Viewer 即可投票",
   "vote.title": "投票",
-  "vote.usedElsewhere": "我的贊助已用於另一個帳號在此投票"
+  "vote.usedElsewhere": "我的贊助已透過另一個帳號參與了此投票"
 }

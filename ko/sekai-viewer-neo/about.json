@@ -73,7 +73,7 @@
   "support.link.problem.email": "올바른 이메일 주소가 아닙니다",
   "support.link.problem.order": "올바른 주문 번호가 아닙니다",
   "support.link.problem.other": "연동하지 못했습니다",
-  "support.link.problem.tooMany": "코드를 너무 많이 요청했습니다. 1시간 후에 다시 시도하세요",
+  "support.link.problem.tooMany": "시도 횟수가 너무 많습니다. 1시간 후에 다시 시도하세요",
   "support.link.problem.unlink": "연동을 해제하지 못했습니다",
   "support.link.retry": "불러오지 못했습니다 · 다시 시도",
   "support.link.send": "코드 보내기",
