@@ -1,4 +1,10 @@
 {
+  "account.delete": "删除我的同步数据",
+  "account.deleteAsk": "删除…",
+  "account.deleteConfirm": "要删除账号中保存的数据并退出登录吗？本机上的数据会保留。",
+  "account.deleteConfirmButton": "删除",
+  "account.deleteFailed": "删除失败",
+  "account.deleteRetry": "重试",
   "account.passkeys": "我的通行密钥",
   "account.signIn": "登录",
   "account.signInFailed": "登录未完成",
