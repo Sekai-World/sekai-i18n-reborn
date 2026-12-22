@@ -1,4 +1,10 @@
 {
+  "account.delete": "Delete my synced data",
+  "account.deleteAsk": "Delete…",
+  "account.deleteConfirm": "Delete the data kept with your account and sign out? What's on this device stays.",
+  "account.deleteConfirmButton": "Delete",
+  "account.deleteFailed": "Couldn't delete",
+  "account.deleteRetry": "Retry",
   "account.passkeys": "My passkeys",
   "account.signIn": "Sign in",
   "account.signInFailed": "Sign-in didn't finish",
