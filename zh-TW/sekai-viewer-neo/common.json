@@ -1,4 +1,10 @@
 {
+  "account.delete": "刪除我的同步資料",
+  "account.deleteAsk": "刪除…",
+  "account.deleteConfirm": "要刪除帳號中儲存的資料並登出嗎？這台裝置上的資料會保留。",
+  "account.deleteConfirmButton": "刪除",
+  "account.deleteFailed": "刪除失敗",
+  "account.deleteRetry": "重試",
   "account.passkeys": "我的通行密鑰",
   "account.signIn": "登入",
   "account.signInFailed": "登入未完成",

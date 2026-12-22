@@ -1,4 +1,10 @@
 {
+  "account.delete": "내 동기화 데이터 삭제",
+  "account.deleteAsk": "삭제…",
+  "account.deleteConfirm": "계정에 저장된 데이터를 삭제하고 로그아웃할까요? 이 기기의 데이터는 남습니다.",
+  "account.deleteConfirmButton": "삭제",
+  "account.deleteFailed": "삭제하지 못했습니다",
+  "account.deleteRetry": "다시 시도",
   "account.passkeys": "내 패스키",
   "account.signIn": "로그인",
   "account.signInFailed": "로그인을 완료하지 못했습니다",

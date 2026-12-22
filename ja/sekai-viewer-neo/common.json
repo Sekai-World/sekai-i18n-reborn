@@ -1,4 +1,10 @@
 {
+  "account.delete": "同期データを削除",
+  "account.deleteAsk": "削除…",
+  "account.deleteConfirm": "アカウントに保存されたデータを削除してログアウトしますか？この端末のデータは残ります。",
+  "account.deleteConfirmButton": "削除",
+  "account.deleteFailed": "削除できませんでした",
+  "account.deleteRetry": "再試行",
   "account.passkeys": "自分のパスキー",
   "account.signIn": "ログイン",
   "account.signInFailed": "ログインが完了しませんでした",
