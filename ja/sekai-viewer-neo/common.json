@@ -1,5 +1,5 @@
 {
-  "account.delete": "同期データを削除",
+  "account.delete": "自分の同期データを削除",
   "account.deleteAsk": "削除…",
   "account.deleteConfirm": "アカウントに保存されたデータを削除してログアウトしますか？この端末のデータは残ります。",
   "account.deleteConfirmButton": "削除",
