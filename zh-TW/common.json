@@ -402,5 +402,8 @@
   "updates.release.0.13.1.title": "卡牌等級改用遊戲內的字型",
   "updates.release.0.13.2.change.fasterPictures": "還沒有人開啟過的卡牌縮圖載入更快，有很多新縮圖的頁面也能更快顯示完整。",
   "updates.release.0.13.2.summary": "卡牌縮圖首次載入更快了。",
-  "updates.release.0.13.2.title": "卡牌縮圖載入提速"
+  "updates.release.0.13.2.title": "卡牌縮圖載入提速",
+  "updates.release.0.13.4.change.steadyRail": "收起側邊欄時，所有圖示都留在原來的位置：名稱會淡出，各分組的標題換成一條分隔線。",
+  "updates.release.0.13.4.summary": "收起側邊欄時，圖示不再跳動。",
+  "updates.release.0.13.4.title": "側邊欄更穩定"
 }
