@@ -402,5 +402,8 @@
   "updates.release.0.13.1.title": "ゲームと同じ書体のカードレベル",
   "updates.release.0.13.2.change.fasterPictures": "まだ誰も開いていないカードサムネイルの読み込みが速くなり、新しいサムネイルが並ぶページも早く表示されます。",
   "updates.release.0.13.2.summary": "カードサムネイルの初回の読み込みが速くなりました。",
-  "updates.release.0.13.2.title": "カードサムネイルの読み込みを高速化"
+  "updates.release.0.13.2.title": "カードサムネイルの読み込みを高速化",
+  "updates.release.0.13.4.change.steadyRail": "サイドバーを折りたたんでも、アイコンの位置は変わりません。名前はフェードアウトし、各グループの見出しは区切り線に変わります。",
+  "updates.release.0.13.4.summary": "サイドバーを折りたたんだときに、アイコンが動かなくなりました。",
+  "updates.release.0.13.4.title": "サイドバーの表示を安定化"
 }

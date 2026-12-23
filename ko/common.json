@@ -402,5 +402,8 @@
   "updates.release.0.13.1.title": "게임과 같은 글씨체의 카드 레벨",
   "updates.release.0.13.2.change.fasterPictures": "아직 아무도 열어 보지 않은 카드 썸네일이 더 빨리 로딩되어, 새 썸네일이 많은 페이지도 더 빨리 표시됩니다.",
   "updates.release.0.13.2.summary": "카드 썸네일의 첫 로딩이 빨라졌습니다.",
-  "updates.release.0.13.2.title": "카드 썸네일 로딩 속도 개선"
+  "updates.release.0.13.2.title": "카드 썸네일 로딩 속도 개선",
+  "updates.release.0.13.4.change.steadyRail": "사이드바를 접어도 아이콘 위치가 그대로 유지됩니다. 이름은 서서히 사라지고, 각 그룹 제목은 구분선으로 바뀝니다.",
+  "updates.release.0.13.4.summary": "사이드바를 접을 때 아이콘이 더 이상 움직이지 않습니다.",
+  "updates.release.0.13.4.title": "더 안정적인 사이드바"
 }
