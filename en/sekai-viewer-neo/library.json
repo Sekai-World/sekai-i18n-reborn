@@ -17,6 +17,7 @@
   "library.col.composer": "Composer",
   "library.col.days": "Days",
   "library.col.debut": "Debut",
+  "library.col.description": "Description",
   "library.col.end": "End",
   "library.col.levels": "Levels",
   "library.col.marks": "My marks",
@@ -52,5 +53,9 @@
   "library.sort.name": "Name",
   "library.sort.newest": "Newest",
   "library.sort.oldest": "Oldest",
-  "library.sortBy": "Sort: {sort}"
+  "library.sortBy": "Sort: {sort}",
+  "library.view.grid": "Grid",
+  "library.view.label": "View",
+  "library.view.list": "List",
+  "library.view.table": "Table"
 }
